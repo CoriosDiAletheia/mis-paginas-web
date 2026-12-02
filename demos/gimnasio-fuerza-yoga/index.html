@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ígnea · Fuerza &amp; Yoga en Colima</title>
+  <meta name="description" content="Ígnea: estudio boutique de fuerza y yoga en Colima, Colima. CrossFit, halterofilia y engine al amanecer; vinyasa, yin y respiración al caer el sol. Tu primera clase es gratis.">
+  <meta name="theme-color" content="#0b0a09">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0a09'/%3E%3Cpath d='M16 6 5 25h11Z' fill='%23ff4d1f'/%3E%3Cpath d='M16 6l11 19H16' fill='none' stroke='%23eee8e0' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <script>
+    // Idioma guardado + intro solo una vez por sesión (nunca con "reducir movimiento")
+    (function () {
+      var d = document.documentElement, seen = false, lang = 'es';
+      d.classList.remove('no-js'); d.classList.add('js');
+      try { seen = sessionStorage.getItem('ignea-intro') === '1'; lang = localStorage.getItem('ignea-lang') || 'es'; } catch (e) {}
+      if (lang === 'en') d.lang = 'en';
+      if (!seen && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        d.classList.add('is-intro');
+        try { history.scrollRestoration = 'manual'; window.scrollTo(0, 0); } catch (e) {}
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300..900&family=Hanken+Grotesk:wght@300..700&family=Newsreader:ital,opsz,wght@1,6..72,300..500&display=swap">
+  <link rel="preload" as="image" href="assets/img/fuego-1920x1200.webp" imagesrcset="assets/img/fuego-1200x750.webp 1200w, assets/img/fuego-1920x1200.webp 1920w" imagesizes="100vw" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/calma-1920x1200.webp" imagesrcset="assets/img/calma-1200x750.webp 1200w, assets/img/calma-1920x1200.webp 1920w" imagesizes="100vw" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/fuego-800x1300.webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/calma-800x1300.webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/lqip.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- Íconos (trazo 1.5, estilo lineal único) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.8 4.8l1.3-1.2 2 .9-.4 1.6c-3.6.3-8.4-4.3-8.2-8.2l1.6-.4.9 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22c4 0 7-2.8 7-7 0-3.5-2.2-6-4-8-.4 2.2-1.6 3.5-3 4 .4-3.5-1-6.6-4-9 0 3.5-3 6.2-3 11.5C5 19 8 22 12 22Z"/><path d="M12 22c-1.7 0-3-1.3-3-3.2 0-1.9 1.6-3 2.5-4.8.9 1.2 3.5 2.6 3.5 4.8 0 1.9-1.3 3.2-3 3.2Z"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.4.8-4.7 4.4 1.2 6.3L12 17l-5.7 3.1 1.2-6.3-4.7-4.4 6.4-.8Z"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.5v7l5.5-3.5Z"/></symbol>
+    <symbol id="i-drag" viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 32 28"><path d="M16 2.5 2.5 25.5H16Z" class="lg-fill"/><path d="M16 2.5l13.5 23H16" class="lg-line"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Intro: cuenta regresiva de WOD → el nombre → el telón se abre -->
+  <div class="intro" data-intro aria-hidden="true">
+    <div class="intro__half intro__half--top"></div>
+    <div class="intro__half intro__half--bottom"></div>
+    <div class="intro__inner">
+      <div class="intro__count">
+        <svg class="intro__ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/></svg>
+        <span class="intro__num" style="--n:0">3</span>
+        <span class="intro__num" style="--n:1">2</span>
+        <span class="intro__num" style="--n:2">1</span>
+      </div>
+      <div class="intro__name"><span>Í</span><span>G</span><span>N</span><span>E</span><span>A</span></div>
+      <p class="intro__tag" data-i18n="intro.tag">Fuerza &amp; Yoga · Colima</p>
+      <span class="intro__line"></span>
+    </div>
+  </div>
+
+  <div class="cursor" data-cursor aria-hidden="true"><span class="cursor__ring"></span><span class="cursor__label" data-cursor-label></span></div>
+
+  <!-- Navegación -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Ígnea, inicio" data-i18n-attr="aria-label:nav.home">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand__word">ÍGNEA</span>
+      </a>
+      <nav class="nav__links" aria-label="Principal" data-i18n-attr="aria-label:nav.main">
+        <a href="#disciplinas" data-i18n="nav.disc">Disciplinas</a>
+        <a href="#horario" data-i18n="nav.sched">Horario</a>
+        <a href="#membresias" data-i18n="nav.plans">Membresías</a>
+        <a href="#coaches" data-i18n="nav.coaches">Coaches</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="nav__end">
+        <p class="status" data-status><span class="status__dot"></span><span data-status-text>Abierto</span></p>
+        <button class="lang" type="button" data-lang aria-label="Change language to English"><span data-l="es">ES</span><span data-l="en">EN</span></button>
+        <a class="btn btn--lava btn--sm nav__cta" href="#prueba" data-i18n="cta.trial">Clase de prueba</a>
+        <button class="burger" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu">
+          <span class="burger__lines" aria-hidden="true"><i></i><i></i></span>
+          <span class="sr-only" data-burger-label>Abrir menú</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" data-menu hidden>
+    <nav class="menu__nav" aria-label="Menú móvil" data-i18n-attr="aria-label:nav.mobile">
+      <a href="#disciplinas"><span>01</span><b data-i18n="nav.disc">Disciplinas</b></a>
+      <a href="#respira"><span>02</span><b data-i18n="nav.breath">Respira</b></a>
+      <a href="#horario"><span>03</span><b data-i18n="nav.sched">Horario</b></a>
+      <a href="#membresias"><span>04</span><b data-i18n="nav.plans">Membresías</b></a>
+      <a href="#coaches"><span>05</span><b data-i18n="nav.coaches">Coaches</b></a>
+      <a href="#contacto"><span>06</span><b data-i18n="nav.contact">Contacto</b></a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--lava" href="#prueba" data-i18n="cta.trialFree">Primera clase gratis</a>
+      <p data-i18n="menu.addr">Av. Ignacio Sandoval 1520 · Colima, Col.<br>Lun–Vie 5:30–21:30 · Sáb 7:00–14:00 · Dom 8:00–12:00</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO: arde / respira -->
+    <section class="hero" id="top" data-hero aria-labelledby="hero-title">
+      <div class="hero__stage" data-split style="--split:50%">
+        <div class="hero__layer hero__layer--fuego">
+          <picture class="hero__pic lq lq-fuego">
+            <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/fuego-800x1300.webp" width="800" height="1300">
+            <img class="hero__img" src="assets/img/fuego-1920x1200.webp" srcset="assets/img/fuego-1200x750.webp 1200w, assets/img/fuego-1920x1200.webp 1920w" sizes="100vw" width="1920" height="1200" alt="Atleta a punto de levantar una barra en un gimnasio en penumbra" data-i18n-attr="alt:hero.altF" fetchpriority="high" data-fade>
+          </picture>
+          <span class="hero__tint hero__tint--fuego" aria-hidden="true"></span>
+          <span class="hero__word hero__word--fuego" aria-hidden="true" data-word-f>ARDE</span>
+        </div>
+        <div class="hero__layer hero__layer--calma">
+          <picture class="hero__pic lq lq-calma">
+            <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/calma-800x1300.webp" width="800" height="1300">
+            <img class="hero__img" src="assets/img/calma-1920x1200.webp" srcset="assets/img/calma-1200x750.webp 1200w, assets/img/calma-1920x1200.webp 1920w" sizes="100vw" width="1920" height="1200" alt="Persona meditando en postura de loto, iluminada solo por el contorno" data-i18n-attr="alt:hero.altC" fetchpriority="high" data-fade>
+          </picture>
+          <span class="hero__tint hero__tint--calma" aria-hidden="true"></span>
+          <span class="hero__word hero__word--calma" aria-hidden="true" data-word-c>respira</span>
+        </div>
+        <div class="hero__divider" aria-hidden="true"><span class="hero__glow"></span></div>
+        <div class="hero__handle" role="slider" tabindex="0" data-handle
+             aria-label="Balance entre fuerza y calma" data-i18n-attr="aria-label:hero.slider"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% fuerza, 50% calma">
+          <svg aria-hidden="true"><use href="#i-drag"/></svg>
+        </div>
+      </div>
+
+      <div class="hero__content">
+        <div class="hero__top">
+          <p class="eyebrow hero__eyebrow"><span class="eyebrow__dash"></span><span data-i18n="hero.eyebrow">Fuerza &amp; Yoga — Colima, Col.</span></p>
+        </div>
+        <h1 id="hero-title" class="sr-only" data-i18n="hero.title">Ígnea: arde, respira. Estudio de fuerza y yoga en Colima.</h1>
+        <div class="hero__bottom">
+          <div class="hero__copy">
+            <p class="hero__lead" data-i18n="hero.lead">Barra al amanecer, tapete al caer el sol. Un solo estudio en Colima para cargar fuerte y soltar el cuerpo, con coaches que corrigen cada repetición.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--lava" href="#prueba"><span data-i18n="cta.trialFree">Primera clase gratis</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              <a class="btn btn--ghost" href="#horario" data-i18n="cta.sched">Ver horario</a>
+            </div>
+          </div>
+          <div class="hero__readout" aria-hidden="true">
+            <span class="readout__side readout__side--f"><b data-read-f>50</b><small data-i18n="hero.f">Fuerza</small></span>
+            <span class="readout__bar"><i data-read-bar></i></span>
+            <span class="readout__side readout__side--c"><b data-read-c>50</b><small data-i18n="hero.c">Calma</small></span>
+            <span class="readout__hint" data-i18n="hero.hint">Mueve la línea · encuentra tu balance</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta que avanza con el scroll -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track" data-ticker>
+        <span>CrossFit</span><i></i><em>Vinyasa</em><i></i><span data-i18n="tick.halter">Halterofilia</span><i></i><em>Yin</em><i></i><span>Engine</span><i></i><em data-i18n="tick.breath">Respiración</em><i></i>
+        <span>CrossFit</span><i></i><em>Vinyasa</em><i></i><span data-i18n="tick.halter">Halterofilia</span><i></i><em>Yin</em><i></i><span>Engine</span><i></i><em data-i18n="tick.breath">Respiración</em><i></i>
+      </div>
+    </div>
+
+    <!-- 01 El estudio -->
+    <section class="manifest" id="estudio" aria-labelledby="manifest-k">
+      <div class="wrap manifest__grid">
+        <p class="kicker" id="manifest-k"><span>01</span><span data-i18n="manifest.k">El estudio</span></p>
+        <p class="manifest__text" data-words data-i18n="manifest.text">Ígnea es la roca que nace cuando el fuego se enfría. Así entrenamos: intensidad que construye y calma que la vuelve tuya. Seiscientos metros entre dos volcanes para cargar la barra, sudar el engine y, al final, aprender a respirar.</p>
+
+        <figure class="manifest__img manifest__img--a" data-speed="-0.12">
+          <div class="frame lq lq-e-kettlebell" data-reveal="mask">
+            <img src="assets/img/e-kettlebell-500x625.webp" srcset="assets/img/e-kettlebell-500x625.webp 500w, assets/img/e-kettlebell-800x1000.webp 800w" sizes="(min-width: 900px) 24vw, 46vw" width="800" height="1000" loading="lazy" decoding="async" alt="Manos con magnesia levantando una pesa rusa" data-i18n-attr="alt:manifest.altA" data-fade>
+          </div>
+          <figcaption data-i18n="manifest.capA">Piso de fuerza · 420 m²</figcaption>
+        </figure>
+        <figure class="manifest__img manifest__img--b" data-speed="0.1">
+          <div class="frame lq lq-e-salon" data-reveal="mask">
+            <img src="assets/img/e-salon-500x625.webp" srcset="assets/img/e-salon-500x625.webp 500w, assets/img/e-salon-800x1000.webp 800w" sizes="(min-width: 900px) 22vw, 46vw" width="800" height="1000" loading="lazy" decoding="async" alt="Salón de yoga con piso de madera, tapetes alineados y luz cálida" data-i18n-attr="alt:manifest.altB" data-fade>
+          </div>
+          <figcaption data-i18n="manifest.capB">Salón de yoga · 200 m²</figcaption>
+        </figure>
+        <figure class="manifest__img manifest__img--c" data-speed="-0.06">
+          <div class="frame lq lq-e-tiza" data-reveal="mask">
+            <img src="assets/img/e-tiza-500x625.webp" srcset="assets/img/e-tiza-500x625.webp 500w, assets/img/e-tiza-800x1000.webp 800w" sizes="(min-width: 900px) 18vw, 46vw" width="800" height="1000" loading="lazy" decoding="async" alt="Manos aplaudiendo con magnesia que flota en el aire" data-i18n-attr="alt:manifest.altC" data-fade>
+          </div>
+        </figure>
+
+        <dl class="stats">
+          <div class="stat" data-reveal="up"><dt data-i18n="stats.m2">m² entre fuerza y yoga</dt><dd><span data-count="620">620</span></dd></div>
+          <div class="stat" data-reveal="up" style="--d:1"><dt data-i18n="stats.classes">clases cada semana</dt><dd><span data-count="56">56</span></dd></div>
+          <div class="stat" data-reveal="up" style="--d:2"><dt data-i18n="stats.coaches">coaches certificados</dt><dd><span data-count="9">9</span></dd></div>
+          <div class="stat" data-reveal="up" style="--d:3"><dt data-i18n="stats.first">primera clase del día</dt><dd>5:30</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 02 Disciplinas (escena fija, desplazamiento horizontal) -->
+    <section class="disc" id="disciplinas" data-disc aria-labelledby="disc-title">
+      <div class="disc__sticky">
+        <header class="disc__head wrap">
+          <div>
+            <p class="kicker"><span>02</span><span data-i18n="disc.k">Disciplinas</span></p>
+            <h2 class="h2" id="disc-title" data-reveal="words" data-i18n="disc.title">Seis formas de arder. <em>O de soltar.</em></h2>
+          </div>
+          <div class="disc__progress" aria-hidden="true">
+            <span><svg><use href="#i-flame"/></svg><span data-i18n="tone.f">Fuego</span></span>
+            <span class="disc__bar"><i data-disc-bar></i></span>
+            <span><span data-i18n="tone.c">Calma</span><svg><use href="#i-wind"/></svg></span>
+          </div>
+        </header>
+        <div class="disc__viewport" data-disc-viewport>
+          <ol class="disc__track" data-disc-track>
+            <li class="dcard" data-tone="f" data-cursor-label-text="drag">
+              <div class="dcard__img lq lq-d-crossfit"><img src="assets/img/d-crossfit-600x800.webp" srcset="assets/img/d-crossfit-600x800.webp 600w, assets/img/d-crossfit-900x1200.webp 900w" sizes="(min-width: 900px) 30vw, 78vw" width="900" height="1200" loading="lazy" decoding="async" alt="Atleta concentrado antes de iniciar un WOD" data-i18n-attr="alt:d1.alt" data-fade></div>
+              <div class="dcard__body">
+                <p class="dcard__top"><span>01</span><span class="tone tone--f" data-i18n="tone.f">Fuego</span></p>
+                <h3>CrossFit</h3>
+                <p class="dcard__desc" data-i18n="d1.desc">El WOD del día, escalado a tu nivel. Fuerza, gimnásticos y metcon en 60 minutos que pasan volando.</p>
+                <ul class="dcard__meta"><li><svg aria-hidden="true"><use href="#i-clock"/></svg>60 min</li><li class="meter" style="--v:5"><span class="sr-only" data-i18n="meter.5">Intensidad 5 de 5</span><i></i><i></i><i></i><i></i><i></i></li></ul>
+              </div>
+            </li>
+            <li class="dcard" data-tone="f">
+              <div class="dcard__img lq lq-d-halter"><img src="assets/img/d-halter-600x800.webp" srcset="assets/img/d-halter-600x800.webp 600w, assets/img/d-halter-900x1200.webp 900w" sizes="(min-width: 900px) 30vw, 78vw" width="900" height="1200" loading="lazy" decoding="async" alt="Atleta sosteniendo una barra olímpica sobre los hombros" data-i18n-attr="alt:d2.alt" data-fade></div>
+              <div class="dcard__body">
+                <p class="dcard__top"><span>02</span><span class="tone tone--f" data-i18n="tone.f">Fuego</span></p>
+                <h3 data-i18n="d2.name">Halterofilia</h3>
+                <p class="dcard__desc" data-i18n="d2.desc">Arranque y envión con técnica de verdad. Plataformas, barras Eleiko y un coach por cada seis atletas.</p>
+                <ul class="dcard__meta"><li><svg aria-hidden="true"><use href="#i-clock"/></svg>75 min</li><li class="meter" style="--v:4"><span class="sr-only" data-i18n="meter.4">Intensidad 4 de 5</span><i></i><i></i><i></i><i></i><i></i></li></ul>
+              </div>
+            </li>
+            <li class="dcard" data-tone="f">
+              <div class="dcard__img lq lq-d-engine"><img src="assets/img/d-engine-600x800.webp" srcset="assets/img/d-engine-600x800.webp 600w, assets/img/d-engine-900x1200.webp 900w" sizes="(min-width: 900px) 30vw, 78vw" width="900" height="1200" loading="lazy" decoding="async" alt="Atleta trabajando con cuerdas de batalla" data-i18n-attr="alt:d3.alt" data-fade></div>
+              <div class="dcard__body">
+                <p class="dcard__top"><span>03</span><span class="tone tone--f" data-i18n="tone.f">Fuego</span></p>
+                <h3>Engine</h3>
+                <p class="dcard__desc" data-i18n="d3.desc">Remo, bici de aire, cuerdas y ski. Acondicionamiento por intervalos para un motor que no se apaga.</p>
+                <ul class="dcard__meta"><li><svg aria-hidden="true"><use href="#i-clock"/></svg>45 min</li><li class="meter" style="--v:5"><span class="sr-only" data-i18n="meter.5">Intensidad 5 de 5</span><i></i><i></i><i></i><i></i><i></i></li></ul>
+              </div>
+            </li>
+            <li class="dcard" data-tone="c">
+              <div class="dcard__img lq lq-d-vinyasa"><img src="assets/img/d-vinyasa-600x800.webp" srcset="assets/img/d-vinyasa-600x800.webp 600w, assets/img/d-vinyasa-900x1200.webp 900w" sizes="(min-width: 900px) 30vw, 78vw" width="900" height="1200" loading="lazy" decoding="async" alt="Practicante de yoga en postura de bailarín con luz lateral" data-i18n-attr="alt:d4.alt" data-fade></div>
+              <div class="dcard__body">
+                <p class="dcard__top"><span>04</span><span class="tone tone--c" data-i18n="tone.c">Calma</span></p>
+                <h3>Vinyasa</h3>
+                <p class="dcard__desc" data-i18n="d4.desc">Movimiento ligado a la respiración. Fluido, exigente y con música en vivo los viernes por la noche.</p>
+                <ul class="dcard__meta"><li><svg aria-hidden="true"><use href="#i-clock"/></svg>60 min</li><li class="meter" style="--v:3"><span class="sr-only" data-i18n="meter.3">Intensidad 3 de 5</span><i></i><i></i><i></i><i></i><i></i></li></ul>
+              </div>
+            </li>
+            <li class="dcard" data-tone="c">
+              <div class="dcard__img lq lq-d-movilidad"><img src="assets/img/d-movilidad-600x800.webp" srcset="assets/img/d-movilidad-600x800.webp 600w, assets/img/d-movilidad-900x1200.webp 900w" sizes="(min-width: 900px) 30vw, 78vw" width="900" height="1200" loading="lazy" decoding="async" alt="Mujer estirando sobre un tapete en un estudio" data-i18n-attr="alt:d5.alt" data-fade></div>
+              <div class="dcard__body">
+                <p class="dcard__top"><span>05</span><span class="tone tone--c" data-i18n="tone.c">Calma</span></p>
+                <h3 data-i18n="d5.name">Yin &amp; Movilidad</h3>
+                <p class="dcard__desc" data-i18n="d5.desc">Posturas largas, cadera y espalda libres. El complemento que tu sentadilla lleva años pidiendo.</p>
+                <ul class="dcard__meta"><li><svg aria-hidden="true"><use href="#i-clock"/></svg>60 min</li><li class="meter" style="--v:1"><span class="sr-only" data-i18n="meter.1">Intensidad 1 de 5</span><i></i><i></i><i></i><i></i><i></i></li></ul>
+              </div>
+            </li>
+            <li class="dcard" data-tone="c">
+              <div class="dcard__img lq lq-d-respira"><img src="assets/img/d-respira-600x800.webp" srcset="assets/img/d-respira-600x800.webp 600w, assets/img/d-respira-900x1200.webp 900w" sizes="(min-width: 900px) 30vw, 78vw" width="900" height="1200" loading="lazy" decoding="async" alt="Manos en mudra durante una meditación sentada" data-i18n-attr="alt:d6.alt" data-fade></div>
+              <div class="dcard__body">
+                <p class="dcard__top"><span>06</span><span class="tone tone--c" data-i18n="tone.c">Calma</span></p>
+                <h3 data-i18n="d6.name">Respira</h3>
+                <p class="dcard__desc" data-i18n="d6.desc">Pranayama y meditación guiada en 30 minutos. Para dormir mejor, competir mejor y vivir con menos ruido.</p>
+                <ul class="dcard__meta"><li><svg aria-hidden="true"><use href="#i-clock"/></svg>30 min</li><li class="meter" style="--v:1"><span class="sr-only" data-i18n="meter.1">Intensidad 1 de 5</span><i></i><i></i><i></i><i></i><i></i></li></ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Respira (escena fija: el círculo respira con el scroll) -->
+    <section class="breath" id="respira" data-breath aria-labelledby="breath-title">
+      <div class="breath__sticky">
+        <picture class="breath__bg lq lq-respira" aria-hidden="true">
+          <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/respira-800x1300.webp" width="800" height="1300">
+          <img src="assets/img/respira-1920x1200.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="" data-fade>
+        </picture>
+        <div class="breath__orb" aria-hidden="true">
+          <span class="orb__halo"></span>
+          <span class="orb__ring"></span>
+          <span class="orb__core"></span>
+          <span class="orb__phase" data-phase="0" data-i18n="breath.in">Inhala</span>
+          <span class="orb__phase" data-phase="1" data-i18n="breath.hold">Sostén</span>
+          <span class="orb__phase" data-phase="2" data-i18n="breath.out">Exhala</span>
+          <span class="orb__count" data-breath-count>1</span>
+        </div>
+        <div class="breath__copy wrap">
+          <p class="kicker"><span>03</span><span data-i18n="breath.k">Respira</span></p>
+          <h2 class="h2" id="breath-title" data-reveal="words" data-i18n="breath.title">Lo intenso se queda. <em>El ruido, no.</em></h2>
+          <p class="breath__lead" data-i18n="breath.lead">Cada clase de fuerza cierra con tres minutos de respiración guiada. Baja el pulso, recupera más rápido y sal a la calle con la cabeza en su lugar.</p>
+          <button class="btn btn--line" type="button" data-breath-open><svg aria-hidden="true"><use href="#i-play"/></svg><span data-i18n="breath.cta">Respira con nosotros · 1 min</span></button>
+        </div>
+        <p class="breath__scrollhint" aria-hidden="true" data-i18n="breath.hint">Sigue bajando, despacio</p>
+      </div>
+    </section>
+
+    <!-- 04 Horario -->
+    <section class="sched" id="horario" aria-labelledby="sched-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <div>
+            <p class="kicker"><span>04</span><span data-i18n="sched.k">Horario</span></p>
+            <h2 class="h2" id="sched-title" data-reveal="words" data-i18n="sched.title">Elige tu hora. <em>Nosotros ponemos el fuego.</em></h2>
+          </div>
+          <div class="sec-head__aside">
+            <p data-i18n="sched.lead">Cupo limitado por clase para que el coach vea cada repetición. Reserva por WhatsApp en diez segundos.</p>
+            <p class="clock"><svg aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="sched.now">Ahora en Colima</span> <b data-clock>—</b></p>
+          </div>
+        </header>
+
+        <div class="sched__controls">
+          <div class="days" role="tablist" aria-label="Día de la semana" data-i18n-attr="aria-label:sched.days" data-days></div>
+          <div class="chips" role="group" aria-label="Filtrar por disciplina" data-i18n-attr="aria-label:sched.filter" data-filters>
+            <button type="button" class="chip" aria-pressed="true" data-filter="all" data-i18n="sched.all">Todas</button>
+            <button type="button" class="chip chip--f" aria-pressed="false" data-filter="f"><svg aria-hidden="true"><use href="#i-flame"/></svg><span data-i18n="sched.f">Fuerza</span></button>
+            <button type="button" class="chip chip--c" aria-pressed="false" data-filter="c"><svg aria-hidden="true"><use href="#i-wind"/></svg><span data-i18n="sched.c">Yoga</span></button>
+          </div>
+        </div>
+
+        <div class="sched__panel" role="tabpanel" data-sched-panel tabindex="0">
+          <ol class="slots" data-slots></ol>
+          <p class="slots__empty" data-slots-empty hidden data-i18n="sched.empty">No hay clases de este tipo ese día. Prueba con otro filtro.</p>
+        </div>
+        <p class="sched__note" data-i18n="sched.note">Llega 10 minutos antes a tu primera clase. Si no puedes asistir, avísanos con 2 horas de anticipación para liberar tu lugar.</p>
+      </div>
+    </section>
+
+    <!-- 05 Membresías -->
+    <section class="plans" id="membresias" aria-labelledby="plans-title">
+      <div class="wrap">
+        <header class="sec-head sec-head--center">
+          <p class="kicker"><span>05</span><span data-i18n="plans.k">Membresías</span></p>
+          <h2 class="h2" id="plans-title" data-reveal="words" data-i18n="plans.title">Sin contratos eternos. <em>Con resultados que sí duran.</em></h2>
+          <div class="billing" role="radiogroup" aria-label="Periodo de pago" data-i18n-attr="aria-label:plans.period" data-billing>
+            <span class="billing__pill" aria-hidden="true"></span>
+            <label><input type="radio" name="billing" value="1" checked><span data-i18n="plans.m">Mensual</span></label>
+            <label><input type="radio" name="billing" value="3"><span data-i18n="plans.q">Trimestral</span><small>−10%</small></label>
+            <label><input type="radio" name="billing" value="12"><span data-i18n="plans.y">Anual</span><small>−20%</small></label>
+          </div>
+        </header>
+
+        <div class="plans__grid">
+          <article class="plan" data-reveal="up" data-plan="drop">
+            <p class="plan__tone tone"><svg aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="p1.tone">Sin membresía</span></p>
+            <h3 class="plan__name" data-i18n="p1.name">Clase suelta</h3>
+            <p class="plan__desc" data-i18n="p1.desc">Para visitas, viajes de trabajo o probar otra disciplina.</p>
+            <p class="plan__price"><span class="plan__amt" data-amt="220">$220</span><span class="plan__per" data-i18n="plans.class">/clase</span></p>
+            <p class="plan__bill" data-i18n="p1.bill">Válida 30 días · cualquier disciplina</p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p1.f1">Acceso a una clase</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p1.f2">Regaderas y lockers</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p1.f3">Paquete de 10 por $1,900</span></li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" data-plan-cta="drop" href="#prueba" data-i18n="plans.cta1">Comprar clase</a>
+          </article>
+
+          <article class="plan" data-reveal="up" style="--d:1" data-plan="calma">
+            <p class="plan__tone tone tone--c"><svg aria-hidden="true"><use href="#i-wind"/></svg><span data-i18n="tone.c">Calma</span></p>
+            <h3 class="plan__name" data-i18n="p2.name">Calma</h3>
+            <p class="plan__desc" data-i18n="p2.desc">Yoga ilimitado: vinyasa, yin, movilidad y respiración.</p>
+            <p class="plan__price"><span class="plan__amt" data-amt="1190">$1,190</span><span class="plan__per" data-i18n="plans.month">/mes</span></p>
+            <p class="plan__bill" data-bill></p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p2.f1">Clases de yoga ilimitadas</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p2.f2">Tapete y props incluidos</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p2.f3">Flow al atardecer en la terraza</span></li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" data-plan-cta="calma" href="#prueba" data-i18n="plans.cta">Elegir plan</a>
+          </article>
+
+          <article class="plan" data-reveal="up" style="--d:2" data-plan="fuego">
+            <p class="plan__tone tone tone--f"><svg aria-hidden="true"><use href="#i-flame"/></svg><span data-i18n="tone.f">Fuego</span></p>
+            <h3 class="plan__name" data-i18n="p3.name">Fuego</h3>
+            <p class="plan__desc" data-i18n="p3.desc">Fuerza ilimitada: CrossFit, halterofilia, engine y open gym.</p>
+            <p class="plan__price"><span class="plan__amt" data-amt="1490">$1,490</span><span class="plan__per" data-i18n="plans.month">/mes</span></p>
+            <p class="plan__bill" data-bill></p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p3.f1">Clases de fuerza ilimitadas</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p3.f2">Open gym de 12:00 a 17:00</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p3.f3">Programación para el Open</span></li>
+            </ul>
+            <a class="btn btn--ghost plan__cta" data-plan-cta="fuego" href="#prueba" data-i18n="plans.cta">Elegir plan</a>
+          </article>
+
+          <article class="plan plan--featured" data-reveal="up" style="--d:3" data-plan="total">
+            <span class="plan__glow" aria-hidden="true"></span>
+            <p class="plan__badge" data-i18n="p4.badge">El favorito</p>
+            <h3 class="plan__name" data-i18n="p4.name">Ígnea Total</h3>
+            <p class="plan__desc" data-i18n="p4.desc">Todo el estudio, sin límites. Fuerza por la mañana, yoga por la noche.</p>
+            <p class="plan__price"><span class="plan__amt" data-amt="1790">$1,790</span><span class="plan__per" data-i18n="plans.month">/mes</span></p>
+            <p class="plan__bill" data-bill></p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p4.f1">Todas las clases, ilimitadas</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p4.f2">Valoración InBody cada mes</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="p4.f3">Toalla, lockers y 2 pases de invitado</span></li>
+            </ul>
+            <a class="btn btn--lava plan__cta" data-plan-cta="total" href="#prueba" data-i18n="plans.cta">Elegir plan</a>
+          </article>
+        </div>
+        <p class="plans__note"><svg aria-hidden="true"><use href="#i-star"/></svg><span data-i18n="plans.note">Inscripción $0 en noviembre · Primera clase gratis · Precios en MXN con IVA incluido</span></p>
+      </div>
+    </section>
+
+    <!-- 06 Coaches -->
+    <section class="coaches" id="coaches" aria-labelledby="coaches-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <div>
+            <p class="kicker"><span>06</span><span data-i18n="coaches.k">Coaches</span></p>
+            <h2 class="h2" id="coaches-title" data-reveal="words" data-i18n="coaches.title">Te corrigen la técnica. <em>Y también el ánimo.</em></h2>
+          </div>
+          <p class="sec-head__aside" data-i18n="coaches.lead">Nueve coaches certificados, de la plataforma al tapete. Aquí te presentamos a quienes dirigen cada disciplina.</p>
+        </header>
+        <div class="coaches__grid">
+          <article class="coach" data-reveal="up">
+            <div class="coach__img lq lq-c-renata"><img src="assets/img/c-renata-480x600.webp" srcset="assets/img/c-renata-480x600.webp 480w, assets/img/c-renata-700x875.webp 700w" sizes="(min-width: 1000px) 23vw, (min-width: 640px) 45vw, 92vw" width="700" height="875" loading="lazy" decoding="async" alt="Renata Ochoa, head coach de CrossFit, en el piso del gimnasio" data-i18n-attr="alt:c1.alt" data-fade></div>
+            <p class="coach__role tone tone--f" data-i18n="c1.role">Head coach · CrossFit</p>
+            <h3 class="coach__name">Renata Ochoa</h3>
+            <ul class="coach__certs"><li>CF-L3</li><li data-i18n="c1.cert2">Gimnásticos</li><li data-i18n="c1.cert3">11 años</li></ul>
+            <p class="coach__quote" data-i18n="c1.quote">“Escalamos el WOD, nunca la exigencia.”</p>
+          </article>
+          <article class="coach" data-reveal="up" style="--d:1">
+            <div class="coach__img lq lq-c-diego"><img src="assets/img/c-diego-480x600.webp" srcset="assets/img/c-diego-480x600.webp 480w, assets/img/c-diego-700x875.webp 700w" sizes="(min-width: 1000px) 23vw, (min-width: 640px) 45vw, 92vw" width="700" height="875" loading="lazy" decoding="async" alt="Diego Larios, coach de halterofilia, sentado junto a la plataforma" data-i18n-attr="alt:c2.alt" data-fade></div>
+            <p class="coach__role tone tone--f" data-i18n="c2.role">Halterofilia &amp; fuerza</p>
+            <h3 class="coach__name">Diego Larios</h3>
+            <ul class="coach__certs"><li>USAW L2</li><li data-i18n="c2.cert2">Ex seleccionado estatal</li></ul>
+            <p class="coach__quote" data-i18n="c2.quote">“La barra no miente: técnica primero, kilos después.”</p>
+          </article>
+          <article class="coach" data-reveal="up" style="--d:2">
+            <div class="coach__img lq lq-c-ximena"><img src="assets/img/c-ximena-480x600.webp" srcset="assets/img/c-ximena-480x600.webp 480w, assets/img/c-ximena-700x875.webp 700w" sizes="(min-width: 1000px) 23vw, (min-width: 640px) 45vw, 92vw" width="700" height="875" loading="lazy" decoding="async" alt="Ximena Ceballos, maestra de yoga, con las manos juntas y los ojos cerrados" data-i18n-attr="alt:c3.alt" data-fade></div>
+            <p class="coach__role tone tone--c" data-i18n="c3.role">Vinyasa &amp; Yin</p>
+            <h3 class="coach__name">Ximena Ceballos</h3>
+            <ul class="coach__certs"><li>RYT-500</li><li>Rishikesh</li><li data-i18n="c3.cert3">Yin 100 h</li></ul>
+            <p class="coach__quote" data-i18n="c3.quote">“Respirar también se entrena. Y se nota.”</p>
+          </article>
+          <article class="coach" data-reveal="up" style="--d:3">
+            <div class="coach__img lq lq-c-marco"><img src="assets/img/c-marco-480x600.webp" srcset="assets/img/c-marco-480x600.webp 480w, assets/img/c-marco-700x875.webp 700w" sizes="(min-width: 1000px) 23vw, (min-width: 640px) 45vw, 92vw" width="700" height="875" loading="lazy" decoding="async" alt="Marco Anguiano, coach de acondicionamiento, retrato en el gimnasio" data-i18n-attr="alt:c4.alt" data-fade></div>
+            <p class="coach__role tone tone--f" data-i18n="c4.role">Engine &amp; acondicionamiento</p>
+            <h3 class="coach__name">Marco Anguiano</h3>
+            <ul class="coach__certs"><li>CF-L2</li><li>HYROX</li><li data-i18n="c4.cert3">Nutrición deportiva</li></ul>
+            <p class="coach__quote" data-i18n="c4.quote">“Tu motor crece cuando dejas de negociar contigo.”</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 Comunidad -->
+    <section class="voices" id="comunidad" aria-labelledby="voices-title">
+      <div class="wrap voices__grid">
+        <div class="voices__side">
+          <p class="kicker"><span>07</span><span data-i18n="voices.k">Comunidad</span></p>
+          <h2 class="h2" id="voices-title" data-reveal="words" data-i18n="voices.title">Lo dicen <em>quienes ya arden.</em></h2>
+          <div class="rating">
+            <p class="rating__num">4.9</p>
+            <p class="rating__stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></p>
+            <p class="rating__src" data-i18n="voices.rating">212 reseñas en Google</p>
+          </div>
+        </div>
+        <div class="voices__main" data-voices aria-roledescription="carrusel" data-i18n-attr="aria-roledescription:voices.carousel">
+          <div class="voices__stage" aria-live="polite" data-voices-stage></div>
+          <div class="voices__nav">
+            <button type="button" class="round" data-voices-prev aria-label="Testimonio anterior" data-i18n-attr="aria-label:voices.prev"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+            <p class="voices__count" aria-hidden="true"><b data-voices-i>01</b> / <span data-voices-n>03</span></p>
+            <button type="button" class="round" data-voices-next aria-label="Testimonio siguiente" data-i18n-attr="aria-label:voices.next"><svg aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 Clase de prueba -->
+    <section class="trial" id="prueba" aria-labelledby="trial-title">
+      <div class="wrap trial__grid">
+        <div class="trial__media">
+          <div class="frame lq lq-prueba" data-reveal="mask">
+            <img src="assets/img/prueba-600x750.webp" srcset="assets/img/prueba-600x750.webp 600w, assets/img/prueba-900x1125.webp 900w" sizes="(min-width: 960px) 40vw, 92vw" width="900" height="1125" loading="lazy" decoding="async" alt="Mancuerna sobre el piso negro del gimnasio, en blanco y negro" data-i18n-attr="alt:trial.alt" data-fade>
+          </div>
+          <div class="trial__expect">
+            <p class="trial__expect-k" data-i18n="trial.expect">Qué esperar</p>
+            <ol>
+              <li data-i18n="trial.e1">Llegas 10 minutos antes y conoces el espacio.</li>
+              <li data-i18n="trial.e2">Tu coach revisa movilidad, lesiones y objetivos.</li>
+              <li data-i18n="trial.e3">Entrenas con el grupo, a tu nivel. Sin compromiso.</li>
+            </ol>
+          </div>
+        </div>
+
+        <form class="trial__form" novalidate data-trial>
+          <p class="kicker"><span>08</span><span data-i18n="trial.k">Clase de prueba</span></p>
+          <h2 class="h2" id="trial-title" data-reveal="words" data-i18n="trial.title">Tu primera clase <em>va por nuestra cuenta.</em></h2>
+          <p class="trial__lead" data-i18n="trial.lead">Déjanos tus datos y te confirmamos lugar por WhatsApp en menos de una hora (horario del estudio).</p>
+
+          <div class="errsum" data-errsum tabindex="-1" hidden>
+            <p data-i18n="form.errsum">Revisa estos campos:</p>
+            <ul data-errsum-list></ul>
+          </div>
+
+          <div class="field">
+            <label for="f-name"><span data-i18n="form.name">Nombre</span> <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="field__err" id="e-name" data-err-for="name"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone"><span data-i18n="form.phone">WhatsApp</span> <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="h-phone e-phone" placeholder="312 123 4567">
+            <p class="field__help" id="h-phone" data-i18n="form.phoneHelp">10 dígitos. Solo lo usamos para confirmar tu clase.</p>
+            <p class="field__err" id="e-phone" data-err-for="phone"></p>
+          </div>
+
+          <fieldset class="seg">
+            <legend data-i18n="form.interest">¿Qué quieres probar?</legend>
+            <div class="seg__opts">
+              <label><input type="radio" name="interest" value="f" checked><span><svg aria-hidden="true"><use href="#i-flame"/></svg><span data-i18n="sched.f">Fuerza</span></span></label>
+              <label><input type="radio" name="interest" value="c"><span><svg aria-hidden="true"><use href="#i-wind"/></svg><span data-i18n="sched.c">Yoga</span></span></label>
+              <label><input type="radio" name="interest" value="b"><span data-i18n="form.both">Las dos</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="seg">
+            <legend data-i18n="form.when">¿Cuándo te acomoda?</legend>
+            <div class="seg__opts seg__opts--4">
+              <label><input type="radio" name="when" value="am" checked><span data-i18n="form.am">Mañana</span></label>
+              <label><input type="radio" name="when" value="noon"><span data-i18n="form.noon">Mediodía</span></label>
+              <label><input type="radio" name="when" value="pm"><span data-i18n="form.pm">Tarde</span></label>
+              <label><input type="radio" name="when" value="night"><span data-i18n="form.night">Noche</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="f-level" data-i18n="form.level">Tu experiencia</label>
+            <div class="select">
+              <select id="f-level" name="level">
+                <option value="0" data-i18n="form.l0">Nunca he entrenado</option>
+                <option value="1" data-i18n="form.l1">Entreno a veces</option>
+                <option value="2" data-i18n="form.l2">Entreno seguido</option>
+                <option value="3" data-i18n="form.l3">Vengo de otro box o estudio</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn btn--lava btn--block" type="submit" data-trial-submit><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="form.submit">Agendar por WhatsApp</span></button>
+          <p class="trial__legal" data-i18n="form.legal">Al enviar se abrirá WhatsApp con tu mensaje listo. No guardamos tus datos en este sitio.</p>
+
+          <div class="trial__done" data-trial-done hidden tabindex="-1">
+            <span class="trial__check"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
+            <p class="trial__done-t" data-i18n="form.doneT">¡Listo! Tu lugar está casi apartado.</p>
+            <p data-i18n="form.doneP">Si WhatsApp no se abrió, toca el botón para enviar tu mensaje.</p>
+            <a class="btn btn--lava" data-trial-wa href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="form.open">Abrir WhatsApp</span></a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 09 Contacto / cierre -->
+    <section class="close" id="contacto" aria-labelledby="close-title" data-close>
+      <picture class="close__bg lq lq-cierre" aria-hidden="true">
+        <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/cierre-800x1300.webp" width="800" height="1300">
+        <img src="assets/img/cierre-1920x1100.webp" width="1920" height="1100" loading="lazy" decoding="async" alt="" data-fade>
+      </picture>
+      <div class="wrap close__inner">
+        <p class="kicker"><span>09</span><span data-i18n="close.k">Visítanos</span></p>
+        <h2 class="close__title" id="close-title" data-reveal="words" data-i18n="close.title">Entre dos volcanes, <em>un lugar para arder y respirar.</em></h2>
+        <div class="close__cards">
+          <div class="ccard" data-reveal="up">
+            <p class="ccard__k"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="close.where">Dónde</span></p>
+            <p>Av. Ignacio Sandoval 1520<br>Jardines de Vista Hermosa<br>Colima, Col.</p>
+            <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Ignacio%20Sandoval%2C%20Colima" target="_blank" rel="noopener"><span data-i18n="close.map">Cómo llegar</span><svg aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+          </div>
+          <div class="ccard" data-reveal="up" style="--d:1">
+            <p class="ccard__k"><svg aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="close.hours">Horario</span></p>
+            <dl class="hours">
+              <div><dt data-i18n="close.wk">Lun – Vie</dt><dd>5:30 – 21:30</dd></div>
+              <div><dt data-i18n="close.sat">Sábado</dt><dd>7:00 – 14:00</dd></div>
+              <div><dt data-i18n="close.sun">Domingo</dt><dd>8:00 – 12:00</dd></div>
+            </dl>
+            <p class="status status--block" data-status><span class="status__dot"></span><span data-status-text>Abierto</span></p>
+          </div>
+          <div class="ccard" data-reveal="up" style="--d:2">
+            <p class="ccard__k"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="close.talk">Escríbenos</span></p>
+            <ul class="contact">
+              <li><a href="#" data-wa-link="wa.hello" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>312 000 0000</a></li>
+              <li><a href="https://instagram.com/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>@ignea.colima</a></li>
+              <li><a href="mailto:hola@ignea.mx"><svg aria-hidden="true"><use href="#i-mail"/></svg>hola@ignea.mx</a></li>
+            </ul>
+            <p class="ccard__extra" data-i18n="close.extra">Estacionamiento propio · Regaderas · Lockers</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <a class="brand brand--foot" href="#top" aria-label="Ígnea, volver arriba" data-i18n-attr="aria-label:foot.top">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand__word">ÍGNEA</span>
+      </a>
+      <p class="foot__tag" data-i18n="foot.tag">Fuerza &amp; Yoga · Colima, Colima</p>
+      <nav class="foot__nav" aria-label="Pie de página" data-i18n-attr="aria-label:foot.nav">
+        <a href="#disciplinas" data-i18n="nav.disc">Disciplinas</a>
+        <a href="#horario" data-i18n="nav.sched">Horario</a>
+        <a href="#membresias" data-i18n="nav.plans">Membresías</a>
+        <a href="#prueba" data-i18n="cta.trial">Clase de prueba</a>
+      </nav>
+      <p class="foot__legal">© 2026 Ígnea Fuerza &amp; Yoga · <span data-i18n="foot.demo">Sitio de demostración: nombres, precios y datos de contacto son ficticios.</span></p>
+      <a class="round round--up" href="#top" aria-label="Volver arriba" data-i18n-attr="aria-label:foot.up"><svg aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="#" data-wa-link="wa.hello" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-i18n-attr="aria-label:wa.float"><svg aria-hidden="true"><use href="#i-chat"/></svg></a>
+
+  <!-- Respiración guiada (1 minuto) -->
+  <dialog class="guide" data-guide aria-labelledby="guide-title">
+    <div class="guide__inner">
+      <button class="round guide__close" type="button" data-guide-close aria-label="Cerrar" data-i18n-attr="aria-label:guide.close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+      <p class="kicker"><span data-i18n="guide.k">Respiración 4 · 4 · 6</span></p>
+      <h2 class="guide__title" id="guide-title" data-i18n="guide.title">Un minuto para ti</h2>
+      <div class="breath__orb guide__orb" aria-hidden="true">
+        <span class="orb__halo"></span>
+        <span class="orb__ring"></span>
+        <span class="orb__core"></span>
+        <span class="orb__phase" data-phase="0" data-i18n="breath.in">Inhala</span>
+        <span class="orb__phase" data-phase="1" data-i18n="breath.hold">Sostén</span>
+        <span class="orb__phase" data-phase="2" data-i18n="breath.out">Exhala</span>
+        <span class="orb__count" data-guide-count>4</span>
+      </div>
+      <p class="guide__status" aria-live="polite" data-guide-status></p>
+      <div class="guide__bar" aria-hidden="true"><i data-guide-bar></i></div>
+      <button class="btn btn--line" type="button" data-guide-toggle><span data-guide-toggle-t data-i18n="guide.pause">Pausar</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

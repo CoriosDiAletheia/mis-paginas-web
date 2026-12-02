@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pelágica · Expediciones marinas en Los Cabos</title>
+<meta name="description" content="Avistamiento de ballenas, buceo en Cabo Pulmo, tiburón ballena, lobos marinos y snorkel en Los Cabos, B.C.S. Grupos de máximo 8 con biólogos a bordo.">
+<meta name="theme-color" content="#0a2a44">
+<script>
+  // Intro solo en la primera visita de la sesión; idioma guardado
+  (function () {
+    var h = document.documentElement;
+    h.classList.remove('no-js');
+    h.classList.add('js');
+    try {
+      var l = localStorage.getItem('pelagica-lang');
+      if (l === 'en' || l === 'es') h.lang = l;
+      else if (!l && /^en\b/i.test(navigator.language || '')) h.lang = 'en';
+    } catch (e) {}
+    var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var seen = false;
+    try { seen = sessionStorage.getItem('pelagica-intro') === '1'; } catch (e) {}
+    if (!rm && !seen) h.classList.add('is-intro');
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..500&family=Hanken+Grotesk:wght@400..600&family=DM+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" href="assets/img/hero-2000x1250.webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/hero-800x1400.webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/lqip.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230a2a44'/%3E%3Cpath d='M5 17c3 0 3-2.4 5.5-2.4S13.5 17 16 17s3-2.4 5.5-2.4S24 17 27 17' fill='none' stroke='%23ff5b3a' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4.5v15M6 13.5l6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 5.5L8.5 12l6.5 6.5"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c1.8.7 3 2.4 3.5 5.2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.4 18.6z"/><path d="M9.2 9.3c.2 1.9 1.8 3.8 3.9 4.6l1.2-1.1 1.8.9-.4 1.6c-3.6.3-7.3-3.3-7.4-6.9l1.6-.5 1 1.7z" stroke-width="1.2"/></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"/></symbol>
+    <symbol id="i-boat" viewBox="0 0 24 24"><path d="M3 15.5l2 4.5h14l2-4.5zM12 3.5v12M12 4.5l6 9h-6"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M14 14.5V5a2 2 0 0 0-4 0v9.5a4 4 0 1 0 4 0z"/><path d="M12 11v6"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 6 12 6s9.5 6 9.5 6S18 18 12 18 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8.5h11a3 3 0 1 0-3-3M3 12.5h15a3 3 0 1 1-3 3M3 16.5h6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8L3.5 9.7l5.9-.8z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.25" fill="none"/><path d="M5.5 21.5c3.6 0 3.6-2.9 7.25-2.9S16.4 21.5 20 21.5s3.6-2.9 7.25-2.9 3.65 2.9 7.25 2.9"/><path d="M20 11.5c-1.6 1.8-1.6 3.6 0 5.4 1.6-1.8 1.6-3.6 0-5.4z" fill="currentColor" stroke="none" opacity=".9"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+<!-- Intro: subes desde 40 m hasta la superficie -->
+<div class="intro" data-intro aria-hidden="true">
+  <div class="intro__inner">
+    <p class="intro__depth mono"><span data-intro-depth>40</span> m</p>
+    <p class="intro__word">Pelágica</p>
+    <p class="intro__tag mono" data-i18n="intro.tag">Expediciones marinas · Los Cabos</p>
+  </div>
+  <svg class="intro__wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v38c-120 0-180 26-360 26S900 22 720 22 480 52 300 52 120 30 0 38z"/></svg>
+</div>
+
+<div class="progress" aria-hidden="true"><span data-progress></span></div>
+<canvas class="snow" data-snow aria-hidden="true"></canvas>
+
+<!-- Medidor de profundidad (escritorio) -->
+<div class="gauge" data-gauge aria-hidden="true">
+  <span class="gauge__top mono">0 m</span>
+  <div class="gauge__rail"><span class="gauge__fill" data-gauge-fill></span><span class="gauge__dot" data-gauge-dot></span></div>
+  <span class="gauge__bot mono">40 m</span>
+  <p class="gauge__read mono"><b><span data-gauge-m>0</span> m</b><span data-gauge-zone>Superficie</span></p>
+</div>
+
+<header class="nav" data-nav>
+  <a class="brand" href="#top" aria-label="Pelágica, inicio" data-i18n-attr="aria-label:nav.home">
+    <svg class="brand__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+    <span class="brand__word">Pelágica</span>
+    <span class="brand__depth mono" aria-hidden="true"><b data-nav-m>0</b> m</span>
+  </a>
+  <nav class="nav__links" aria-label="Principal" data-i18n-attr="aria-label:nav.main">
+    <a href="#expediciones" data-i18n="nav.tours">Expediciones</a>
+    <a href="#descenso" data-i18n="nav.dive">El descenso</a>
+    <a href="#mapa" data-i18n="nav.map">Mapa</a>
+    <a href="#temporadas" data-i18n="nav.seasons">Temporadas</a>
+    <a href="#preguntas" data-i18n="nav.faq">Preguntas</a>
+  </nav>
+  <div class="nav__end">
+    <button class="lang" type="button" data-lang-toggle><span data-lang-label>EN</span></button>
+    <a class="btn btn--buoy btn--sm nav__cta" href="#reservar" data-i18n="nav.book">Reservar</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+      <span class="sr" data-burger-label>Abrir menú</span><i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-menu hidden>
+  <nav aria-label="Menú móvil" data-i18n-attr="aria-label:nav.mobile">
+    <a href="#expediciones"><span class="mono">05 m</span><span data-i18n="nav.tours">Expediciones</span></a>
+    <a href="#descenso"><span class="mono">12 m</span><span data-i18n="nav.dive">El descenso</span></a>
+    <a href="#mapa"><span class="mono">30 m</span><span data-i18n="nav.map">Mapa</span></a>
+    <a href="#temporadas"><span class="mono">33 m</span><span data-i18n="nav.seasons">Temporadas</span></a>
+    <a href="#reservar"><span class="mono">38 m</span><span data-i18n="nav.book">Reservar</span></a>
+    <a href="#preguntas"><span class="mono">40 m</span><span data-i18n="nav.faq">Preguntas</span></a>
+  </nav>
+  <p class="menu__foot mono" data-i18n="menu.addr">Muelle 3, Marina Cabo San Lucas · Todos los días 6:00–19:00</p>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO: la línea del agua ============ -->
+  <section class="hero" id="top" data-hero aria-labelledby="hero-title">
+    <div class="hero__stage">
+      <div class="hero__media lq lq-hero">
+        <picture>
+          <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/hero-800x1400.webp">
+          <source srcset="assets/img/hero-1200x750.webp 1200w, assets/img/hero-2000x1250.webp 2000w" sizes="100vw">
+          <img src="assets/img/hero-2000x1250.webp" width="2000" height="1250" fetchpriority="high" decoding="async" data-fade data-hero-img
+               alt="El Arco de Cabo San Lucas sobre agua turquesa en un día despejado" data-i18n-attr="alt:hero.alt">
+        </picture>
+      </div>
+      <canvas class="hero__water" data-water aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="hero__copy" data-hero-copy>
+        <p class="eyebrow mono"><span>22°52′ N · 109°54′ O</span> <span class="eyebrow__sep">—</span> <span data-i18n="hero.eyebrow">Los Cabos, B.C.S.</span></p>
+        <h1 class="hero__title" id="hero-title" data-hero-title>
+          <span class="ln"><span data-i18n="hero.t1">Baja</span></span>
+          <span class="ln"><em data-i18n="hero.t2">al azul.</em></span>
+        </h1>
+        <p class="hero__lead" data-i18n="hero.lead">Expediciones en el Mar de Cortés y el Pacífico para grupos de máximo ocho: ballenas jorobadas, Cabo Pulmo, tiburón ballena y lobos marinos, siempre con un biólogo a bordo.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--buoy" href="#reservar"><span data-i18n="cta.book">Reservar expedición</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#temporadas" data-i18n="cta.seasons">¿Qué hay este mes?</a>
+        </div>
+      </div>
+
+      <div class="hero__under" data-hero-under aria-hidden="true">
+        <p class="mono" data-i18n="hero.under.m">− 3 m</p>
+        <p class="hero__under-t" data-i18n="hero.under.t">Aquí abajo, <em>el ruido desaparece.</em></p>
+      </div>
+
+      <aside class="today" data-today aria-label="Condiciones de hoy" data-i18n-attr="aria-label:today.label">
+        <p class="today__k mono"><span class="live" aria-hidden="true"></span><span data-today-title>Hoy en Cabo</span></p>
+        <ul class="today__list">
+          <li><svg aria-hidden="true"><use href="#i-temp"/></svg><span data-today-temp>26 °C</span></li>
+          <li><svg aria-hidden="true"><use href="#i-eye"/></svg><span data-today-vis>18 m</span></li>
+        </ul>
+        <p class="today__season" data-today-season></p>
+      </aside>
+
+      <p class="hero__hint mono" data-hint aria-hidden="true">Toca el agua</p>
+      <a class="hero__scroll mono" href="#manifiesto"><span data-i18n="hero.scroll">Desciende</span><svg aria-hidden="true"><use href="#i-down"/></svg></a>
+      <div class="hero__fade" data-hero-fade aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ MANIFIESTO ============ -->
+  <section class="sec man" id="manifiesto" data-theme="light" data-depth="3" aria-labelledby="man-h">
+    <div class="wrap man__grid">
+      <div class="man__text">
+        <p class="eyebrow mono"><span>03 m</span> <span class="eyebrow__sep">—</span> <span id="man-h" data-i18n="man.eyebrow">Quiénes somos</span></p>
+        <p class="man__big" data-scrub data-i18n="man.text">No vendemos paseos en lancha. Te llevamos al punto exacto donde el desierto se acaba y el mar cambia de color, con biólogos, grupos pequeños y el respeto que las ballenas merecen.</p>
+        <ul class="stats">
+          <li data-reveal="up"><b class="stats__n"><span data-count="14">14</span></b><span data-i18n="man.s1">temporadas en el mar de Los Cabos</span></li>
+          <li data-reveal="up"><b class="stats__n"><span data-count="8">8</span></b><span data-i18n="man.s2">personas máximo por embarcación</span></li>
+          <li data-reveal="up"><b class="stats__n"><span data-count="97">97</span><small>%</small></b><span data-i18n="man.s3">de salidas con jorobadas entre enero y marzo</span></li>
+        </ul>
+      </div>
+      <figure class="man__media" data-reveal="rise">
+        <div class="media lq lq-about">
+          <img src="assets/img/about-1000x1250.webp" srcset="assets/img/about-600x750.webp 600w, assets/img/about-1000x1250.webp 1000w"
+               sizes="(min-width: 960px) 38vw, 90vw" width="1000" height="1250" loading="lazy" decoding="async" data-fade
+               alt="Playa del Mar de Cortés donde los cardones del desierto llegan hasta el agua" data-i18n-attr="alt:man.alt">
+        </div>
+        <figcaption class="mono" data-i18n="man.cap">Donde el desierto toca el mar · Bahía de La Paz</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ EXPEDICIONES ============ -->
+  <section class="sec tours" id="expediciones" data-theme="light" data-depth="5" aria-labelledby="tours-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <p class="eyebrow mono"><span>05 m</span> <span class="eyebrow__sep">—</span> <span data-i18n="tours.eyebrow">Expediciones</span></p>
+        <h2 class="h2" id="tours-h" data-reveal="words" data-i18n="tours.title">Seis maneras de <em>entrar al mar.</em></h2>
+        <p class="sec__lead" data-i18n="tours.lead">Todas salen de la Marina de Cabo San Lucas o te recogemos en tu hotel. Precios por persona en grupo compartido; también puedes reservar la embarcación completa.</p>
+      </header>
+      <ol class="tours__list" data-tours></ol>
+    </div>
+    <div class="peek" data-peek aria-hidden="true">
+      <div class="peek__frame"><img alt="" data-peek-a><img alt="" data-peek-b></div>
+    </div>
+  </section>
+
+  <!-- ============ EL DESCENSO (escena fija) ============ -->
+  <section class="dive" id="descenso" data-dive data-depth="8" aria-labelledby="dive-h">
+    <div class="dive__stage">
+      <h2 class="sr" id="dive-h" data-i18n="dive.h">El descenso: de la superficie al azul profundo</h2>
+      <div class="dive__window" data-dive-window>
+        <div class="dive__layer lq lq-d-reef" data-layer="0"><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/d-reef-800x1200.webp"><img src="assets/img/d-reef-1600x1000.webp" width="1600" height="1000" loading="lazy" decoding="async" data-fade alt="Buzo nadando sobre un arrecife de coral iluminado por el sol" data-i18n-attr="alt:dive.a0"></picture></div>
+        <div class="dive__layer lq lq-t-pulmo" data-layer="1"><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/t-pulmo-600x750.webp"><img src="assets/img/t-pulmo-1000x1250.webp" width="1000" height="1250" loading="lazy" decoding="async" data-fade alt="Cardumen de jureles plateados en Cabo Pulmo" data-i18n-attr="alt:dive.a1"></picture></div>
+        <div class="dive__layer lq lq-d-whale" data-layer="2"><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/d-whale-800x1200.webp"><img src="assets/img/d-whale-1600x1000.webp" width="1600" height="1000" loading="lazy" decoding="async" data-fade alt="Ballena jorobada nadando en el azul profundo" data-i18n-attr="alt:dive.a2"></picture></div>
+        <div class="dive__layer lq lq-d-abyss" data-layer="3"><picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/d-abyss-800x1200.webp"><img src="assets/img/d-abyss-1600x1000.webp" width="1600" height="1000" loading="lazy" decoding="async" data-fade alt="Últimos rayos de luz perdiéndose en el agua oscura" data-i18n-attr="alt:dive.a3"></picture></div>
+        <div class="dive__shade" data-dive-shade></div>
+      </div>
+      <div class="dive__ring" data-dive-ring aria-hidden="true"></div>
+      <p class="dive__intro" data-dive-intro aria-hidden="true"><span class="mono">08 m</span><span data-i18n="dive.intro">Respira hondo.</span><span class="mono" data-i18n="dive.introS">Sigue bajando</span></p>
+
+      <div class="dive__meter" aria-hidden="true">
+        <p class="dive__m mono"><b data-dive-m>05</b><span>m</span></p>
+        <div class="dive__ruler" data-dive-ruler></div>
+      </div>
+
+      <div class="dive__chapters">
+        <article class="chap" data-chap="0">
+          <p class="mono">05 m · <span data-i18n="dive.c0.k">El arrecife</span></p>
+          <h3 data-i18n="dive.c0.t">A diez minutos de la marina, <em>el mar ya es otro.</em></h3>
+          <p data-i18n="dive.c0.p">Peces ángel, morenas y tortugas carey en las bahías del corredor. Agua clara, sin corriente: ideal para tu primera vez.</p>
+        </article>
+        <article class="chap" data-chap="1">
+          <p class="mono">12 m · Cabo Pulmo</p>
+          <h3 data-i18n="dive.c1.t">El arrecife que <em>volvió a la vida.</em></h3>
+          <p data-i18n="dive.c1.p">Parque nacional desde 1995. Cuando dejó de pescarse, la vida marina creció más de 400 %. Hoy los cardúmenes de jureles forman tornados a tu alrededor.</p>
+        </article>
+        <article class="chap" data-chap="2">
+          <p class="mono">25 m · <span data-i18n="dive.c2.k">El azul</span></p>
+          <h3 data-i18n="dive.c2.t">Aquí <em>cantan las jorobadas.</em></h3>
+          <p data-i18n="dive.c2.p">De diciembre a abril llegan desde Alaska y Hawái para parir. Bajamos un hidrófono al agua para que escuches su canto desde el bote.</p>
+        </article>
+        <article class="chap" data-chap="3">
+          <p class="mono">30 m · <span data-i18n="dive.c3.k">Al borde del cañón</span></p>
+          <h3 data-i18n="dive.c3.t">Más hondo de lo que ves, <em>más cerca de lo que crees.</em></h3>
+          <p data-i18n="dive.c3.p">Frente a Playa del Amor, el cañón submarino de San Lucas cae a cientos de metros a unos pasos de la arena. Por eso aquí lo grande nada tan cerca.</p>
+        </article>
+      </div>
+      <p class="dive__skip"><a class="mono" href="#mapa" data-i18n="dive.skip">Saltar escena</a></p>
+    </div>
+  </section>
+
+  <!-- ============ MAPA ============ -->
+  <section class="sec map" id="mapa" data-theme="dark" data-depth="30" aria-labelledby="map-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <p class="eyebrow mono"><span>30 m</span> <span class="eyebrow__sep">—</span> <span data-i18n="map.eyebrow">Carta de navegación</span></p>
+        <h2 class="h2" id="map-h" data-reveal="words" data-i18n="map.title">Del Pacífico <em>al Mar de Cortés.</em></h2>
+        <p class="sec__lead" data-i18n="map.lead">Toca un punto para ver la ruta desde la marina, cuánto tardamos y qué vas a encontrar.</p>
+      </header>
+      <div class="map__grid">
+        <div class="chart" data-chart>
+          <svg class="chart__svg" data-chart-svg viewBox="0 0 1000 1040" role="img" aria-labelledby="chart-t">
+            <title id="chart-t" data-i18n="map.svg">Mapa ilustrado del sur de Baja California Sur con los puntos de cada expedición</title>
+          </svg>
+          <div class="chart__pins" data-chart-pins role="radiogroup" aria-label="Destinos" data-i18n-attr="aria-label:map.group"></div>
+          <p class="chart__legend mono" aria-hidden="true"><span class="lg lg--sea"></span><span data-i18n="map.sea">En lancha</span><span class="lg lg--land"></span><span data-i18n="map.land">Por carretera</span></p>
+        </div>
+        <article class="spot" data-spot aria-live="polite">
+          <div class="spot__media"><img alt="" data-spot-img width="600" height="750" decoding="async"></div>
+          <div class="spot__body">
+            <p class="spot__coord mono" data-spot-coord></p>
+            <h3 class="spot__name" data-spot-name></h3>
+            <p class="spot__desc" data-spot-desc></p>
+            <dl class="spot__facts">
+              <div><dt class="mono" data-i18n="map.from">Desde la marina</dt><dd data-spot-time></dd></div>
+              <div><dt class="mono" data-i18n="map.best">Mejor época</dt><dd data-spot-best></dd></div>
+            </dl>
+            <div class="spot__ctas">
+              <button class="btn btn--buoy btn--sm" type="button" data-spot-book><span data-i18n="cta.bookThis">Reservar</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              <button class="btn btn--line btn--sm" type="button" data-spot-more data-i18n="map.more">Ver expedición</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEMPORADAS ============ -->
+  <section class="sec seasons" id="temporadas" data-theme="dark" data-depth="33" aria-labelledby="sea-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <p class="eyebrow mono"><span>33 m</span> <span class="eyebrow__sep">—</span> <span data-i18n="sea.eyebrow">Calendario del mar</span></p>
+        <h2 class="h2" id="sea-h" data-reveal="words" data-i18n="sea.title">Cada mes, <em>un mar distinto.</em></h2>
+        <p class="sec__lead" data-i18n="sea.lead">Elige el mes de tu viaje: te decimos quién está en el agua, la temperatura y qué expedición vale más la pena.</p>
+      </header>
+      <div class="sea__grid">
+        <div class="dial" data-dial>
+          <svg class="dial__svg" viewBox="0 0 600 600" data-dial-svg aria-hidden="true"></svg>
+          <div class="dial__months" data-dial-months role="radiogroup" aria-label="Mes del viaje" data-i18n-attr="aria-label:sea.group"></div>
+          <div class="dial__core">
+            <button class="dial__nav" type="button" data-dial-prev aria-label="Mes anterior" data-i18n-attr="aria-label:sea.prev"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+            <div class="dial__center" aria-live="polite">
+              <p class="dial__month" data-dial-month>noviembre</p>
+              <p class="dial__temp mono"><b data-dial-temp>26</b> °C</p>
+              <p class="dial__vis mono" data-dial-vis></p>
+            </div>
+            <button class="dial__nav" type="button" data-dial-next aria-label="Mes siguiente" data-i18n-attr="aria-label:sea.next"><svg aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+          </div>
+        </div>
+        <div class="sea__info">
+          <ul class="species" data-species></ul>
+          <p class="sea__note" data-sea-note></p>
+          <div class="sea__picks">
+            <p class="mono" data-i18n="sea.picks">Recomendado para ese mes</p>
+            <div class="sea__chips" data-sea-picks></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POR QUÉ ============ -->
+  <section class="sec why" id="por-que" data-theme="dark" data-depth="36" aria-labelledby="why-h">
+    <div class="wrap why__grid">
+      <figure class="why__media" data-reveal="rise">
+        <div class="media lq lq-crew">
+          <img src="assets/img/crew-1000x1250.webp" srcset="assets/img/crew-600x750.webp 600w, assets/img/crew-1000x1250.webp 1000w"
+               sizes="(min-width: 960px) 34vw, 90vw" width="1000" height="1250" loading="lazy" decoding="async" data-fade
+               alt="Dos buzos de Pelágica nadando juntos en agua azul" data-i18n-attr="alt:why.alt">
+        </div>
+      </figure>
+      <div>
+        <p class="eyebrow mono"><span>36 m</span> <span class="eyebrow__sep">—</span> <span data-i18n="why.eyebrow">La tripulación</span></p>
+        <h2 class="h2" id="why-h" data-reveal="words" data-i18n="why.title">Lo que no se ve <em>desde el muelle.</em></h2>
+        <ul class="pillars">
+          <li data-reveal="up"><svg aria-hidden="true"><use href="#i-users"/></svg><div><h3 data-i18n="why.p1.t">Ocho personas, nunca más</h3><p data-i18n="why.p1.p">Botes con espacio para moverte, fotografiar y escuchar al guía sin empujones.</p></div></li>
+          <li data-reveal="up"><svg aria-hidden="true"><use href="#i-compass"/></svg><div><h3 data-i18n="why.p2.t">Biólogo marino a bordo</h3><p data-i18n="why.p2.p">Te explica comportamientos, identifica a cada ballena por su cola y registra los avistamientos para la ciencia.</p></div></li>
+          <li data-reveal="up"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><h3 data-i18n="why.p3.t">Avistamiento responsable</h3><p data-i18n="why.p3.p">Seguimos la NOM-131-SEMARNAT: distancia, velocidad y tiempo máximo con cada grupo de ballenas.</p></div></li>
+          <li data-reveal="up"><svg aria-hidden="true"><use href="#i-camera"/></svg><div><h3 data-i18n="why.p4.t">Tus fotos, resueltas</h3><p data-i18n="why.p4.p">Fotógrafo submarino opcional y galería privada lista esa misma noche.</p></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap">
+      <ul class="quotes" data-reveal="up">
+        <li class="quote">
+          <p class="quote__stars" aria-label="5 de 5 estrellas" data-i18n-attr="aria-label:why.stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></p>
+          <blockquote data-i18n="why.q1">“Una madre con su cría pasó debajo del bote. El biólogo bajó el hidrófono y nos quedamos en silencio escuchando. Mis hijos no han dejado de hablar de eso.”</blockquote>
+          <p class="quote__by mono">Megan R. · Calgary</p>
+        </li>
+        <li class="quote">
+          <p class="quote__stars" aria-label="5 de 5 estrellas" data-i18n-attr="aria-label:why.stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></p>
+          <blockquote data-i18n="why.q2">“Buceé en todo el mundo y Cabo Pulmo con ellos está en mi top tres. Logística impecable, desde el hotel hasta la última inmersión.”</blockquote>
+          <p class="quote__by mono">Daniel O. · Ciudad de México</p>
+        </li>
+        <li class="quote">
+          <p class="quote__stars" aria-label="5 de 5 estrellas" data-i18n-attr="aria-label:why.stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></p>
+          <blockquote data-i18n="why.q3">“Nadar con el tiburón ballena fue tranquilo y respetuoso, sin multitudes. Reservamos el bote privado y valió cada dólar.”</blockquote>
+          <p class="quote__by mono">Priya &amp; Sam · Austin</p>
+        </li>
+      </ul>
+      <p class="rating mono" data-i18n="why.rating">4.9 / 5 · 1,240 reseñas verificadas</p>
+    </div>
+  </section>
+
+  <!-- ============ RESERVAR ============ -->
+  <section class="sec book" id="reservar" data-theme="dark" data-depth="38" aria-labelledby="book-h">
+    <div class="wrap">
+      <header class="sec__head">
+        <p class="eyebrow mono"><span>38 m</span> <span class="eyebrow__sep">—</span> <span data-i18n="book.eyebrow">Reservar</span></p>
+        <h2 class="h2" id="book-h" data-reveal="words" data-i18n="book.title">Tu expedición, <em>al precio exacto.</em></h2>
+        <p class="sec__lead" data-i18n="book.lead">Ajusta fecha, grupo y extras y mira el total al instante. Confirmamos por WhatsApp en menos de una hora y solo pedimos un anticipo del 30 %.</p>
+      </header>
+
+      <div class="book__grid">
+        <form class="booker" data-booker novalidate>
+          <ol class="steps" aria-label="Pasos de la reserva" data-i18n-attr="aria-label:book.steps">
+            <li data-dot class="is-current" aria-current="step"><span class="mono">01</span><span data-i18n="book.s0">Expedición</span></li>
+            <li data-dot><span class="mono">02</span><span data-i18n="book.s1">Fecha</span></li>
+            <li data-dot><span class="mono">03</span><span data-i18n="book.s2">Grupo</span></li>
+            <li data-dot><span class="mono">04</span><span data-i18n="book.s3">Datos</span></li>
+          </ol>
+
+          <fieldset class="bstep" data-bstep="0">
+            <legend class="bstep__title" data-i18n="book.q0">¿Qué quieres vivir?</legend>
+            <div class="topts" data-topts></div>
+            <p class="err" data-err="tour" hidden></p>
+          </fieldset>
+
+          <fieldset class="bstep" data-bstep="1" hidden>
+            <legend class="bstep__title" data-i18n="book.q1">¿Qué día salimos?</legend>
+            <div class="cal" data-cal>
+              <div class="cal__head">
+                <button type="button" class="cal__nav" data-cal-prev aria-label="Mes anterior" data-i18n-attr="aria-label:sea.prev"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+                <p class="cal__title" data-cal-title aria-live="polite"></p>
+                <button type="button" class="cal__nav" data-cal-next aria-label="Mes siguiente" data-i18n-attr="aria-label:sea.next"><svg aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+              </div>
+              <div class="cal__wd mono" data-cal-wd aria-hidden="true"></div>
+              <div class="cal__grid" data-cal-grid role="radiogroup" aria-labelledby="cal-legend"></div>
+              <p class="cal__legend mono" id="cal-legend"><span class="k k--ok"></span><span data-i18n="book.avail">Disponible</span><span class="k k--few"></span><span data-i18n="book.few">Pocos lugares</span><span class="k k--off"></span><span data-i18n="book.off">Fuera de temporada o lleno</span></p>
+            </div>
+            <p class="err" data-err="date" hidden></p>
+            <div class="times">
+              <p class="field__label" id="times-l" data-i18n="book.time">Hora de salida</p>
+              <div class="times__list" data-times role="radiogroup" aria-labelledby="times-l"></div>
+            </div>
+            <p class="err" data-err="time" hidden></p>
+          </fieldset>
+
+          <fieldset class="bstep" data-bstep="2" hidden>
+            <legend class="bstep__title" data-i18n="book.q2">¿Quiénes van?</legend>
+            <div class="mode" role="radiogroup" aria-label="Tipo de salida" data-i18n-attr="aria-label:book.mode">
+              <label class="mode__opt"><input type="radio" name="mode" value="shared" checked><span><b data-i18n="book.shared">Compartida</b><small data-i18n="book.sharedS">Precio por persona, grupo de máx. 8</small></span></label>
+              <label class="mode__opt"><input type="radio" name="mode" value="private"><span><b data-i18n="book.private">Privada</b><small data-i18n="book.privateS">La embarcación solo para ustedes</small></span></label>
+            </div>
+            <div class="people">
+              <div class="stepper" data-stepper="adults">
+                <div><p class="stepper__k" id="ad-l" data-i18n="book.adults">Adultos</p><p class="stepper__s" data-i18n="book.adultsS">12 años o más</p></div>
+                <div class="stepper__ctl">
+                  <button type="button" data-dec aria-label="Quitar un adulto" data-i18n-attr="aria-label:book.adDec"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
+                  <output data-val aria-labelledby="ad-l" aria-live="polite">2</output>
+                  <button type="button" data-inc aria-label="Agregar un adulto" data-i18n-attr="aria-label:book.adInc"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div>
+              <div class="stepper" data-stepper="kids">
+                <div><p class="stepper__k" id="kid-l" data-i18n="book.kids">Niños</p><p class="stepper__s" data-kids-note data-i18n="book.kidsS">6 a 11 años · 30 % menos</p></div>
+                <div class="stepper__ctl">
+                  <button type="button" data-dec aria-label="Quitar un niño" data-i18n-attr="aria-label:book.kdDec"><svg aria-hidden="true"><use href="#i-minus"/></svg></button>
+                  <output data-val aria-labelledby="kid-l" aria-live="polite">0</output>
+                  <button type="button" data-inc aria-label="Agregar un niño" data-i18n-attr="aria-label:book.kdInc"><svg aria-hidden="true"><use href="#i-plus"/></svg></button>
+                </div>
+              </div>
+              <p class="people__note mono" data-people-note></p>
+            </div>
+            <div class="extras">
+              <p class="field__label" data-i18n="book.extras">Extras</p>
+              <div class="extras__list" data-extras></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="bstep" data-bstep="3" hidden>
+            <legend class="bstep__title" data-i18n="book.q3">¿A nombre de quién?</legend>
+            <div class="fields">
+              <div class="field">
+                <label class="field__label" for="b-name"><span data-i18n="book.name">Nombre completo</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="b-name" name="b-name" type="text" autocomplete="name" required aria-describedby="e-name">
+                <p class="err" id="e-name" data-err="name" hidden></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="b-email"><span data-i18n="book.email">Correo</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="b-email" name="b-email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+                <p class="err" id="e-email" data-err="email" hidden></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="b-phone"><span data-i18n="book.phone">WhatsApp</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="b-phone" name="b-phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="h-phone e-phone">
+                <p class="hint" id="h-phone" data-i18n="book.phoneH">Con lada de tu país, por ejemplo +1 403 555 0123</p>
+                <p class="err" id="e-phone" data-err="phone" hidden></p>
+              </div>
+              <div class="field">
+                <label class="field__label" for="b-hotel" data-i18n="book.hotel">Hotel o zona (opcional)</label>
+                <input id="b-hotel" name="b-hotel" type="text" autocomplete="off">
+              </div>
+              <div class="field field--full">
+                <label class="field__label" for="b-notes" data-i18n="book.notes">Algo que debamos saber (opcional)</label>
+                <textarea id="b-notes" name="b-notes" rows="3"></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="bstep bstep--done" data-bstep="4" hidden tabindex="-1">
+            <p class="done__k mono" data-i18n="book.doneK">Solicitud lista</p>
+            <h3 class="done__t" data-done-title>Nos vemos en el muelle.</h3>
+            <p data-i18n="book.doneP">Envíanos el resumen por WhatsApp para apartar tu lugar. Te respondemos con el enlace de pago del anticipo y la ubicación exacta del muelle.</p>
+            <dl class="done__sum" data-summary></dl>
+            <div class="done__ctas">
+              <a class="btn btn--buoy" href="#" target="_blank" rel="noopener" data-wa-confirm><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="book.wa">Confirmar por WhatsApp</span></a>
+              <button class="btn btn--line" type="button" data-book-again data-i18n="book.again">Hacer otra reserva</button>
+            </div>
+          </div>
+
+          <div class="booker__nav" data-booker-nav>
+            <button class="btn btn--line" type="button" data-bprev hidden><svg class="flip" aria-hidden="true"><use href="#i-arrow"/></svg><span data-i18n="book.back">Atrás</span></button>
+            <p class="booker__mini mono"><span data-i18n="book.total">Total</span> <b data-mini-total>$0</b></p>
+            <button class="btn btn--buoy" type="submit" data-bnext><span data-bnext-label>Continuar</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </form>
+
+        <aside class="ticket" data-ticket aria-labelledby="ticket-h">
+          <div class="ticket__top">
+            <p class="ticket__k mono" id="ticket-h" data-i18n="book.pass">Pase de abordar</p>
+            <p class="ticket__tour" data-t-tour>—</p>
+            <dl class="ticket__meta mono">
+              <div><dt data-i18n="book.tDate">Fecha</dt><dd data-t-date>—</dd></div>
+              <div><dt data-i18n="book.tTime">Salida</dt><dd data-t-time>—</dd></div>
+              <div><dt data-i18n="book.tGroup">Grupo</dt><dd data-t-group>—</dd></div>
+              <div><dt data-i18n="book.tMode">Tipo</dt><dd data-t-mode>—</dd></div>
+            </dl>
+          </div>
+          <div class="ticket__perf" aria-hidden="true"></div>
+          <div class="ticket__bottom">
+            <ul class="ticket__lines" data-t-lines></ul>
+            <p class="ticket__total"><span data-i18n="book.total">Total</span><b class="mono" data-t-total>$0</b></p>
+            <p class="ticket__sub mono"><span data-t-dep></span><span data-t-mxn></span></p>
+            <p class="ticket__fine" data-i18n="book.fine">Cancelación gratis hasta 48 h antes. Si el capitán de puerto cierra el puerto, te devolvemos todo o cambiamos la fecha.</p>
+          </div>
+          <p class="sr" aria-live="polite" data-t-live></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PREGUNTAS + FINAL ============ -->
+  <section class="sec faq" id="preguntas" data-theme="dark" data-depth="40" aria-labelledby="faq-h">
+    <div class="wrap faq__grid">
+      <header>
+        <p class="eyebrow mono"><span>40 m</span> <span class="eyebrow__sep">—</span> <span data-i18n="faq.eyebrow">Preguntas</span></p>
+        <h2 class="h2" id="faq-h" data-reveal="words" data-i18n="faq.title">Antes de <em>zarpar.</em></h2>
+      </header>
+      <div class="faq__list">
+        <details class="qa"><summary><span data-i18n="faq.q1">¿Qué incluye cada expedición?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="qa__a"><p data-i18n="faq.a1">Capitán y guía certificados, biólogo marino, equipo de snorkel o buceo según la salida, chalecos, agua, fruta y seguro de pasajero. Los cargos de parque nacional ya vienen en tu total.</p></div></details>
+        <details class="qa"><summary><span data-i18n="faq.q2">¿Y si me mareo?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="qa__a"><p data-i18n="faq.a2">Llevamos pulseras de acupresión y jengibre a bordo. Las salidas temprano tienen el mar más tranquilo; si eres propenso al mareo te lo recomendamos al reservar.</p></div></details>
+        <details class="qa"><summary><span data-i18n="faq.q3">¿Necesito certificación para bucear en Cabo Pulmo?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="qa__a"><p data-i18n="faq.a3">Para las dos inmersiones del día, sí (Open Water o equivalente). Si nunca has buceado, avísanos en las notas: hacemos un bautizo con instructor en la primera bahía.</p></div></details>
+        <details class="qa"><summary><span data-i18n="faq.q4">¿Qué pasa si hay mal clima?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="qa__a"><p data-i18n="faq.a4">Si la Capitanía de Puerto cierra la navegación o el capitán decide que no es seguro salir, te ofrecemos otra fecha o el reembolso completo, tú eliges.</p></div></details>
+        <details class="qa"><summary><span data-i18n="faq.q5">¿Es garantizado ver ballenas?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="qa__a"><p data-i18n="faq.a5">Es naturaleza, nada es garantizado, pero entre enero y marzo las vemos en el 97 % de las salidas. Si no aparece ninguna, vuelves gratis en otra salida de la temporada.</p></div></details>
+      </div>
+    </div>
+
+    <div class="outro">
+      <div class="outro__media lq lq-cola" data-parallax-wrap>
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/cola-800x1200.webp">
+        <img src="assets/img/cola-1600x1000.webp" width="1600" height="1000" loading="lazy" decoding="async" data-fade data-parallax
+             alt="Cola de una ballena jorobada sumergiéndose en el mar azul" data-i18n-attr="alt:out.alt"></picture>
+      </div>
+      <div class="outro__copy wrap">
+        <p class="outro__t" data-reveal="words" data-i18n="out.t">Hasta la próxima <em>inmersión.</em></p>
+        <div class="outro__ctas">
+          <a class="btn btn--buoy" href="#reservar"><span data-i18n="cta.book">Reservar expedición</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--glass" href="https://wa.me/526245550186" target="_blank" rel="noopener" data-wa-general><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="out.wa">Escríbenos</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <p class="foot__brand"><svg aria-hidden="true"><use href="#i-mark"/></svg>Pelágica</p>
+      <p class="foot__tag" data-i18n="foot.tag">Expediciones marinas en Los Cabos desde 2012.</p>
+    </div>
+    <div>
+      <p class="foot__k mono" data-i18n="foot.find">Dónde salimos</p>
+      <p data-i18n="foot.addr">Muelle 3, Marina Cabo San Lucas<br>Blvd. Marina s/n, Centro, 23450<br>Cabo San Lucas, B.C.S.</p>
+    </div>
+    <div>
+      <p class="foot__k mono" data-i18n="foot.talk">Hablemos</p>
+      <p><a href="https://wa.me/526245550186" target="_blank" rel="noopener">+52 624 555 0186</a><br><a href="mailto:hola@pelagica.mx">hola@pelagica.mx</a><br><span data-i18n="foot.hours">Todos los días 6:00–19:00</span></p>
+    </div>
+  </div>
+  <div class="wrap foot__base mono">
+    <p>© <span data-year>2026</span> Pelágica Expediciones · <span data-i18n="foot.demo">Sitio de demostración, datos ficticios</span></p>
+    <p data-i18n="foot.permit">Permiso de avistamiento SEMARNAT · NOM-131</p>
+  </div>
+</footer>
+
+<!-- Detalle de expedición -->
+<dialog class="sheet" data-sheet aria-labelledby="sheet-t">
+  <div class="sheet__inner">
+    <button class="sheet__close" type="button" data-sheet-close aria-label="Cerrar" data-i18n-attr="aria-label:ui.close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="sheet__media"><img alt="" data-sheet-img width="1000" height="1250" decoding="async"></div>
+    <div class="sheet__body">
+      <p class="sheet__k mono" data-sheet-k></p>
+      <h2 class="sheet__t" id="sheet-t" data-sheet-t></h2>
+      <p class="sheet__lead" data-sheet-lead></p>
+      <ul class="sheet__facts" data-sheet-facts></ul>
+      <div class="sheet__season">
+        <p class="mono" data-i18n="sheet.season">Temporada</p>
+        <ol class="months" data-sheet-months></ol>
+      </div>
+      <div class="sheet__cols">
+        <div>
+          <p class="mono" data-i18n="sheet.plan">El plan</p>
+          <ol class="plan" data-sheet-plan></ol>
+        </div>
+        <div>
+          <p class="mono" data-i18n="sheet.inc">Incluye</p>
+          <ul class="inc" data-sheet-inc></ul>
+        </div>
+      </div>
+      <div class="sheet__foot">
+        <p class="sheet__price"><span data-i18n="sheet.from">Desde</span> <b class="mono" data-sheet-price></b> <small data-i18n="sheet.pp">USD por persona</small></p>
+        <button class="btn btn--buoy" type="button" data-sheet-book><span data-i18n="cta.bookThis">Reservar</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<a class="dock btn btn--buoy" href="#reservar" data-dock><span data-i18n="cta.book">Reservar expedición</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+
+<div class="cursor" data-cursor-el aria-hidden="true"><span data-cursor-label></span></div>
+
+<script src="assets/js/i18n.js" defer></script>
+<script src="assets/js/water.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

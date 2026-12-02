@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Basalto · Bienes raíces en Colima</title>
+  <meta name="description" content="Basalto: residencias seleccionadas en Colima, Villa de Álvarez, Comala y Manzanillo. Escrituras verificadas, recorridos guiados, crédito hipotecario y avalúo sin costo.">
+  <meta name="theme-color" content="#0c0f17">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316130f'/%3E%3Cpath d='M7 25V13l3-2 3 2v12M14 25V9l3-2 3 2v16M21 25V15l3-2 3 2v10' fill='none' stroke='%23c9a467' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <script>
+    // Idioma guardado + intro solo una vez por sesión (nunca con "reducir movimiento")
+    (function () {
+      var d = document.documentElement, seen = false, lang = 'es';
+      d.classList.remove('no-js'); d.classList.add('js');
+      try { seen = sessionStorage.getItem('basalto-intro') === '1'; lang = localStorage.getItem('basalto-lang') || 'es'; } catch (e) {}
+      if (lang === 'en') d.lang = 'en';
+      if (!seen && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('is-intro');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..700&family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-2000x1250.webp" imagesrcset="assets/img/hero-1200x750.webp 1200w, assets/img/hero-2000x1250.webp 2000w" imagesizes="100vw" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/img/hero-900x1500.webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/lqip.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- Íconos (trazo 1.5, estilo lineal único) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8.5 10.5c.5 2 2.5 4 4.8 4.8l1.3-1.2 2 .9-.4 1.6c-3.6.3-8.4-4.3-8.2-8.2l1.6-.4.9 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 8.8-8.8M16 7l3 3M14 9l2 2"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3Z"/><circle cx="12" cy="13" r="3.2"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.8 6.4.8-4.7 4.4 1.2 6.3L12 17l-5.7 3.1 1.2-6.3-4.7-4.4 6.4-.8Z"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="2"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5ZM6 12V5a2 2 0 0 1 3.5-1.3M7 19l-1 2M17 19l1 2"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-cols" viewBox="0 0 28 24"><path d="M3 22V9l3-2 3 2v13M10.5 22V5l3-2 3 2v17M18 22V11l3-2 3 2v11"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Intro: columnas de basalto que se levantan y el nombre que se expande -->
+  <div class="intro" data-intro aria-hidden="true">
+    <div class="intro__inner">
+      <svg class="intro__cols" viewBox="0 0 28 24"><path d="M3 22V9l3-2 3 2v13M10.5 22V5l3-2 3 2v17M18 22V11l3-2 3 2v11"/></svg>
+      <p class="intro__mark">BASALTO</p>
+      <p class="intro__tag" data-i18n="intro.tag">Bienes raíces · Colima</p>
+    </div>
+    <span class="intro__glow"></span>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span data-progress-bar></span></div>
+
+  <!-- Navegación -->
+  <header class="nav is-dark" data-nav>
+    <a class="brand" href="#top" aria-label="Basalto, inicio" data-i18n-attr="aria-label:nav.home">
+      <svg class="brand__icon" aria-hidden="true"><use href="#i-cols"/></svg>
+      <span class="brand__word">BASALTO</span>
+    </a>
+    <nav class="nav__links" aria-label="Principal" data-i18n-attr="aria-label:nav.main">
+      <a href="#propiedades" data-i18n="nav.props">Propiedades</a>
+      <a href="#recorrido" data-i18n="nav.tour">Recorrido</a>
+      <a href="#zonas" data-i18n="nav.zones">Zonas</a>
+      <a href="#credito" data-i18n="nav.credit">Crédito</a>
+      <a href="#vende" data-i18n="nav.sell">Vende</a>
+      <a href="#visita" data-i18n="nav.visit">Contacto</a>
+    </nav>
+    <button class="lang" type="button" data-lang-toggle aria-label="Switch to English"><span data-lang-label>EN</span></button>
+    <a class="nav__cta" href="https://wa.me/523120000000" target="_blank" rel="noopener" data-wa-link="wa.hello">
+      <svg aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+      <span class="sr-only" data-burger-label>Abrir menú</span><i></i><i></i>
+    </button>
+  </header>
+
+  <div class="menu" id="menu" data-menu hidden>
+    <nav aria-label="Menú móvil" data-i18n-attr="aria-label:nav.mobile">
+      <ol>
+        <li><a href="#propiedades"><small>01</small><span data-i18n="nav.props">Propiedades</span></a></li>
+        <li><a href="#recorrido"><small>02</small><span data-i18n="nav.tour">Recorrido</span></a></li>
+        <li><a href="#zonas"><small>03</small><span data-i18n="nav.zones">Zonas</span></a></li>
+        <li><a href="#credito"><small>04</small><span data-i18n="nav.credit">Crédito</span></a></li>
+        <li><a href="#vende"><small>05</small><span data-i18n="nav.sell">Vende</span></a></li>
+        <li><a href="#visita"><small>06</small><span data-i18n="nav.visit">Contacto</span></a></li>
+      </ol>
+    </nav>
+    <div class="menu__foot">
+      <p data-i18n="menu.addr">Av. Felipe Sevilla del Río · Colima, Col.<br>Lun–Vie 9:00–19:00 · Sáb 10:00–14:00</p>
+      <a class="btn btn--dark" href="https://wa.me/523120000000" target="_blank" rel="noopener" data-wa-link="wa.hello"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="cta.write">Escríbenos</span></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- HERO: casa en la hora azul; el cursor enciende las luces y con el scroll se encienden todas -->
+    <section class="hero" id="top" data-hero aria-label="Presentación" data-i18n-attr="aria-label:hero.label">
+      <div class="hero__stage" data-hero-stage data-cursor="light">
+        <div class="hero__media lq-hero" data-hero-media>
+          <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/hero-900x1500.webp" width="900" height="1500">
+            <img class="hero__base" src="assets/img/hero-2000x1250.webp" srcset="assets/img/hero-1200x750.webp 1200w, assets/img/hero-2000x1250.webp 2000w" sizes="100vw" width="2000" height="1250" alt="Casa contemporánea al anochecer, con alberca iluminada y la sala abierta hacia la terraza" data-i18n-attr="alt:hero.alt" fetchpriority="high" decoding="async">
+          </picture>
+          <div class="hero__dusk" data-hero-dusk></div>
+          <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/hero-900x1500.webp" width="900" height="1500">
+            <img class="hero__lit" src="assets/img/hero-2000x1250.webp" srcset="assets/img/hero-1200x750.webp 1200w, assets/img/hero-2000x1250.webp 2000w" sizes="100vw" width="2000" height="1250" alt="" aria-hidden="true" decoding="async" data-hero-lit>
+          </picture>
+        </div>
+        <div class="hero__grain" aria-hidden="true"></div>
+
+        <div class="hero__copy" data-hero-copy>
+          <p class="eyebrow eyebrow--light"><span class="dot"></span><span data-i18n="hero.eyebrow">Bienes raíces · Colima, Col.</span></p>
+          <h1 class="hero__title">
+            <span class="line"><span data-i18n="hero.t1">Casas</span></span>
+            <span class="line"><span data-i18n="hero.t2">con luz</span></span>
+            <span class="line"><span><em data-i18n="hero.t3">propia.</em></span></span>
+          </h1>
+          <p class="hero__lead" data-i18n="hero.lead">Residencias seleccionadas en Colima, Villa de Álvarez, Comala y la costa. Te acompañamos de la primera visita a la entrega de llaves.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="#propiedades"><span data-i18n="cta.props">Ver propiedades</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--ghost-light" href="#recorrido" data-i18n="cta.tour">Haz el recorrido</a>
+          </div>
+        </div>
+
+        <ul class="hero__specs" data-hero-specs aria-label="Basalto en cifras" data-i18n-attr="aria-label:hero.specs">
+          <li><b class="mono" data-i18n="hero.s1b">18 años</b><span data-i18n="hero.s1">vendiendo casas en Colima</span></li>
+          <li><b class="mono">+320</b><span data-i18n="hero.s2">familias con llaves en mano</span></li>
+          <li><b class="mono">100%</b><span data-i18n="hero.s3">escrituras revisadas por notario</span></li>
+        </ul>
+
+        <p class="hero__hint" data-hero-hint aria-hidden="true"><span class="hero__hint-dot"></span><span data-hint-text>Mueve el cursor para encender las luces</span></p>
+        <p class="hero__scroll" aria-hidden="true"><span data-i18n="hero.scroll">Desliza</span><i></i></p>
+      </div>
+    </section>
+
+    <!-- Zonas en movimiento (hoja que sube sobre el hero) -->
+    <div class="brands" aria-hidden="true">
+      <div class="brands__track">
+        <span>Colima <i></i> Villa de Álvarez <i></i> Comala <i></i> Manzanillo <i></i> Cuauhtémoc <i></i> Tecomán <i></i> Armería <i></i></span>
+        <span>Colima <i></i> Villa de Álvarez <i></i> Comala <i></i> Manzanillo <i></i> Cuauhtémoc <i></i> Tecomán <i></i> Armería <i></i></span>
+      </div>
+    </div>
+
+    <!-- Manifiesto -->
+    <section class="manifesto wrap" aria-labelledby="manifesto-t">
+      <p class="eyebrow" id="manifesto-t"><span class="num">—</span><span data-i18n="man.eyebrow">La casa Basalto</span></p>
+      <p class="manifesto__text" data-words data-i18n="man.text">No enseñamos casas: las presentamos. Visitamos cada una antes que tú, revisamos escrituras y te decimos lo que nadie dice, aunque no convenga a la venta.</p>
+      <ul class="stats">
+        <li data-reveal><b class="mono" data-count="320" data-prefix="+">+320</b><span data-i18n="man.s1">casas entregadas en Colima y la costa</span></li>
+        <li data-reveal style="--d:1"><b class="mono"><span data-count="42">42</span><small data-i18n="man.s2u">días</small></b><span data-i18n="man.s2">promedio para vender una casa</span></li>
+        <li data-reveal style="--d:2"><b class="mono"><span data-count="4.9" data-dec="1">4.9</span><svg class="star" aria-hidden="true"><use href="#i-star"/></svg></b><span data-i18n="man.s3">calificación promedio en Google</span></li>
+        <li data-reveal style="--d:3"><b class="mono"><span data-count="18">18</span><small data-i18n="man.s4u">años</small></b><span data-i18n="man.s4">en el mercado de Colima</span></li>
+      </ul>
+    </section>
+
+    <!-- Propiedades -->
+    <section class="inventory" id="propiedades" aria-labelledby="inv-t">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="num">01</span><span data-i18n="inv.eyebrow">Propiedades</span></p>
+          <h2 id="inv-t" class="h2" data-reveal="words" data-i18n="inv.title">Elige con calma. <em>Cada casa ya la visitamos.</em></h2>
+        </div>
+
+        <div class="filters" role="search" aria-label="Filtrar propiedades" data-i18n-attr="aria-label:inv.filter" data-filters>
+          <div class="chips" role="group" aria-label="Zona" data-i18n-attr="aria-label:inv.zone">
+            <button type="button" class="chip" aria-pressed="true" data-zone="" data-i18n="inv.all">Todas</button>
+            <button type="button" class="chip" aria-pressed="false" data-zone="colima">Colima</button>
+            <button type="button" class="chip" aria-pressed="false" data-zone="vda">Villa de Álvarez</button>
+            <button type="button" class="chip" aria-pressed="false" data-zone="comala">Comala</button>
+            <button type="button" class="chip" aria-pressed="false" data-zone="manzanillo">Manzanillo</button>
+          </div>
+          <div class="filters__row">
+            <label class="field field--select">
+              <span class="field__label" data-i18n="inv.beds">Recámaras</span>
+              <select data-f="beds">
+                <option value="0" data-i18n="inv.any">Cualquiera</option>
+                <option value="2">2+</option>
+                <option value="3">3+</option>
+                <option value="4">4+</option>
+              </select>
+            </label>
+            <div class="field field--range">
+              <label class="field__label" for="f-price"><span data-i18n="inv.upto">Precio hasta</span> <output for="f-price" class="mono" data-price-out>$13,000,000</output></label>
+              <input id="f-price" type="range" min="3500000" max="13000000" step="100000" value="13000000" data-f="price">
+            </div>
+            <label class="field field--select">
+              <span class="field__label" data-i18n="inv.sort">Ordenar por</span>
+              <select data-f="sort">
+                <option value="featured" data-i18n="inv.s.featured">Destacadas</option>
+                <option value="price-asc" data-i18n="inv.s.asc">Precio: menor a mayor</option>
+                <option value="price-desc" data-i18n="inv.s.desc">Precio: mayor a menor</option>
+                <option value="size" data-i18n="inv.s.size">Más construcción</option>
+              </select>
+            </label>
+          </div>
+          <p class="filters__count" aria-live="polite" data-count-label>10 propiedades</p>
+        </div>
+
+        <ul class="grid" data-grid aria-label="Propiedades disponibles" data-i18n-attr="aria-label:inv.list"></ul>
+        <div class="empty" data-empty hidden>
+          <p class="empty__title" data-i18n="inv.empty.t">Ninguna casa coincide con esos filtros.</p>
+          <p data-i18n="inv.empty.p">Prueba con otra zona o sube el precio máximo. También podemos buscarla por ti.</p>
+          <button type="button" class="btn btn--dark" data-reset data-i18n="inv.reset">Limpiar filtros</button>
+        </div>
+        <noscript><p class="empty__title">Activa JavaScript para ver las propiedades, o escríbenos por WhatsApp al 312 000 0000.</p></noscript>
+        <p class="fine wrap-fine" data-i18n="inv.fine">*Mensualidad de referencia con 20% de enganche a 20 años y tasa de 10.9% anual. Precios en MXN. Propiedades ilustrativas.</p>
+      </div>
+    </section>
+
+    <!-- Recorrido: escena fija, la ventana se abre y recorremos la casa -->
+    <section class="tour" id="recorrido" aria-labelledby="tour-t" data-tour>
+      <div class="tour__intro wrap">
+        <p class="eyebrow"><span class="num">02</span><span data-i18n="tour.eyebrow">Recorrido</span></p>
+        <h2 id="tour-t" class="h2" data-reveal="words" data-i18n="tour.title">Pasa. <em>Estás en tu casa.</em></h2>
+        <p class="lead" data-i18n="tour.lead">Residencia Los Volcanes, en Colinas de Santa Bárbara. Recórrela de la puerta a la terraza antes de visitarla.</p>
+      </div>
+      <div class="tour__pin">
+        <div class="tour__stage" data-tour-stage>
+          <figure class="room lq-r-fachada" data-room="0">
+            <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/r-fachada-800x1200.webp"><img src="assets/img/r-fachada-1800x1125.webp" width="1800" height="1125" alt="Fachada de la residencia iluminada al anochecer, con muros blancos y madera" data-i18n-attr="alt:tour.a0" loading="lazy" decoding="async" data-fade></picture>
+          </figure>
+          <figure class="room lq-r-sala" data-room="1">
+            <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/r-sala-800x1200.webp"><img src="assets/img/r-sala-1800x1125.webp" width="1800" height="1125" alt="Sala en tonos crema con ventanal de piso a techo" data-i18n-attr="alt:tour.a1" loading="lazy" decoding="async" data-fade></picture>
+          </figure>
+          <figure class="room lq-r-cocina" data-room="2">
+            <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/r-cocina-800x1200.webp"><img src="assets/img/r-cocina-1800x1125.webp" width="1800" height="1125" alt="Cocina de madera clara con isla de cuarzo y bancos altos" data-i18n-attr="alt:tour.a2" loading="lazy" decoding="async" data-fade></picture>
+          </figure>
+          <figure class="room lq-r-recamara" data-room="3">
+            <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/r-recamara-800x1200.webp"><img src="assets/img/r-recamara-1800x1125.webp" width="1800" height="1125" alt="Recámara principal con cama amplia y ventanal" data-i18n-attr="alt:tour.a3" loading="lazy" decoding="async" data-fade></picture>
+          </figure>
+          <figure class="room lq-r-terraza" data-room="4">
+            <picture><source media="(max-aspect-ratio: 1/1)" srcset="assets/img/r-terraza-800x1200.webp"><img src="assets/img/r-terraza-1800x1125.webp" width="1800" height="1125" alt="Terraza con alberca iluminada y montañas al atardecer" data-i18n-attr="alt:tour.a4" loading="lazy" decoding="async" data-fade></picture>
+          </figure>
+          <div class="tour__shade" aria-hidden="true"></div>
+
+          <ol class="tour__notes" data-tour-notes>
+            <li class="tnote" data-note="0">
+              <p class="tnote__n mono">01 <span>/ 05</span></p>
+              <h3 data-i18n="tour.r0">Llegada</h3>
+              <p data-i18n="tour.d0">Concreto aparente, madera de parota y un jardín de bajo consumo. Cochera techada para tres autos.</p>
+              <p class="tnote__m mono" data-i18n="tour.m0">Frente de 24 m</p>
+            </li>
+            <li class="tnote" data-note="1">
+              <p class="tnote__n mono">02 <span>/ 05</span></p>
+              <h3 data-i18n="tour.r1">Sala</h3>
+              <p data-i18n="tour.d1">Doble altura de 6.2 m y ventanales al norte: luz todo el día, sin el calor de la tarde.</p>
+              <p class="tnote__m mono">68 m²</p>
+            </li>
+            <li class="tnote" data-note="2">
+              <p class="tnote__n mono">03 <span>/ 05</span></p>
+              <h3 data-i18n="tour.r2">Cocina</h3>
+              <p data-i18n="tour.d2">Isla de cuarzo de 3.6 m, despensa oculta y salida directa al asador.</p>
+              <p class="tnote__m mono">32 m²</p>
+            </li>
+            <li class="tnote" data-note="3">
+              <p class="tnote__n mono">04 <span>/ 05</span></p>
+              <h3 data-i18n="tour.r3">Recámara principal</h3>
+              <p data-i18n="tour.d3">Vestidor, baño con regadera de lluvia y ventanal al jardín. Silenciosa, fresca y con persianas motorizadas.</p>
+              <p class="tnote__m mono">44 m²</p>
+            </li>
+            <li class="tnote" data-note="4">
+              <p class="tnote__n mono">05 <span>/ 05</span></p>
+              <h3 data-i18n="tour.r4">Terraza</h3>
+              <p data-i18n="tour.d4">Alberca templada de 12 m, fogatero y la sierra pintándose de naranja cada tarde.</p>
+              <p class="tnote__m mono">120 m²</p>
+            </li>
+          </ol>
+
+          <div class="tour__ui">
+            <div class="tour__rooms" role="group" aria-label="Espacios de la casa" data-i18n-attr="aria-label:tour.rooms">
+              <button type="button" class="troom" data-go="0"><span data-i18n="tour.r0">Llegada</span></button>
+              <button type="button" class="troom" data-go="1"><span data-i18n="tour.r1">Sala</span></button>
+              <button type="button" class="troom" data-go="2"><span data-i18n="tour.r2">Cocina</span></button>
+              <button type="button" class="troom" data-go="3"><span data-i18n="tour.r3s">Recámara</span></button>
+              <button type="button" class="troom" data-go="4"><span data-i18n="tour.r4">Terraza</span></button>
+            </div>
+            <div class="tour__rail" aria-hidden="true"><i data-tour-bar></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="tour__end wrap">
+        <p class="tour__price"><span class="mono">$12,900,000</span> <small>MXN · 4 <span data-i18n="u.beds">rec.</span> · 4.5 <span data-i18n="u.baths">baños</span> · 480 m²</small></p>
+        <div class="tour__actions">
+          <button type="button" class="btn btn--dark" data-open="volcanes"><span data-i18n="tour.sheet">Ver ficha completa</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <a class="btn btn--line" href="https://wa.me/523120000000" target="_blank" rel="noopener" data-wa-link="wa.tour" data-i18n="tour.visit">Agendar visita en persona</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zonas: mapa ilustrado -->
+    <section class="zones" id="zonas" aria-labelledby="zo-t">
+      <div class="wrap">
+        <div class="section-head section-head--row">
+          <p class="eyebrow"><span class="num">03</span><span data-i18n="zones.eyebrow">Zonas</span></p>
+          <h2 id="zo-t" class="h2" data-reveal="words" data-i18n="zones.title">Cada zona, <em>su manera de vivir.</em></h2>
+        </div>
+        <div class="zones__grid">
+          <div class="map" data-map data-reveal>
+            <svg class="map__svg" viewBox="0 0 1000 800" role="img" aria-labelledby="map-t" data-map-svg>
+              <title id="map-t" data-i18n="zones.maptitle">Mapa ilustrado del estado de Colima con el volcán al norte y Manzanillo en la costa</title>
+              <defs>
+                <pattern id="sea" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 6h12" stroke="currentColor" stroke-width="1"/></pattern>
+              </defs>
+              <path class="map__sea" d="M0 560 C 40 548 70 560 92 586 C 112 610 150 612 176 596 C 214 572 236 600 270 626 C 340 676 430 700 520 726 C 610 752 700 770 800 790 L 1000 820 L 1000 800 L 0 800 Z" fill="url(#sea)"/>
+              <path class="map__coast" d="M0 560 C 40 548 70 560 92 586 C 112 610 150 612 176 596 C 214 572 236 600 270 626 C 340 676 430 700 520 726 C 610 752 700 770 800 790 L 1000 820"/>
+              <g class="map__contours" data-contours></g>
+              <path class="map__road" d="M760 382 C 700 430 640 470 600 520 C 560 572 500 600 430 610 C 340 622 250 600 168 572"/>
+              <path class="map__road" d="M760 382 C 740 340 712 300 690 262"/>
+              <g class="map__label map__label--volcano"><text x="836" y="70" data-i18n="zones.volcano">Volcán de Colima</text><text x="836" y="92" class="map__sub">3,860 m</text></g>
+              <text class="map__label map__label--sea" x="210" y="720" data-i18n="zones.ocean">Océano Pacífico</text>
+              <text class="map__label map__label--road" x="470" y="592" data-i18n="zones.road">Autopista a Manzanillo</text>
+            </svg>
+            <div class="map__pins" data-pins>
+              <button type="button" class="pin" style="--x:76%;--y:47.5%" data-zone-pin="colima" aria-pressed="true"><span class="pin__dot"></span><span class="pin__label">Colima</span></button>
+              <button type="button" class="pin pin--left" style="--x:66.5%;--y:41%" data-zone-pin="vda" aria-pressed="false"><span class="pin__dot"></span><span class="pin__label">Villa de Álvarez</span></button>
+              <button type="button" class="pin" style="--x:69%;--y:31.5%" data-zone-pin="comala" aria-pressed="false"><span class="pin__dot"></span><span class="pin__label">Comala</span></button>
+              <button type="button" class="pin" style="--x:16.5%;--y:70.5%" data-zone-pin="manzanillo" aria-pressed="false"><span class="pin__dot"></span><span class="pin__label">Manzanillo</span></button>
+            </div>
+            <p class="map__note" data-i18n="zones.note">Mapa ilustrativo, no a escala.</p>
+          </div>
+
+          <div class="zone card" data-zone-panel aria-live="polite">
+            <p class="zone__kicker mono" data-zone-kicker>01 / 04</p>
+            <h3 class="zone__name" data-zone-name>Colima</h3>
+            <p class="zone__text" data-zone-text></p>
+            <dl class="zone__dl">
+              <div><dt data-i18n="zones.m2">Precio promedio m²</dt><dd class="mono" data-zone-m2></dd></div>
+              <div><dt data-i18n="zones.time">Distancia</dt><dd data-zone-time></dd></div>
+            </dl>
+            <ul class="zone__tags" data-zone-tags></ul>
+            <button type="button" class="btn btn--dark btn--block" data-zone-go></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Garantías -->
+    <section class="promise wrap" aria-label="Nuestras garantías" data-i18n-attr="aria-label:promise.label">
+      <ul class="promise__list">
+        <li data-reveal><svg aria-hidden="true"><use href="#i-doc"/></svg><h3 data-i18n="promise.t1">Escrituras revisadas</h3><p data-i18n="promise.p1">Un notario revisa título, gravámenes y predial antes de publicar cualquier casa.</p></li>
+        <li data-reveal style="--d:1"><svg aria-hidden="true"><use href="#i-shield"/></svg><h3 data-i18n="promise.t2">Visita técnica</h3><p data-i18n="promise.p2">Humedad, instalaciones y estructura: te damos el reporte aunque no te guste.</p></li>
+        <li data-reveal style="--d:2"><svg aria-hidden="true"><use href="#i-key"/></svg><h3 data-i18n="promise.t3">Hasta la entrega de llaves</h3><p data-i18n="promise.p3">Crédito, avalúo, notaría y mudanza: un solo asesor de principio a fin.</p></li>
+      </ul>
+    </section>
+
+    <!-- Crédito -->
+    <section class="credit" id="credito" aria-labelledby="cr-t">
+      <div class="wrap credit__grid">
+        <div class="credit__intro">
+          <p class="eyebrow"><span class="num">04</span><span data-i18n="credit.eyebrow">Crédito hipotecario</span></p>
+          <h2 id="cr-t" class="h2" data-reveal="words" data-i18n="credit.title">Tu casa, en pagos <em>que sí cuadran.</em></h2>
+          <p class="lead" data-i18n="credit.lead">Comparamos bancos por ti y te ayudamos a sumar tu Infonavit o Fovissste. Precalificación sin costo y sin afectar tu historial.</p>
+          <figure class="credit__media lq-credito" data-reveal="mask">
+            <img src="assets/img/credito-1100x1375.webp" srcset="assets/img/credito-640x800.webp 640w, assets/img/credito-1100x1375.webp 1100w" sizes="(min-width: 1024px) 22vw, 90vw" width="1100" height="1375" alt="Sala y cocina abiertas con luz cálida y muebles de madera" data-i18n-attr="alt:credit.alt" loading="lazy" decoding="async">
+          </figure>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="credit.k1">Desde 10% de enganche</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="credit.k2">Plazos de 10 a 20 años</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="credit.k3">Cofinanciamiento Infonavit y Fovissste</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="credit.k4">Respuesta en 48 horas hábiles</span></li>
+          </ul>
+        </div>
+
+        <form class="calc card" data-calc novalidate aria-labelledby="calc-t">
+          <h3 id="calc-t" class="calc__title" data-i18n="calc.title">Calcula tu mensualidad</h3>
+          <label class="field field--select">
+            <span class="field__label" data-i18n="calc.prop">Propiedad</span>
+            <select data-c="prop"><option value="" data-i18n="calc.other">Otro monto</option></select>
+          </label>
+          <label class="field">
+            <span class="field__label" data-i18n="calc.price">Precio de la propiedad</span>
+            <input class="mono" type="text" inputmode="numeric" autocomplete="off" value="$6,980,000" data-c="price">
+          </label>
+          <div class="field field--range">
+            <label class="field__label" for="c-down"><span data-i18n="calc.down">Enganche</span> <output for="c-down" class="mono" data-c-down-out>20% · $1,396,000</output></label>
+            <input id="c-down" type="range" min="10" max="50" step="5" value="20" data-c="down">
+          </div>
+          <fieldset class="seg">
+            <legend class="field__label" data-i18n="calc.term">Plazo en años</legend>
+            <div class="seg__opts seg__opts--3">
+              <label><input type="radio" name="term" value="10"><span>10</span></label>
+              <label><input type="radio" name="term" value="15"><span>15</span></label>
+              <label><input type="radio" name="term" value="20" checked><span>20</span></label>
+            </div>
+          </fieldset>
+
+          <div class="calc__out">
+            <p class="calc__label" data-i18n="calc.pay">Mensualidad estimada</p>
+            <p class="calc__pay"><span class="mono" data-pay>$0</span><small data-i18n="calc.month">/mes</small></p>
+            <div class="calc__bar" aria-hidden="true"><i data-bar-down></i><i data-bar-fin></i><i data-bar-int></i></div>
+            <ul class="calc__legend">
+              <li><i class="k1"></i><span data-i18n="calc.l1">Enganche</span></li><li><i class="k2"></i><span data-i18n="calc.l2">Capital financiado</span></li><li><i class="k3"></i><span data-i18n="calc.l3">Intereses</span></li>
+            </ul>
+            <dl class="calc__dl">
+              <div><dt data-i18n="calc.fin">Monto del crédito</dt><dd class="mono" data-fin>$0</dd></div>
+              <div><dt data-i18n="calc.income">Ingreso mensual sugerido</dt><dd class="mono" data-income>$0</dd></div>
+              <div><dt data-i18n="calc.notary">Gastos notariales aprox.</dt><dd class="mono" data-notary>$0</dd></div>
+              <div><dt data-i18n="calc.rate">Tasa de referencia</dt><dd class="mono" data-i18n="calc.rateval">10.9% anual fija</dd></div>
+            </dl>
+            <p class="sr-only" aria-live="polite" data-calc-live></p>
+          </div>
+          <a class="btn btn--dark btn--block" href="#" target="_blank" rel="noopener" data-calc-wa><span data-i18n="calc.cta">Solicitar precalificación</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <p class="fine" data-i18n="calc.fine">Cálculo ilustrativo. No incluye seguros de vida y daños, comisión por apertura ni avalúo. Sujeto a aprobación de crédito.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Vende: ¿cuánto vale tu casa? -->
+    <section class="trade" id="vende" aria-labelledby="tr-t">
+      <div class="wrap trade__grid">
+        <div class="trade__intro">
+          <p class="eyebrow"><span class="num">05</span><span data-i18n="sell.eyebrow">Vende con Basalto</span></p>
+          <h2 id="tr-t" class="h2" data-reveal="words" data-i18n="sell.title">¿Cuánto vale <em>tu casa?</em></h2>
+          <p class="lead" data-i18n="sell.lead">Cuéntanos de tu propiedad en tres pasos y te mostramos un rango preliminar al instante. Después la visitamos para darte un avalúo formal, sin costo.</p>
+          <ol class="trade__how">
+            <li><b class="mono">01</b><span data-i18n="sell.h1">Rango preliminar al instante</span></li>
+            <li><b class="mono">02</b><span data-i18n="sell.h2">Visita y opinión de valor en 48 h</span></li>
+            <li><b class="mono">03</b><span data-i18n="sell.h3">Fotografía, recorrido virtual y difusión profesional</span></li>
+          </ol>
+          <figure class="trade__media lq-llaves" data-reveal="mask">
+            <img src="assets/img/llaves-1100x1375.webp" srcset="assets/img/llaves-640x800.webp 640w, assets/img/llaves-1100x1375.webp 1100w" sizes="(min-width: 1024px) 26vw, 90vw" width="1100" height="1375" alt="Una mano sostiene las llaves de una casa frente a una puerta" data-i18n-attr="alt:sell.alt" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <div class="tform card" data-trade>
+          <div class="tform__top">
+            <p class="tform__step mono" data-t-label>Paso 1 de 3 · Tu propiedad</p>
+            <div class="tform__bar" aria-hidden="true"><i data-t-bar></i></div>
+          </div>
+          <form novalidate data-t-form>
+            <div class="tform__summary" tabindex="-1" data-t-summary hidden></div>
+
+            <fieldset class="tstep is-active" data-t-step="0">
+              <legend class="tstep__legend" data-i18n="sell.s1">Tu propiedad</legend>
+              <div class="row2">
+                <label class="field field--select"><span class="field__label" data-i18n="sell.type">Tipo</span>
+                  <select name="tipo">
+                    <option value="casa" data-i18n="sell.t.casa">Casa</option>
+                    <option value="depto" data-i18n="sell.t.depto">Departamento</option>
+                    <option value="campo" data-i18n="sell.t.campo">Casa de campo</option>
+                  </select>
+                </label>
+                <label class="field field--select"><span class="field__label" data-i18n="sell.zone">Zona *</span>
+                  <select name="zona" aria-describedby="e-zona" required>
+                    <option value="" data-i18n="sell.zonepick">Elige la zona</option>
+                    <option value="colima">Colima</option>
+                    <option value="vda">Villa de Álvarez</option>
+                    <option value="comala">Comala</option>
+                    <option value="manzanillo">Manzanillo</option>
+                  </select>
+                  <span class="field__error" id="e-zona" data-error="zona"></span>
+                </label>
+              </div>
+              <div class="row2">
+                <label class="field"><span class="field__label" data-i18n="sell.built">Construcción (m²) *</span>
+                  <input class="mono" name="m2" inputmode="numeric" autocomplete="off" placeholder="Ej. 220" data-i18n-attr="placeholder:sell.ph.m2" aria-describedby="e-m2" required>
+                  <span class="field__error" id="e-m2" data-error="m2"></span>
+                </label>
+                <label class="field"><span class="field__label" data-i18n="sell.lot">Terreno (m²)</span>
+                  <input class="mono" name="lot" inputmode="numeric" autocomplete="off" placeholder="Ej. 300" data-i18n-attr="placeholder:sell.ph.lot">
+                </label>
+              </div>
+              <fieldset class="seg">
+                <legend class="field__label" data-i18n="sell.beds">Recámaras</legend>
+                <div class="seg__opts">
+                  <label><input type="radio" name="rec" value="1"><span>1</span></label>
+                  <label><input type="radio" name="rec" value="2"><span>2</span></label>
+                  <label><input type="radio" name="rec" value="3" checked><span>3</span></label>
+                  <label><input type="radio" name="rec" value="4"><span>4</span></label>
+                  <label><input type="radio" name="rec" value="5"><span>5+</span></label>
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <fieldset class="tstep" data-t-step="1" hidden>
+              <legend class="tstep__legend" data-i18n="sell.s2">Su estado</legend>
+              <fieldset class="field">
+                <legend class="field__label" data-i18n="sell.cond">¿Cómo está la casa? *</legend>
+                <div class="pills">
+                  <label><input type="radio" name="estado" value="nueva"><span data-i18n="sell.c1">Como nueva</span></label>
+                  <label><input type="radio" name="estado" value="buena"><span data-i18n="sell.c2">Buena</span></label>
+                  <label><input type="radio" name="estado" value="remodelar"><span data-i18n="sell.c3">Para remodelar</span></label>
+                </div>
+                <span class="field__error" data-error="estado"></span>
+              </fieldset>
+              <fieldset class="field">
+                <legend class="field__label" data-i18n="sell.extras">Lo que tiene</legend>
+                <div class="pills">
+                  <label><input type="checkbox" name="extra" value="alberca"><span data-i18n="sell.x1">Alberca</span></label>
+                  <label><input type="checkbox" name="extra" value="jardin"><span data-i18n="sell.x2">Jardín</span></label>
+                  <label><input type="checkbox" name="extra" value="cochera"><span data-i18n="sell.x3">Cochera para 2+</span></label>
+                  <label><input type="checkbox" name="extra" value="vista"><span data-i18n="sell.x4">Vista al volcán</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="field">
+                <legend class="field__label" data-i18n="sell.deeds">¿Las escrituras están a tu nombre?</legend>
+                <div class="pills">
+                  <label><input type="radio" name="escrituras" value="si" checked><span data-i18n="sell.d1">Sí</span></label>
+                  <label><input type="radio" name="escrituras" value="tramite"><span data-i18n="sell.d2">En trámite / sucesión</span></label>
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <fieldset class="tstep" data-t-step="2" hidden>
+              <legend class="tstep__legend" data-i18n="sell.s3">Tus datos</legend>
+              <label class="field"><span class="field__label" data-i18n="sell.name">Nombre *</span>
+                <input name="nombre" autocomplete="name" aria-describedby="e-nombre" required>
+                <span class="field__error" id="e-nombre" data-error="nombre"></span>
+              </label>
+              <label class="field"><span class="field__label">WhatsApp *</span>
+                <input name="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="312 000 0000" aria-describedby="e-tel" required>
+                <span class="field__error" id="e-tel" data-error="tel"></span>
+              </label>
+              <label class="field field--select"><span class="field__label" data-i18n="sell.when">¿Cuándo quieres vender?</span>
+                <select name="cuando">
+                  <option value="pronto" data-i18n="sell.w1">Lo antes posible</option>
+                  <option value="meses" data-i18n="sell.w2">En 3 a 6 meses</option>
+                  <option value="saber" data-i18n="sell.w3">Solo quiero saber cuánto vale</option>
+                </select>
+              </label>
+            </fieldset>
+
+            <div class="tform__actions">
+              <button type="button" class="btn btn--line" data-t-back hidden><svg aria-hidden="true"><use href="#i-chev-l"/></svg><span data-i18n="sell.back">Atrás</span></button>
+              <button type="submit" class="btn btn--dark" data-t-next></button>
+            </div>
+          </form>
+          <div class="tform__done" data-t-done hidden tabindex="-1">
+            <p class="tform__kicker mono" data-i18n="sell.range">Rango preliminar</p>
+            <p class="tform__range mono" data-t-range>$0 – $0</p>
+            <div class="tform__scale" aria-hidden="true"><i data-t-scale></i></div>
+            <h3 data-t-done-title>¡Gracias!</h3>
+            <p data-t-done-text></p>
+            <div class="tform__done-actions">
+              <a class="btn btn--dark" href="#" target="_blank" rel="noopener" data-t-wa><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="sell.sendwa">Enviar por WhatsApp</span></a>
+              <button type="button" class="btn btn--line" data-t-restart data-i18n="sell.again">Valuar otra propiedad</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section class="voices wrap" aria-labelledby="vo-t">
+      <div class="section-head section-head--row">
+        <p class="eyebrow"><span class="num">—</span><span data-i18n="voices.eyebrow">Opiniones</span></p>
+        <h2 id="vo-t" class="h2" data-reveal="words" data-i18n="voices.title">Lo que se dice <em>en Colima.</em></h2>
+      </div>
+      <ul class="voices__list">
+        <li class="voice" data-reveal>
+          <p class="voice__stars" aria-label="5 de 5 estrellas" data-i18n-attr="aria-label:voices.stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></p>
+          <blockquote data-i18n="voices.q1">“Nos avisaron de una humedad antes de que preguntáramos. Compramos otra casa, y fue la decisión correcta.”</blockquote>
+          <p class="voice__who"><b>Ana y Rodrigo M.</b> · <span data-i18n="voices.w1">Colinas de Santa Bárbara · Compra</span></p>
+        </li>
+        <li class="voice" data-reveal style="--d:1">
+          <p class="voice__stars" aria-label="5 de 5 estrellas" data-i18n-attr="aria-label:voices.stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></p>
+          <blockquote data-i18n="voices.q2">“Vendieron nuestra casa en 38 días. Las fotos y el recorrido parecían de revista.”</blockquote>
+          <p class="voice__who"><b>Gerardo L.</b> · <span data-i18n="voices.w2">Villa de Álvarez · Venta</span></p>
+        </li>
+        <li class="voice" data-reveal style="--d:2">
+          <p class="voice__stars" aria-label="5 de 5 estrellas" data-i18n-attr="aria-label:voices.stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></p>
+          <blockquote data-i18n="voices.q3">“Compramos desde Guadalajara sin viajar cada semana: videollamadas, notario y llaves en un mes.”</blockquote>
+          <p class="voice__who"><b>Claudia R.</b> · <span data-i18n="voices.w3">Comala · Compra a distancia</span></p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Visítanos -->
+    <section class="visit" id="visita" aria-labelledby="vi-t">
+      <div class="visit__media lq-volcan">
+        <picture>
+          <source media="(max-width: 700px)" srcset="assets/img/volcan-900x1100.webp">
+          <img src="assets/img/volcan-2000x1125.webp" width="2000" height="1125" alt="El Volcán de Colima bajo un cielo azul, con campos verdes al pie" data-i18n-attr="alt:visit.alt" loading="lazy" decoding="async" data-parallax data-fade>
+        </picture>
+      </div>
+      <div class="wrap visit__wrap">
+        <div class="visit__card card" data-reveal>
+          <p class="eyebrow"><span class="num">06</span><span data-i18n="visit.eyebrow">Visítanos</span></p>
+          <h2 id="vi-t" class="h2" data-i18n="visit.title">Te esperamos <em>con café de Comala.</em></h2>
+          <ul class="visit__info">
+            <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Av. Felipe Sevilla del Río, Colima, Col.<br><small data-i18n="visit.near">Frente al parque · Estacionamiento para clientes</small></span></li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="visit.hours">Lunes a viernes 9:00–19:00<br>Sábado 10:00–14:00 · Domingo con cita</span></li>
+            <li><svg aria-hidden="true"><use href="#i-chat"/></svg><span><a href="https://wa.me/523120000000" target="_blank" rel="noopener">312 000 0000</a><br><small data-i18n="visit.wa">WhatsApp y llamadas</small></span></li>
+          </ul>
+          <div class="visit__actions">
+            <a class="btn btn--dark" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Felipe%20Sevilla%20del%20R%C3%ADo%2C%20Colima" target="_blank" rel="noopener"><span data-i18n="visit.route">Cómo llegar</span> <svg aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+            <a class="btn btn--line" href="https://wa.me/523120000000" target="_blank" rel="noopener" data-wa-link="wa.visit" data-i18n="visit.book">Agendar cita</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre: la casa al anochecer -->
+    <section class="closing" aria-labelledby="cl-t">
+      <div class="closing__media lq-cierre">
+        <picture>
+          <source media="(max-aspect-ratio: 1/1)" srcset="assets/img/cierre-900x1300.webp">
+          <img src="assets/img/cierre-1800x1100.webp" width="1800" height="1100" alt="Terraza con alberca y fogatero encendido al anochecer, con montañas al fondo" data-i18n-attr="alt:closing.alt" loading="lazy" decoding="async" data-fade data-closing-img>
+        </picture>
+      </div>
+      <div class="closing__copy wrap">
+        <h2 id="cl-t" class="closing__title" data-reveal="words" data-i18n="closing.title">Tu próxima casa <em>ya tiene la luz encendida.</em></h2>
+        <div class="closing__actions">
+          <a class="btn btn--light" href="#propiedades"><span data-i18n="cta.props">Ver propiedades</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ghost-light" href="https://wa.me/523120000000" target="_blank" rel="noopener" data-wa-link="wa.hello"><svg aria-hidden="true"><use href="#i-chat"/></svg><span data-i18n="cta.write">Escríbenos</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__about">
+        <p class="footer__claim" data-i18n="footer.claim">Casas con luz propia.<br><em>En Colima desde 2008.</em></p>
+      </div>
+      <nav class="footer__nav" aria-label="Pie de página" data-i18n-attr="aria-label:footer.nav">
+        <p class="footer__h" data-i18n="footer.explore">Explora</p>
+        <a href="#propiedades" data-i18n="nav.props">Propiedades</a><a href="#recorrido" data-i18n="nav.tour">Recorrido</a><a href="#zonas" data-i18n="nav.zones">Zonas</a><a href="#credito" data-i18n="nav.credit">Crédito</a><a href="#vende" data-i18n="nav.sell">Vende</a>
+      </nav>
+      <div class="footer__nav">
+        <p class="footer__h" data-i18n="footer.contact">Contacto</p>
+        <a href="https://wa.me/523120000000" target="_blank" rel="noopener">WhatsApp 312 000 0000</a>
+        <a href="#visita">Av. Felipe Sevilla del Río, Colima</a>
+        <span data-i18n="footer.hours">Lun–Vie 9–19 · Sáb 10–14</span>
+      </div>
+      <div class="footer__nav">
+        <p class="footer__h" data-i18n="footer.about">Sobre este sitio</p>
+        <span data-i18n="footer.demo">Concepto de diseño y plantilla de demostración. Propiedades, precios y opiniones ilustrativos.</span>
+        <span data-i18n="footer.photos">Fotos de Unsplash.</span>
+      </div>
+    </div>
+    <p class="footer__word" aria-hidden="true" data-footer-word>BASALTO</p>
+    <div class="wrap footer__base">
+      <span>© <span data-year>2026</span> Basalto Bienes Raíces · Colima, Col.</span>
+      <a href="#top"><span data-i18n="footer.top">Volver arriba</span> <svg aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa" href="https://wa.me/523120000000" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" data-i18n-attr="aria-label:wa.label" data-wa-link="wa.hello" data-wa>
+    <svg aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span>
+  </a>
+
+  <!-- Ficha de la propiedad -->
+  <dialog class="sheet" data-sheet aria-labelledby="sheet-t">
+    <div class="sheet__panel">
+      <button type="button" class="sheet__close" data-sheet-close aria-label="Cerrar ficha" data-i18n-attr="aria-label:sheet.close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+      <div class="gallery" data-gallery>
+        <div class="gallery__track" data-gallery-track tabindex="0" aria-label="Fotos de la propiedad" data-i18n-attr="aria-label:sheet.photos"></div>
+        <button type="button" class="gallery__btn gallery__btn--prev" data-gallery-prev aria-label="Foto anterior" data-i18n-attr="aria-label:sheet.prev"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+        <button type="button" class="gallery__btn gallery__btn--next" data-gallery-next aria-label="Foto siguiente" data-i18n-attr="aria-label:sheet.next"><svg aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+        <p class="gallery__count mono" data-gallery-count aria-hidden="true">1 / 3</p>
+      </div>
+      <div class="sheet__body">
+        <p class="eyebrow" data-sheet-type></p>
+        <h2 class="sheet__title" id="sheet-t" data-sheet-title></h2>
+        <p class="sheet__trim" data-sheet-hood></p>
+        <div class="sheet__price">
+          <p><span class="mono" data-sheet-price></span><small data-i18n="sheet.price">Precio de venta</small></p>
+          <p><span class="mono" data-sheet-month></span><small data-i18n="sheet.month">Mensualidad desde*</small></p>
+        </div>
+        <dl class="specs" data-sheet-specs></dl>
+        <h3 class="sheet__h" data-i18n="sheet.feats">Lo que más gusta</h3>
+        <ul class="ticks" data-sheet-feats></ul>
+        <h3 class="sheet__h" data-i18n="sheet.plan">Plano ilustrativo</h3>
+        <figure class="plan" data-sheet-plan></figure>
+        <div class="sheet__cert"><svg aria-hidden="true"><use href="#i-shield"/></svg><p data-i18n="sheet.cert"><b>Verificada por Basalto.</b> Escrituras revisadas por notario, sin adeudos de predial ni agua, y visita técnica hecha.</p></div>
+
+        <form class="agenda" data-agenda novalidate>
+          <h3 class="sheet__h" data-i18n="sheet.book">Agenda una visita</h3>
+          <fieldset class="agenda__set">
+            <legend class="sr-only" data-i18n="sheet.day">Día</legend>
+            <div class="agenda__days" data-agenda-days></div>
+          </fieldset>
+          <fieldset class="agenda__set">
+            <legend class="sr-only" data-i18n="sheet.hour">Hora</legend>
+            <div class="pills agenda__times">
+              <label><input type="radio" name="hora" value="10:00" checked><span class="mono">10:00</span></label>
+              <label><input type="radio" name="hora" value="12:30"><span class="mono">12:30</span></label>
+              <label><input type="radio" name="hora" value="17:00"><span class="mono">17:00</span></label>
+              <label><input type="radio" name="hora" value="18:30"><span class="mono">18:30</span></label>
+            </div>
+          </fieldset>
+        </form>
+        <div class="sheet__actions">
+          <a class="btn btn--dark btn--block" href="#" target="_blank" rel="noopener" data-sheet-wa><svg aria-hidden="true"><use href="#i-calendar"/></svg><span data-sheet-wa-label>Agendar visita</span></a>
+          <button type="button" class="btn btn--line btn--block" data-sheet-calc data-i18n="sheet.calc">Calcular crédito</button>
+        </div>
+        <p class="fine" data-i18n="sheet.fine">*20% de enganche a 20 años, tasa de referencia 10.9% anual. Sujeto a aprobación.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="cursor" data-cursor-el aria-hidden="true"><span data-cursor-label></span></div>
+</body>
+</html>

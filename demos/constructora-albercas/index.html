@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Concepto Instalac</title>
+  <meta name="description" content="Concepto de diseño: propuesta de sitio web para Instalac, empresa de albercas en Los Cabos. No es el sitio oficial.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#F2F0EB">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%230B4F55'/%3E%3Cpath d='M5 15q2.5-2.6 5 0t5 0 5 0 3 0' fill='none' stroke='%23F2F0EB' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M5 20q2.5-2.6 5 0t5 0 5 0 3 0' fill='none' stroke='%23F2F0EB' stroke-opacity='.5' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Intro: solo en la primera visita de la sesión y sin "reducir movimiento".
+       Se cierra sola a los 5 s aunque main.js no cargue. -->
+  <script>
+    (function () {
+      var d = document.documentElement, seen = false;
+      d.classList.add('js');
+      try { seen = sessionStorage.getItem('instalac-intro') === '1'; } catch (e) {}
+      if (seen || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      d.classList.add('is-intro');
+      setTimeout(function () {
+        if (!d.classList.contains('is-intro')) return;
+        d.classList.add('intro-out', 'had-intro');
+        setTimeout(function () { d.classList.remove('is-intro', 'intro-out'); }, 1300);
+      }, 5000);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+
+  <link rel="preload" as="image" href="assets/img/hero-800x1200.webp" media="(max-width: 700px)">
+  <link rel="preload" as="image" href="assets/img/hero-2000x1250.webp" imagesrcset="assets/img/hero-1200x750.webp 1200w, assets/img/hero-2000x1250.webp 2000w" imagesizes="100vw" media="(min-width: 701px)">
+
+  <link rel="stylesheet" href="assets/css/lqip.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Aviso permanente: esto es una propuesta, no el sitio oficial -->
+  <p class="concept" role="note"><span class="concept__dot" aria-hidden="true"></span><span data-i18n="concept">Concepto de diseño · Propuesta para Instalac · No es el sitio oficial</span></p>
+
+  <!-- ============ INTRO ============ -->
+  <div class="intro" aria-hidden="true" data-intro>
+    <div class="intro__panel">
+      <div class="intro__center">
+        <svg class="intro__mark" viewBox="0 0 28 28">
+          <rect x="1" y="1" width="26" height="26" rx="6" pathLength="1" />
+          <path d="M5 15q2.5-2.6 5 0t5 0 5 0 3 0" pathLength="1" />
+          <path d="M5 20q2.5-2.6 5 0t5 0 5 0 3 0" pathLength="1" />
+        </svg>
+        <p class="intro__word"><span style="--i:0">I</span><span style="--i:1">N</span><span style="--i:2">S</span><span style="--i:3">T</span><span style="--i:4">A</span><span style="--i:5">L</span><span style="--i:6">A</span><span style="--i:7">C</span></p>
+        <p class="intro__tag" data-i18n="intro.tag">Diseño · Construcción · Mantenimiento</p>
+      </div>
+      <div class="intro__bar"><span></span></div>
+      <svg class="intro__wave" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 0H1440V44Q1080 96 720 44T0 44Z" /></svg>
+    </div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner container">
+      <a class="brand" href="#top" aria-label="Instalac — inicio">
+        <svg class="brand__mark" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="1" y="1" width="26" height="26" rx="6" />
+          <path d="M5 15q2.5-2.6 5 0t5 0 5 0 3 0" />
+          <path class="brand__mark-2" d="M5 20q2.5-2.6 5 0t5 0 5 0 3 0" />
+        </svg>
+        <span class="brand__word">INSTALAC</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Principal">
+        <a href="#servicios" data-i18n="nav.services">Servicios</a>
+        <a href="#proceso" data-i18n="nav.process">Proceso</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#estandar" data-i18n="nav.standard">Estándar</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="lang" type="button" data-lang-toggle aria-label="View site in English">EN</button>
+        <a class="btn btn--primary btn--sm nav__cta" href="#contacto"><span data-i18n="nav.quote">Cotizar</span></a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+          <span class="sr-only" data-i18n="nav.menu">Abrir menú</span>
+          <span class="burger__bar"></span><span class="burger__bar"></span>
+        </button>
+      </div>
+    </div>
+    <span class="nav__progress" aria-hidden="true"><span data-progress-bar></span></span>
+  </header>
+
+  <div class="menu" id="menu" hidden data-menu>
+    <nav class="menu__links" aria-label="Menú móvil">
+      <a href="#servicios" style="--i:0"><small>01</small><span data-i18n="nav.services">Servicios</span></a>
+      <a href="#proceso" style="--i:1"><small>02</small><span data-i18n="nav.process">Proceso</span></a>
+      <a href="#proyectos" style="--i:2"><small>03</small><span data-i18n="nav.projects">Proyectos</span></a>
+      <a href="#estandar" style="--i:3"><small>04</small><span data-i18n="nav.standard">Estándar</span></a>
+      <a href="#contacto" style="--i:4"><small>05</small><span data-i18n="nav.contact">Contacto</span></a>
+    </nav>
+    <div class="menu__foot">
+      <a class="btn btn--primary" href="#contacto"><span data-i18n="cta.quote">Solicitar cotización</span></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero__top">
+        <p class="eyebrow hero__eyebrow"><span class="pulse" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Cabo San Lucas · Baja California Sur</span></p>
+        <h1 class="hero__title" id="hero-title" data-i18n-html="hero.title"><span class="line"><span>Tu alberca es</span></span> <span class="line"><span>una <em>extensión</em></span></span> <span class="line"><span>de tu hogar.</span></span></h1>
+        <div class="hero__aside">
+          <p class="hero__lead" data-i18n="hero.lead">Diseñamos, construimos, remodelamos y mantenemos albercas residenciales y comerciales — con materiales de primera y plazos que se cumplen.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--primary" href="#contacto"><span data-i18n="cta.quote">Solicitar cotización</span></a>
+            <a class="link-arrow" href="#proyectos"><span data-i18n="hero.projects">Ver proyectos</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__media">
+        <div class="hero__frame lq lq-hero" data-hero-frame>
+          <div class="hero__layer">
+            <div class="hero__par" data-hero-par>
+              <picture>
+                <source media="(max-width: 700px)" srcset="assets/img/hero-800x1200.webp" width="800" height="1200">
+                <img class="hero__img" src="assets/img/hero-2000x1250.webp" srcset="assets/img/hero-1200x750.webp 1200w, assets/img/hero-2000x1250.webp 2000w" sizes="(max-width: 1400px) 100vw, 1400px" width="2000" height="1250" fetchpriority="high" decoding="async" alt="Alberca infinita con borde de piedra clara frente a una bahía turquesa" data-i18n-attr="alt:hero.alt">
+              </picture>
+              <canvas class="hero__gl" aria-hidden="true" data-hero-gl></canvas>
+            </div>
+          </div>
+          <div class="waterline waterline--light hero__wl" aria-hidden="true"><span></span></div>
+        </div>
+        <p class="hero__tag"><span data-i18n="hero.tag1">Alberca infinita</span><small data-i18n="hero.tag2">Borde de piedra · vista al mar</small></p>
+      </div>
+    </section>
+
+    <!-- ============ ESTUDIO ============ -->
+    <section class="studio section" id="estudio" aria-labelledby="studio-title">
+      <div class="container studio__grid">
+        <div class="studio__head">
+          <p class="eyebrow" data-reveal><span class="idx">—</span> <span data-i18n="studio.eyebrow">El estudio</span></p>
+          <h2 class="sr-only" id="studio-title" data-i18n="studio.title">Sobre Instalac</h2>
+          <figure class="studio__media lq lq-agua" data-reveal="mask">
+            <img src="assets/img/agua-800x800.webp" width="800" height="800" loading="lazy" decoding="async" alt="Luz del sol reflejada sobre el agua turquesa de una alberca" data-i18n-attr="alt:studio.alt">
+          </figure>
+        </div>
+        <div>
+          <p class="manifesto" data-words data-i18n="studio.manifesto">En INSTALAC diseñamos, construimos y cuidamos albercas que se viven como una habitación más de la casa: con materiales que perduran, plazos que se cumplen y un equipo que te acompaña desde la primera idea hasta el primer chapuzón.</p>
+          <ul class="facts">
+            <li data-reveal style="--d:0"><strong data-i18n="studio.f1t">Residencial y comercial</strong><span data-i18n="studio.f1">Para tu hogar, tu villa o tu negocio.</span></li>
+            <li data-reveal style="--d:1"><strong data-i18n="studio.f2t">Los Cabos, B.C.S.</strong><span data-i18n="studio.f2">Con base en Cabo San Lucas.</span></li>
+            <li data-reveal style="--d:2"><strong data-i18n="studio.f3t">Preventivo y correctivo</strong><span data-i18n="studio.f3">Mantenimiento sin preocupaciones.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INMERSIÓN ============ -->
+    <section class="imm" aria-labelledby="imm-title" data-imm>
+      <div class="imm__sticky">
+        <p class="imm__word imm__word--l" aria-hidden="true" data-i18n="imm.l">Agua</p>
+        <p class="imm__word imm__word--r" aria-hidden="true" data-i18n="imm.r">quieta</p>
+        <div class="imm__media lq lq-inmersion" data-imm-media>
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/img/inmersion-900x1500.webp" width="900" height="1500">
+            <img src="assets/img/inmersion-1920x1200.webp" width="1920" height="1200" loading="lazy" decoding="async" alt="Vista aérea de una persona sentada al borde de una alberca de agua clara, junto a una terraza de piedra clara" data-i18n-attr="alt:imm.alt">
+          </picture>
+        </div>
+        <div class="imm__text container">
+          <p class="eyebrow" data-i18n="imm.eyebrow">La experiencia Instalac</p>
+          <h2 class="imm__title" id="imm-title" data-i18n-html="imm.title">Una alberca bien hecha se siente <em>antes de tocar el agua.</em></h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="services section" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <header class="sec-head">
+          <p class="eyebrow" data-reveal><span class="idx">01</span> <span data-i18n="nav.services">Servicios</span></p>
+          <h2 class="h2" id="services-title" data-reveal="words" data-i18n-html="services.title">Tres disciplinas, <em>un mismo estándar.</em></h2>
+          <p class="sec-head__lead" data-reveal data-i18n="services.lead">Servicios especializados en construcción, mantenimiento y remodelación de albercas para tu hogar o negocio. Nos dedicamos a hacer realidad tus proyectos.</p>
+        </header>
+
+        <div class="svc">
+          <div class="svc__sticky" aria-hidden="true">
+            <div class="svc__frame lq lq-construccion">
+              <img class="svc__img is-active" data-svc-img="0" src="assets/img/construccion-1000x1250.webp" srcset="assets/img/construccion-600x750.webp 600w, assets/img/construccion-1000x1250.webp 1000w" sizes="(min-width: 1024px) 40vw, 1px" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+              <img class="svc__img" data-svc-img="1" src="assets/img/mantenimiento-1000x1250.webp" srcset="assets/img/mantenimiento-600x750.webp 600w, assets/img/mantenimiento-1000x1250.webp 1000w" sizes="(min-width: 1024px) 40vw, 1px" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+              <img class="svc__img" data-svc-img="2" src="assets/img/remodelacion-1000x1250.webp" srcset="assets/img/remodelacion-600x750.webp 600w, assets/img/remodelacion-1000x1250.webp 1000w" sizes="(min-width: 1024px) 40vw, 1px" width="1000" height="1250" loading="lazy" decoding="async" alt="">
+              <div class="svc__count"><span data-svc-count>01</span> / 03</div>
+            </div>
+          </div>
+
+          <div class="svc__list">
+            <article class="svc__item" data-svc="0" aria-labelledby="svc-0">
+              <figure class="svc__mobile-img lq lq-construccion" data-reveal="mask">
+                <img src="assets/img/construccion-600x750.webp" width="600" height="750" loading="lazy" decoding="async" alt="Alberca de mosaico azul en proceso de construcción" data-i18n-attr="alt:svc0.alt">
+              </figure>
+              <span class="svc__num">01</span>
+              <h3 class="svc__title" id="svc-0" data-i18n="svc0.title">Construcción</h3>
+              <p class="svc__q" data-i18n="svc0.q">¿Estás listo para construir la alberca de tus sueños?</p>
+              <p class="svc__desc" data-i18n="svc0.desc">Nuestro equipo experto lleva a cabo proyectos de diseño y edificación con la más alta calidad y atención a cada detalle.</p>
+              <ul class="svc__points">
+                <li><strong data-i18n="svc0.p1t">Diseño personalizado</strong><span data-i18n="svc0.p1">Proyectos únicos adaptados a tu visión y a tu espacio.</span></li>
+                <li><strong data-i18n="svc0.p2t">Construcción de alta calidad</strong><span data-i18n="svc0.p2">Materiales de primera para disfrutarla por muchos años.</span></li>
+                <li><strong data-i18n="svc0.p3t">Cumplimiento de plazos</strong><span data-i18n="svc0.p3">Entregamos a tiempo, sin comprometer la calidad.</span></li>
+              </ul>
+              <a class="link-arrow" href="#contacto" data-service="construccion"><span data-i18n="svc0.cta">Cotizar construcción</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+
+            <article class="svc__item" data-svc="1" aria-labelledby="svc-1">
+              <figure class="svc__mobile-img lq lq-mantenimiento" data-reveal="mask">
+                <img src="assets/img/mantenimiento-600x750.webp" width="600" height="750" loading="lazy" decoding="async" alt="Robot limpiador trabajando en el fondo de una alberca de agua cristalina" data-i18n-attr="alt:svc1.alt">
+              </figure>
+              <span class="svc__num">02</span>
+              <h3 class="svc__title" id="svc-1" data-i18n="svc1.title">Mantenimiento</h3>
+              <p class="svc__q" data-i18n="svc1.q">¿Quieres que tu alberca esté siempre en su mejor estado?</p>
+              <p class="svc__desc" data-i18n="svc1.desc">Servicio preventivo y correctivo para garantizar su durabilidad y funcionamiento óptimo, y que la disfrutes sin preocupaciones.</p>
+              <ul class="svc__points">
+                <li><strong data-i18n="svc1.p1t">Mantenimiento preventivo</strong><span data-i18n="svc1.p1">Revisiones periódicas que evitan problemas futuros.</span></li>
+                <li><strong data-i18n="svc1.p2t">Limpieza y reparaciones</strong><span data-i18n="svc1.p2">Nos encargamos de todo, de la limpieza a las reparaciones.</span></li>
+                <li><strong data-i18n="svc1.p3t">Ahorro a largo plazo</strong><span data-i18n="svc1.p3">Prolonga su vida útil y evita reparaciones costosas.</span></li>
+              </ul>
+              <a class="link-arrow" href="#contacto" data-service="mantenimiento"><span data-i18n="svc1.cta">Cotizar mantenimiento</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+
+            <article class="svc__item" data-svc="2" aria-labelledby="svc-2">
+              <figure class="svc__mobile-img lq lq-remodelacion" data-reveal="mask">
+                <img src="assets/img/remodelacion-600x750.webp" width="600" height="750" loading="lazy" decoding="async" alt="Alberca remodelada con piso de piedra y agua turquesa" data-i18n-attr="alt:svc2.alt">
+              </figure>
+              <span class="svc__num">03</span>
+              <h3 class="svc__title" id="svc-2" data-i18n="svc2.title">Remodelación</h3>
+              <p class="svc__q" data-i18n="svc2.q">¿Tu alberca necesita una renovación para volver a brillar?</p>
+              <p class="svc__desc" data-i18n="svc2.desc">Un equipo creativo y capacitado transforma tu alberca antigua en un espacio moderno, elegante y acogedor.</p>
+              <ul class="svc__points">
+                <li><strong data-i18n="svc2.p1t">Transformación total</strong><span data-i18n="svc2.p1">Mejoramos su estética y funcionalidad a tu medida.</span></li>
+                <li><strong data-i18n="svc2.p2t">Materiales duraderos</strong><span data-i18n="svc2.p2">Tecnología actual y calidad superior que perdura.</span></li>
+                <li><strong data-i18n="svc2.p3t">Valor agregado</strong><span data-i18n="svc2.p3">Embellece tu hogar e incrementa el valor de tu propiedad.</span></li>
+              </ul>
+              <a class="link-arrow" href="#contacto" data-service="remodelacion"><span data-i18n="svc2.cta">Cotizar remodelación</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BANDA ============ -->
+    <div class="band" aria-hidden="true">
+      <div class="band__bg"></div>
+      <div class="band__track" data-band>
+        <span>Construcción <i></i> Mantenimiento <i></i> Remodelación <i></i> Diseño a medida <i></i></span>
+        <span>Construcción <i></i> Mantenimiento <i></i> Remodelación <i></i> Diseño a medida <i></i></span>
+      </div>
+    </div>
+
+    <!-- ============ PROCESO ============ -->
+    <section class="process section section--dark" id="proceso" aria-labelledby="process-title">
+      <div class="container">
+        <header class="sec-head sec-head--split">
+          <div>
+            <p class="eyebrow" data-reveal><span class="idx">02</span> <span data-i18n="nav.process">Proceso</span></p>
+            <h2 class="h2" id="process-title" data-reveal="words" data-i18n-html="process.title">Del primer boceto <em>al primer chapuzón.</em></h2>
+          </div>
+          <p class="sec-head__lead" data-reveal data-i18n="process.lead">Un solo equipo te acompaña en cada etapa. Sabes qué sigue, cuándo sucede y quién lo hace.</p>
+        </header>
+
+        <ol class="steps" data-progress>
+          <li class="steps__line" aria-hidden="true"><span></span></li>
+          <li class="step" data-reveal style="--d:0"><span class="step__dot" aria-hidden="true"></span><span class="step__n">01</span><h3 data-i18n="p1.t">Asesoría</h3><p data-i18n="p1.d">Visitamos tu espacio, escuchamos tu visión y te orientamos para optimizar diseño y presupuesto.</p></li>
+          <li class="step" data-reveal style="--d:1"><span class="step__dot" aria-hidden="true"></span><span class="step__n">02</span><h3 data-i18n="p2.t">Diseño</h3><p data-i18n="p2.d">Proyectamos una alberca a la medida de tu terreno, tu estilo y tu forma de vivirla.</p></li>
+          <li class="step" data-reveal style="--d:2"><span class="step__dot" aria-hidden="true"></span><span class="step__n">03</span><h3 data-i18n="p3.t">Construcción</h3><p data-i18n="p3.d">Obra con materiales de primera, supervisión constante y fechas de entrega claras.</p></li>
+          <li class="step" data-reveal style="--d:3"><span class="step__dot" aria-hidden="true"></span><span class="step__n">04</span><h3 data-i18n="p4.t">Entrega</h3><p data-i18n="p4.d">Arrancamos equipos, revisamos cada detalle y te explicamos cómo cuidarla.</p></li>
+          <li class="step" data-reveal style="--d:4"><span class="step__dot" aria-hidden="true"></span><span class="step__n">05</span><h3 data-i18n="p5.t">Cuidado continuo</h3><p data-i18n="p5.d">Mantenimiento preventivo y correctivo para que luzca siempre como el primer día.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROYECTOS (galería horizontal en escritorio) ============ -->
+    <section class="projects" id="proyectos" aria-labelledby="projects-title" data-hs>
+      <div class="hs__pin">
+        <div class="container">
+          <header class="sec-head sec-head--split hs__head">
+            <div>
+              <p class="eyebrow" data-reveal><span class="idx">03</span> <span data-i18n="projects.eyebrow">Proyectos e inspiración</span></p>
+              <h2 class="h2" id="projects-title" data-reveal="words" data-i18n-html="projects.title">Agua, piedra <em>y luz.</em></h2>
+            </div>
+            <p class="sec-head__lead" data-reveal data-i18n="projects.lead">Estilos que podemos llevar a tu casa: albercas infinitas frente al mar, carriles entre jardines, espejos de agua y noches iluminadas.</p>
+          </header>
+        </div>
+
+        <div class="hs__track" data-hs-track>
+          <button class="shot shot--wide lq lq-p-villa" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-villa-1600x1000.webp">
+            <img src="assets/img/p-villa-800x500.webp" srcset="assets/img/p-villa-800x500.webp 800w, assets/img/p-villa-1600x1000.webp 1600w" sizes="(min-width: 1024px) 60vw, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="Villa contemporánea blanca con alberca de borde perimetral" data-i18n-attr="alt:g1.alt">
+            <span class="shot__idx" aria-hidden="true">01</span>
+            <span class="shot__cap"><b data-i18n="g1.t">Villa contemporánea</b><small data-i18n="g1.s">Borde perimetral</small></span>
+          </button>
+          <button class="shot shot--tall lq lq-p-cactus" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-cactus-900x1125.webp">
+            <img src="assets/img/p-cactus-600x750.webp" srcset="assets/img/p-cactus-600x750.webp 600w, assets/img/p-cactus-900x1125.webp 900w" sizes="(min-width: 1024px) 34vw, 100vw" width="900" height="1125" loading="lazy" decoding="async" alt="Cactus junto a una alberca con una casa moderna al fondo" data-i18n-attr="alt:g2.alt">
+            <span class="shot__idx" aria-hidden="true">02</span>
+            <span class="shot__cap"><b data-i18n="g2.t">Desierto y agua</b><small data-i18n="g2.s">Paisajismo nativo</small></span>
+          </button>
+          <button class="shot shot--land lq lq-p-noche" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-noche-1200x900.webp">
+            <img src="assets/img/p-noche-800x600.webp" srcset="assets/img/p-noche-800x600.webp 800w, assets/img/p-noche-1200x900.webp 1200w" sizes="(min-width: 1024px) 50vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Alberca iluminada frente a una casa por la noche" data-i18n-attr="alt:g4.alt">
+            <span class="shot__idx" aria-hidden="true">03</span>
+            <span class="shot__cap"><b data-i18n="g4.t">Nocturna</b><small data-i18n="g4.s">Iluminación LED</small></span>
+          </button>
+          <button class="shot shot--tall lq lq-p-reflejo" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-reflejo-900x1125.webp">
+            <img src="assets/img/p-reflejo-600x750.webp" srcset="assets/img/p-reflejo-600x750.webp 600w, assets/img/p-reflejo-900x1125.webp 900w" sizes="(min-width: 1024px) 34vw, 100vw" width="900" height="1125" loading="lazy" decoding="async" alt="Alberca infinita que refleja el atardecer sobre el mar" data-i18n-attr="alt:g3.alt">
+            <span class="shot__idx" aria-hidden="true">04</span>
+            <span class="shot__cap"><b data-i18n="g3.t">Espejo de agua</b><small data-i18n="g3.s">Vista al mar</small></span>
+          </button>
+          <button class="shot shot--land lq lq-p-ladera" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-ladera-1200x900.webp">
+            <img src="assets/img/p-ladera-800x600.webp" srcset="assets/img/p-ladera-800x600.webp 800w, assets/img/p-ladera-1200x900.webp 1200w" sizes="(min-width: 1024px) 50vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Villa blanca en ladera con alberca y vista al mar" data-i18n-attr="alt:g7.alt">
+            <span class="shot__idx" aria-hidden="true">05</span>
+            <span class="shot__cap"><b data-i18n="g7.t">Ladera frente al mar</b><small data-i18n="g7.s">Terrazas escalonadas</small></span>
+          </button>
+          <button class="shot shot--tall lq lq-p-carril" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-carril-900x1125.webp">
+            <img src="assets/img/p-carril-600x750.webp" srcset="assets/img/p-carril-600x750.webp 600w, assets/img/p-carril-900x1125.webp 900w" sizes="(min-width: 1024px) 34vw, 100vw" width="900" height="1125" loading="lazy" decoding="async" alt="Alberca de carril rodeada de jardín tropical" data-i18n-attr="alt:g5.alt">
+            <span class="shot__idx" aria-hidden="true">06</span>
+            <span class="shot__cap"><b data-i18n="g5.t">Alberca de carril</b><small data-i18n="g5.s">Jardín tropical</small></span>
+          </button>
+          <button class="shot shot--land lq lq-p-atardecer" type="button" data-reveal="mask" data-cursor="view" data-full="assets/img/p-atardecer-1200x900.webp">
+            <img src="assets/img/p-atardecer-800x600.webp" srcset="assets/img/p-atardecer-800x600.webp 800w, assets/img/p-atardecer-1200x900.webp 1200w" sizes="(min-width: 1024px) 50vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="Terraza con alberca al atardecer con cielo rosado" data-i18n-attr="alt:g6.alt">
+            <span class="shot__idx" aria-hidden="true">07</span>
+            <span class="shot__cap"><b data-i18n="g6.t">Hora dorada</b><small data-i18n="g6.s">Terraza integrada</small></span>
+          </button>
+        </div>
+
+        <div class="container hs__foot" aria-hidden="true">
+          <span class="hs__hint" data-i18n="hs.hint">Sigue bajando para recorrer</span>
+          <span class="hs__bar"><span data-hs-bar></span></span>
+          <span class="hs__count"><b data-hs-count>01</b> / 07</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ESTÁNDAR ============ -->
+    <section class="standard section section--stone" id="estandar" aria-labelledby="standard-title">
+      <div class="container standard__grid">
+        <figure class="standard__media">
+          <div class="standard__img lq lq-medida" data-reveal="mask">
+            <img src="assets/img/medida-1000x1250.webp" srcset="assets/img/medida-600x750.webp 600w, assets/img/medida-1000x1250.webp 1000w" sizes="(min-width: 1024px) 42vw, 100vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Detalle de mosaico de alberca junto a un borde de piedra" data-i18n-attr="alt:standard.alt">
+          </div>
+          <figcaption data-i18n="standard.cap">Mosaico, piedra y agua — detalles que perduran.</figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow" data-reveal><span class="idx">04</span> <span data-i18n="standard.eyebrow">El estándar Instalac</span></p>
+          <h2 class="h2" id="standard-title" data-reveal="words" data-i18n-html="standard.title">Hecho para durar, <em>pensado para disfrutarse.</em></h2>
+          <ul class="pillars">
+            <li data-reveal style="--d:0">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 8 12 13l9.5-5L12 3Z"/><path d="m2.5 12.5 9.5 5 9.5-5"/><path d="m2.5 17 9.5 5 9.5-5"/></svg>
+              <div><h3 data-i18n="s1.t">Materiales duraderos</h3><p data-i18n="s1.d">Materiales resistentes y de última tecnología: tu alberca luce mejor y funciona por más tiempo.</p></div>
+            </li>
+            <li data-reveal style="--d:1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+              <div><h3 data-i18n="s2.t">Puntualidad</h3><p data-i18n="s2.d">Nos comprometemos con la entrega a tiempo, sin comprometer la calidad.</p></div>
+            </li>
+            <li data-reveal style="--d:2">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg>
+              <div><h3 data-i18n="s3.t">Valor para tu propiedad</h3><p data-i18n="s3.d">Una alberca bien diseñada y bien cuidada embellece tu hogar e incrementa su valor en el mercado.</p></div>
+            </li>
+            <li data-reveal style="--d:3">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg>
+              <div><h3 data-i18n="s4.t">Asesoría profesional</h3><p data-i18n="s4.d">Te guiamos durante todo el proceso para tomar decisiones que optimicen tu diseño y presupuesto.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ A MEDIDA ============ -->
+    <section class="custom" aria-labelledby="custom-title">
+      <picture class="custom__bg lq lq-cta">
+        <source media="(max-width: 700px)" srcset="assets/img/cta-800x1100.webp">
+        <img src="assets/img/cta-1920x1080.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="" data-parallax>
+      </picture>
+      <div class="container custom__inner">
+        <p class="eyebrow" data-reveal data-i18n="custom.eyebrow">¿No está lo que buscas?</p>
+        <h2 class="h2" id="custom-title" data-reveal="words" data-i18n-html="custom.title">¿Tienes una idea única? <em>Nosotros la hacemos realidad.</em></h2>
+        <p class="custom__lead" data-reveal data-i18n="custom.lead">Albercas temáticas o diseños exclusivos: trabajamos contigo para materializar tu visión, sin importar lo complejo del proyecto.</p>
+        <div class="custom__ctas" data-reveal>
+          <a class="btn btn--light" href="#contacto" data-service="medida"><span data-i18n="custom.form">Solicitar propuesta</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="contact section" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow" data-reveal><span class="idx">05</span> <span data-i18n="nav.contact">Contacto</span></p>
+          <h2 class="h2" id="contact-title" data-reveal="words" data-i18n-html="contact.title">Hablemos de <em>tu alberca.</em></h2>
+          <p class="sec-head__lead" data-reveal data-i18n="contact.lead">Cuéntanos qué tienes en mente y te responderemos con una propuesta a la medida.</p>
+
+          <ol class="next" data-reveal>
+            <li><span class="next__n">01</span><div><strong data-i18n="next.1t">Recibimos tu solicitud</strong><span data-i18n="next.1">Revisamos el tipo de proyecto y lo que nos cuentas.</span></div></li>
+            <li><span class="next__n">02</span><div><strong data-i18n="next.2t">Agendamos una visita</strong><span data-i18n="next.2">Conocemos tu espacio y escuchamos tu visión.</span></div></li>
+            <li><span class="next__n">03</span><div><strong data-i18n="next.3t">Te enviamos tu propuesta</strong><span data-i18n="next.3">Diseño, materiales y tiempos, a la medida de tu presupuesto.</span></div></li>
+          </ol>
+        </div>
+
+        <form class="form" novalidate data-form aria-labelledby="form-title">
+          <h3 class="form__title" id="form-title" data-i18n="form.title">Solicitud de cotización</h3>
+          <p class="form__note" data-i18n="form.note">Los campos con * son obligatorios.</p>
+
+          <fieldset class="field field--chips">
+            <legend data-i18n="form.service">¿Qué necesitas? *</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="service" value="construccion"><span data-i18n="svc0.title">Construcción</span></label>
+              <label class="chip"><input type="radio" name="service" value="mantenimiento"><span data-i18n="svc1.title">Mantenimiento</span></label>
+              <label class="chip"><input type="radio" name="service" value="remodelacion"><span data-i18n="svc2.title">Remodelación</span></label>
+              <label class="chip"><input type="radio" name="service" value="medida"><span data-i18n="form.custom">Proyecto a medida</span></label>
+            </div>
+            <p class="field__error" id="err-service" data-error="service" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="form__row">
+            <div class="field">
+              <label for="f-name" data-i18n="form.name">Nombre *</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+              <p class="field__error" id="err-name" data-error="name" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-phone" data-i18n="form.phone">Teléfono *</label>
+              <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="err-phone">
+              <p class="field__error" id="err-phone" data-error="phone" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form__row">
+            <div class="field">
+              <label for="f-email" data-i18n="form.email">Correo</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="err-email">
+              <p class="field__error" id="err-email" data-error="email" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-place" data-i18n="form.place">Ubicación del proyecto</label>
+              <input id="f-place" name="place" type="text" autocomplete="address-level2" placeholder="Cabo San Lucas, San José…" data-i18n-attr="placeholder:form.placeHint">
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="form.msg">Cuéntanos sobre tu proyecto</label>
+            <textarea id="f-msg" name="msg" rows="4" placeholder="Medidas aproximadas, estilo, fechas…" data-i18n-attr="placeholder:form.msgHint"></textarea>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit"><span data-i18n="form.send">Enviar solicitud</span></button>
+          </div>
+          <p class="form__status" role="status" aria-live="polite" data-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="waterline waterline--dark" aria-hidden="true"><span></span></div>
+    <div class="container">
+      <div class="footer__top">
+        <p class="footer__claim" data-reveal="words" data-i18n-html="footer.claim">Porque tu alberca es <em>una extensión de tu hogar.</em></p>
+        <a class="btn btn--light" href="#contacto"><span data-i18n="footer.cta">Iniciar mi proyecto</span></a>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <small data-i18n="footer.nav">Navegación</small>
+          <a href="#servicios" data-i18n="nav.services">Servicios</a>
+          <a href="#proceso" data-i18n="nav.process">Proceso</a>
+          <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+          <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+        </div>
+        <div>
+          <small data-i18n="footer.services">Servicios</small>
+          <span data-i18n="svc0.title">Construcción</span>
+          <span data-i18n="svc1.title">Mantenimiento</span>
+          <span data-i18n="svc2.title">Remodelación</span>
+        </div>
+        <div>
+          <small data-i18n="footer.about">Sobre este sitio</small>
+          <span data-i18n="footer.concept">Concepto de diseño elaborado como propuesta para Instalac. No es el sitio oficial.</span>
+          <span data-i18n="footer.photos">Fotografías ilustrativas de Unsplash.</span>
+        </div>
+      </div>
+      <svg class="footer__word" viewBox="0 0 1000 132" aria-hidden="true" focusable="false">
+        <text x="2" y="122" textLength="996" lengthAdjust="spacing">INSTALAC</text>
+      </svg>
+      <div class="footer__legal">
+        <span>© <span data-year>2026</span> Instalac. <span data-i18n="footer.rights">Todos los derechos reservados.</span></span>
+        <a href="#top" class="link-arrow link-arrow--up"><span data-i18n="footer.top">Volver arriba</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cursor contextual (solo mouse) -->
+  <div class="cursor" aria-hidden="true" data-cursor-el><span class="cursor__label" data-cursor-label></span></div>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" data-lightbox aria-label="Galería">
+    <figure class="lightbox__fig">
+      <img src="" alt="" data-lb-img>
+      <figcaption data-lb-cap></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__close" type="button" data-lb-close aria-label="Cerrar" data-i18n-attr="aria-label:lb.close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button class="lightbox__btn lightbox__prev" type="button" data-lb-prev aria-label="Anterior" data-i18n-attr="aria-label:lb.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button class="lightbox__btn lightbox__next" type="button" data-lb-next aria-label="Siguiente" data-i18n-attr="aria-label:lb.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  </dialog>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LAB · Baja Roasters — Café de especialidad en San José del Cabo</title>
+<meta name="description" content="Tostadores de café de especialidad desde 2015 en San José del Cabo. Café mexicano de fincas familiares, dos cafeterías, NoRoom, cowork y comunidad.">
+<meta name="theme-color" content="#F3EADB">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LAB · Baja Roasters">
+<meta property="og:description" content="Café de especialidad tostado en San José del Cabo desde 2015. Tienda en línea, dos casas, NoRoom y comunidad.">
+<meta property="og:image" content="https://coriosdialetheia.github.io/lab-baja-demo/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://coriosdialetheia.github.io/lab-baja-demo/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23CFAE7E'/%3E%3Ccircle cx='32' cy='36' r='9' fill='%23E9B80E' stroke='%231E1C19' stroke-width='3'/%3E%3Ctext x='32' y='22' font-size='15' text-anchor='middle' font-family='Arial' fill='%231E1C19'%3EA%3C/text%3E%3Ctext x='12' y='56' font-size='15' text-anchor='middle' font-family='Arial' fill='%231E1C19'%3EL%3C/text%3E%3Ctext x='52' y='56' font-size='15' text-anchor='middle' font-family='Arial' fill='%231E1C19'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;350;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/ilustracion.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body data-page="home">
+<main id="main" tabindex="-1">
+
+  <!-- ============ HERO · Sol que tuesta ============ -->
+  <section class="hero" aria-labelledby="hero-t">
+    <div class="hero__light" aria-hidden="true"><div class="hero__glow"></div></div>
+    <canvas class="hero__beans" aria-hidden="true"></canvas>
+    <div class="hero__disc" aria-hidden="true"></div>
+    <div class="wrap hero__in">
+      <div class="hero__copy">
+        <span class="eyebrow" data-reveal data-en="Specialty coffee roasters · San José del Cabo">Tostadores de especialidad · San José del Cabo</span>
+        <h1 id="hero-t" class="split" data-en="Roasted under the <em>Baja</em> sun.">Tostado bajo el sol de <em>Baja</em>.</h1>
+        <p class="lead" data-reveal style="--d:.35s" data-en="Mexican coffee from family farms in Oaxaca, Chiapas, Veracruz and Guerrero, roasted in small batches here in San José since 2015.">Café mexicano de fincas familiares de Oaxaca, Chiapas, Veracruz y Guerrero, tostado en lotes pequeños aquí en San José desde 2015.</p>
+        <div class="hero__cta" data-reveal style="--d:.5s">
+          <a class="btn" href="tienda.html"><span data-en="Shop coffee">Comprar café</span></a>
+          <a class="btn btn--line" href="sedes.html"><span data-en="Visit us">Visítanos</span></a>
+        </div>
+      </div>
+      <div class="hero__art" data-reveal style="--d:.2s">
+        <div class="art">
+          <div class="art__ring" aria-hidden="true"></div>
+          <div class="art__illus" role="img" aria-label="Ilustración de LAB: un perro junto a una tabla de surf bajo el sol" data-en-aria="LAB illustration: a dog beside a surfboard under the sun"></div>
+          <div class="art__sun" aria-hidden="true"></div>
+          <span class="art__l art__l--a" aria-hidden="true">A</span>
+          <span class="art__l art__l--l" aria-hidden="true">L</span>
+          <span class="art__l art__l--b" aria-hidden="true">B</span>
+          <span class="art__est mono" aria-hidden="true">est. 2015</span>
+        </div>
+      </div>
+    </div>
+    <div class="roast" aria-live="polite">
+      <div class="wrap roast__in">
+        <p class="roast__hint"><span class="hide-touch" data-en="Move the sun to roast the beans">Mueve el sol para tostar los granos</span><span class="show-touch" data-en="Drag the sun to roast the beans">Arrastra el sol para tostar los granos</span></p>
+        <div class="roast__meter">
+          <div class="roast__bar"><i></i></div>
+          <ol class="roast__lbl mono" aria-hidden="true"><li data-en="Green">Verde</li><li data-en="Cinnamon">Canela</li><li data-en="Medium">Medio</li><li data-en="Dark">Oscuro</li></ol>
+        </div>
+        <p class="roast__state mono"><span data-en="Roast">Tueste</span> <b class="js-roast-pct">0%</b> <span class="roast__crack js-crack" data-en="· first crack!">· ¡primer crack!</span></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__t">
+    <span>Oaxaca</span><span>Chiapas</span><span>Veracruz</span><span>Guerrero</span><span>Coffee · Culture · Community</span><span>Est. 2015</span>
+    <span>Oaxaca</span><span>Chiapas</span><span>Veracruz</span><span>Guerrero</span><span>Coffee · Culture · Community</span><span>Est. 2015</span>
+  </div></div>
+
+  <!-- ============ MANIFIESTO ============ -->
+  <section class="section manifesto">
+    <div class="wrap manifesto__in">
+      <span class="eyebrow" data-reveal data-en="Who we are">Quiénes somos</span>
+      <p class="manifesto__txt js-scrub" data-en="We are a roaster and a meeting point. Coffee from family farms, roasted right here, served among surfers, nomads, neighbors and dogs.">Somos un tostador y un punto de encuentro. Café de fincas familiares, tostado aquí mismo, servido entre surfistas, nómadas, vecinos y perros.</p>
+      <div class="manifesto__pics">
+        <figure class="ph ph--port m1" data-img="perro" data-alt="El perro de la casa en Lab Playita" data-alt-en="The house dog at Lab Playita" data-sizes="(min-width:900px) 22vw, 45vw"></figure>
+        <figure class="ph ph--round m2" data-img="latte-marmol" data-alt="Latte con arte sobre mármol" data-alt-en="Latte art on marble" data-sizes="(min-width:900px) 16vw, 35vw"></figure>
+        <figure class="ph ph--tall m3" data-img="barista" data-alt="Barista preparando espresso" data-alt-en="Barista pulling an espresso" data-sizes="(min-width:900px) 24vw, 50vw"></figure>
+      </div>
+      <dl class="stats">
+        <div data-reveal><dt class="mono" data-en="Since">Desde</dt><dd><span class="js-count" data-to="2015">2015</span></dd></div>
+        <div data-reveal style="--d:.1s"><dt class="mono" data-en="Mexican origins">Orígenes mexicanos</dt><dd><span class="js-count" data-to="4">4</span></dd></div>
+        <div data-reveal style="--d:.2s"><dt class="mono" data-en="Houses">Casas</dt><dd><span class="js-count" data-to="2">2</span> + NoRoom</dd></div>
+        <div data-reveal style="--d:.3s"><dt class="mono" data-en="Meters above sea level">Metros de altura</dt><dd><span class="js-count" data-to="1800">1800</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ DEL CEREZO A TU TAZA (pinned horizontal) ============ -->
+  <section class="journey" id="origen" aria-labelledby="journey-t">
+    <div class="journey__pin">
+      <div class="journey__head wrap">
+        <h2 id="journey-t" class="h3" data-en="From cherry to cup">Del cerezo a tu taza</h2>
+        <div class="journey__prog mono"><b class="js-j-num">01</b> / 04 <span class="journey__bar"><i></i></span></div>
+      </div>
+      <div class="journey__track">
+        <article class="jp">
+          <figure class="ph jp__img" data-img="u-cerezas" data-alt="Cerezas de café maduras en la rama" data-alt-en="Ripe coffee cherries on the branch" data-sizes="(min-width:900px) 45vw, 85vw"></figure>
+          <div class="jp__txt">
+            <span class="jp__n">01</span>
+            <h3 data-en="The farm">La finca</h3>
+            <p data-en="We buy from family farms that treat sustainability as a priority. Four states, four very different cups.">Compramos a fincas familiares que ven la sustentabilidad como prioridad. Cuatro estados, cuatro tazas muy distintas.</p>
+            <ul class="origins mono">
+              <li><span>Oaxaca</span><i style="--v:.72"></i><b>1,400 m</b></li>
+              <li><span>Chiapas</span><i style="--v:.84"></i><b>1,600 m</b></li>
+              <li><span>Veracruz</span><i style="--v:.66"></i><b>1,400 m</b></li>
+              <li><span>Guerrero</span><i style="--v:1"></i><b>1,800 m</b></li>
+            </ul>
+          </div>
+        </article>
+        <article class="jp">
+          <figure class="ph jp__img" data-img="u-granos-verdes" data-alt="Granos de café verde" data-alt-en="Green coffee beans" data-sizes="(min-width:900px) 45vw, 85vw"></figure>
+          <div class="jp__txt">
+            <span class="jp__n">02</span>
+            <h3 data-en="Green">En verde</h3>
+            <p data-en="The coffee arrives raw, green and grassy-smelling. We cup every lot before deciding how far to take it.">El café llega crudo, verde y con olor a pasto. Catamos cada lote antes de decidir hasta dónde llevarlo.</p>
+            <p class="jp__q">“<span data-en="Each origin asks for its own curve.">Cada origen pide su propia curva.</span>”</p>
+          </div>
+        </article>
+        <article class="jp jp--roast">
+          <figure class="ph jp__img" data-img="tostador" data-alt="Tostador trabajando la máquina en Lab" data-alt-en="Roaster working the machine at Lab" data-sizes="(min-width:900px) 45vw, 85vw" data-pos="50% 35%"></figure>
+          <div class="jp__txt">
+            <span class="jp__n">03</span>
+            <h3 data-en="The roast">El tueste</h3>
+            <p data-en="Small batches, in Baja Sur. Twelve minutes where the bean goes from green to gold to brown, and cracks.">Lotes pequeños, en Baja Sur. Doce minutos donde el grano pasa de verde a dorado a café, y truena.</p>
+            <svg class="curve" viewBox="0 0 400 220" role="img" aria-label="Curva de tueste: temperatura contra tiempo" data-en-aria="Roast curve: temperature over time">
+              <g class="curve__grid"><path d="M40 20v170M40 190h350"/><path d="M40 60h350M40 105h350M40 150h350" opacity=".35"/></g>
+              <path class="curve__line" pathLength="1" d="M40 60 C 70 175, 95 182, 120 170 S 200 120, 250 92 S 330 62, 385 52"/>
+              <g class="curve__mk" style="--at:.72"><circle cx="300" cy="72" r="6"/><text x="300" y="52" text-anchor="middle" data-en="1st crack">1er crack</text></g>
+              <text class="curve__ax" x="390" y="210" text-anchor="end">12:00</text><text class="curve__ax" x="44" y="210">0:00</text><text class="curve__ax" x="34" y="64" text-anchor="end">220°</text>
+            </svg>
+          </div>
+        </article>
+        <article class="jp">
+          <figure class="ph jp__img" data-img="latte-mesa" data-alt="Capuchino con arte latte" data-alt-en="Cappuccino with latte art" data-sizes="(min-width:900px) 45vw, 85vw"></figure>
+          <div class="jp__txt">
+            <span class="jp__n">04</span>
+            <h3 data-en="Your cup">Tu taza</h3>
+            <p data-en="At the bar, at home or at the beach. Roasted this week, never sitting on a shelf.">En la barra, en tu casa o en la playa. Tostado esta semana, nunca olvidado en un anaquel.</p>
+            <a class="btn btn--sun" href="tienda.html"><span data-en="Choose your coffee">Elige tu café</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TIENDA (teaser) ============ -->
+  <section class="section shopt" aria-labelledby="shop-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="shop-t" class="split" data-en="This week's <em>roast</em>">El tueste de <em>la semana</em></h2>
+        <p data-reveal data-en="Choose size and grind; we roast, bag and send it. Pick up at either house or get it anywhere in Mexico.">Eliges tamaño y molienda; nosotros tostamos, embolsamos y enviamos. Recoge en cualquiera de las dos casas o recíbelo en todo México.</p>
+      </div>
+      <div class="pgrid js-featured"></div>
+      <div class="center"><a class="btn btn--line" href="tienda.html"><span data-en="See the whole shop">Ver toda la tienda</span></a></div>
+    </div>
+  </section>
+
+  <!-- ============ LA VENTANA REDONDA ============ -->
+  <section class="window" aria-labelledby="win-t">
+    <div class="window__pin">
+      <figure class="ph window__img" data-img="centro-interior" data-alt="Interior de Lab Centro" data-alt-en="Inside Lab Centro" data-sizes="100vw"></figure>
+      <div class="window__pre" aria-hidden="true"><span data-en="Peek in.">Asómate.</span></div>
+      <div class="window__txt">
+        <span class="eyebrow" data-en="Two houses">Dos casas</span>
+        <h2 id="win-t" data-en="Two houses,<br>one <em>community</em>.">Dos casas,<br>una <em>comunidad</em>.</h2>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight sedes-t">
+    <div class="wrap sedes-t__grid">
+      <a class="sede" href="sedes.html#centro" data-cursor="Ver" data-cursor-en="View">
+        <figure class="ph ph--land" data-img="centro-fachada" data-alt="Fachada de Lab Centro con su ventana circular" data-alt-en="Lab Centro facade with its round window" data-sizes="(min-width:900px) 45vw, 100vw"></figure>
+        <div class="sede__info">
+          <div><span class="tag js-open" data-place="centro"><i class="dot-live"></i><span></span></span>
+          <h3>Lab Centro</h3><p class="muted" data-en="Downtown San José since 2015. Patio, gallery, roastery.">Centro de San José desde 2015. Patio, galería y tostador.</p></div>
+          <span class="sede__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+      <a class="sede" href="sedes.html#playita" data-cursor="Ver" data-cursor-en="View">
+        <figure class="ph ph--land" data-img="playita-palapa" data-alt="Lab Playita con sombrillas amarillas" data-alt-en="Lab Playita with yellow umbrellas" data-sizes="(min-width:900px) 45vw, 100vw" data-pos="50% 60%"></figure>
+        <div class="sede__info">
+          <div><span class="tag js-open" data-place="playita"><i class="dot-live"></i><span></span></span>
+          <h3>Lab Playita</h3><p class="muted" data-en="By the marina since 2022. Brunch, bar and NoRoom upstairs.">Frente a la marina desde 2022. Brunch, barra y NoRoom arriba.</p></div>
+          <span class="sede__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ NOROOM ============ -->
+  <section class="section on-dark noroom" aria-labelledby="nr-t">
+    <div class="wrap grid-2">
+      <div class="vinyl" aria-hidden="true"><div class="vinyl__disc js-vinyl"><div class="vinyl__label"><span>NoRoom</span><i></i><small>Side A · 33⅓</small></div></div><div class="vinyl__arm"></div></div>
+      <div>
+        <span class="eyebrow" data-en="When the sun goes down">Cuando baja el sol</span>
+        <h2 id="nr-t" class="split" data-en="NoRoom: natural wine, <em>vinyl</em> and guest kitchens.">NoRoom: vino natural, <em>vinil</em> y cocinas invitadas.</h2>
+        <p class="lead" data-reveal data-en="Upstairs at Lab Playita, Thursday to Saturday. Analog sets, small producers and pop-ups you book by time slot.">Arriba de Lab Playita, de jueves a sábado. Sets analógicos, productores pequeños y pop-ups que reservas por horario.</p>
+        <div class="noroom__pics">
+          <figure class="ph ph--port" data-img="noroom-vino" data-alt="Copa de vino naranja" data-alt-en="Glass of orange wine" data-sizes="20vw"></figure>
+          <figure class="ph ph--port" data-img="noroom-vinil" data-alt="Discos de vinil en NoRoom" data-alt-en="Vinyl records at NoRoom" data-sizes="20vw" data-pos="40% 50%"></figure>
+          <figure class="ph ph--port" data-img="coctel" data-alt="Coctel de la casa" data-alt-en="House cocktail" data-sizes="20vw"></figure>
+        </div>
+        <a class="btn btn--sun" href="comunidad.html#agenda"><span data-en="Book a night">Reservar una noche</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NFC ============ -->
+  <section class="section nfc" aria-labelledby="nfc-t">
+    <div class="wrap grid-2">
+      <div>
+        <span class="eyebrow" data-en="New · NFC">Nuevo · NFC</span>
+        <h2 id="nfc-t" class="split" data-en="Tap. Order. <em>Come back.</em>">Toca. Pide. <em>Vuelve.</em></h2>
+        <p class="lead" data-reveal data-en="An NFC tag on every table, bag and desk. Guests bring their phone close and the right page opens: menu, reorder or cowork check-in. No app, no blurry QR.">Una etiqueta NFC en cada mesa, bolsa y escritorio. Tus clientes acercan el teléfono y se abre lo que necesitan: menú, recompra o check-in del cowork. Sin app, sin QR borrosos.</p>
+        <div class="nfc__tabs" role="tablist" aria-label="Usos de NFC" data-en-aria="NFC uses">
+          <button role="tab" aria-selected="true" aria-controls="nfc-stage" data-k="mesa"><b data-en="Table">Mesa</b><small data-en="Menu & order">Menú y pedido</small></button>
+          <button role="tab" aria-selected="false" aria-controls="nfc-stage" data-k="bolsa" tabindex="-1"><b data-en="Bag">Bolsa</b><small data-en="Origin & reorder">Origen y recompra</small></button>
+          <button role="tab" aria-selected="false" aria-controls="nfc-stage" data-k="cowork" tabindex="-1"><b>Cowork</b><small data-en="Check-in & wifi">Check-in y wifi</small></button>
+        </div>
+      </div>
+      <div class="nfc__stage" id="nfc-stage" role="tabpanel" aria-live="polite">
+        <div class="nfc__obj js-nfc-obj" aria-hidden="true"></div>
+        <div class="nfc__waves" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="phone"><div class="phone__notch"></div><div class="phone__screen js-nfc-screen"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMUNIDAD ============ -->
+  <section class="section section--tight comm" aria-labelledby="comm-t">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="comm-t" class="split" data-en="Things happen <em>here</em>">Aquí pasan <em>cosas</em></h2>
+        <p data-reveal data-en="Roasting sessions, sunrise yoga, pop-ups, vinyl nights. Book your spot and pay online.">Sesiones de tueste, yoga al amanecer, pop-ups y noches de vinil. Aparta tu lugar y paga en línea.</p>
+      </div>
+      <div class="evlist js-events"></div>
+      <div class="comm__cards">
+        <a class="ccard" href="comunidad.html#cowork" data-cursor="Ver" data-cursor-en="View">
+          <figure class="ph ph--land" data-img="cowork" data-alt="Cowork de LAB con gente trabajando" data-alt-en="LAB cowork with people working" data-sizes="(min-width:900px) 40vw, 100vw" data-pos="50% 70%"></figure>
+          <div><h3>Cowork</h3><p class="muted" data-en="Desk, fiber wifi and coffee within reach. From $250/day.">Escritorio, wifi de fibra y café a la mano. Desde $250/día.</p></div>
+        </a>
+        <a class="ccard" href="sedes.html#casa" data-cursor="Ver" data-cursor-en="View">
+          <figure class="ph ph--land" data-img="colive-patio" data-alt="Patio con cactus en Casa Playita" data-alt-en="Cactus patio at Casa Playita" data-sizes="(min-width:900px) 40vw, 100vw"></figure>
+          <div><h3>Casa Playita</h3><p class="muted" data-en="Co-live a walk from the beach, the marina and the best tacos.">Co-live a pasos de la playa, la marina y los mejores tacos.</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="section section--tight insta" aria-labelledby="ig-t">
+    <div class="wrap">
+      <div class="sec-head"><h2 id="ig-t" class="h3">@lab_baja</h2><a class="link-u mono" href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-en="Follow on Instagram →">Síguenos en Instagram →</a></div>
+      <div class="igrid">
+        <a href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-cursor="Instagram"><figure class="ph ph--sq" data-img="coldbrew-pour" data-alt="Cold brew servido en vaso" data-alt-en="Cold brew being poured" data-sizes="(min-width:900px) 16vw, 33vw"></figure></a>
+        <a href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-cursor="Instagram"><figure class="ph ph--sq" data-img="playita-atardecer" data-alt="Atardecer en Lab Playita" data-alt-en="Sunset at Lab Playita" data-sizes="(min-width:900px) 16vw, 33vw"></figure></a>
+        <a href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-cursor="Instagram"><figure class="ph ph--sq" data-img="brunch" data-alt="Brunch con huevo y aguacate" data-alt-en="Brunch with egg and avocado" data-sizes="(min-width:900px) 16vw, 33vw"></figure></a>
+        <a href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-cursor="Instagram"><figure class="ph ph--sq" data-img="centro-mural" data-alt="Mural de LAB" data-alt-en="LAB mural" data-sizes="(min-width:900px) 16vw, 33vw"></figure></a>
+        <a href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-cursor="Instagram"><figure class="ph ph--sq" data-img="comunidad" data-alt="Comunidad reunida en el patio de noche" data-alt-en="Community gathered in the patio at night" data-sizes="(min-width:900px) 16vw, 33vw"></figure></a>
+        <a href="https://instagram.com/lab_baja" target="_blank" rel="noopener" data-cursor="Instagram"><figure class="ph ph--sq" data-img="affogato" data-alt="Affogato" data-alt-en="Affogato" data-sizes="(min-width:900px) 16vw, 33vw"></figure></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="assets/js/lqip.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/shared.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

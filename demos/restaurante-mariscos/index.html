@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OCASO · Cocina del Mar de Cortés · Cabo San Lucas</title>
+  <meta name="description" content="Cocina de mar de autor frente al Pacífico en Cabo San Lucas. Pesca del día, fuego de mezquite y la última luz de la tarde.">
+  <meta name="theme-color" content="#0a0c0d">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="OCASO · Cocina del Mar de Cortés">
+  <meta property="og:description" content="Cocina de mar de autor frente al Pacífico en Cabo San Lucas.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%230a0c0d'/%3E%3Cpath d='M8 25a12 12 0 0 1 24 0' fill='none' stroke='%23c9a46a' stroke-width='2.4'/%3E%3Cpath d='M4 25h32M11 30h18M15 34h10' stroke='%23c9a46a' stroke-width='2.4'/%3E%3C/svg%3E">
+
+  <script>
+    document.documentElement.classList.add('js');
+    /* Red de seguridad: si el JS principal no arranca, se muestra todo el contenido. */
+    setTimeout(function () { if (!window.__ocasoReady) document.documentElement.classList.remove('js'); }, 3500);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" fetchpriority="high"
+        imagesrcset="assets/img/1596794094234-750x1300.webp 750w,
+                     assets/img/1596794094234-1280.webp 1280w,
+                     assets/img/1596794094234-1920.webp 1920w,
+                     assets/img/1596794094234-2560.webp 2560w"
+        imagesizes="100vw">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <svg class="preloader-mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2">
+        <path pathLength="1" d="M8 25a12 12 0 0 1 24 0"/>
+        <path pathLength="1" d="M4 25h32"/>
+        <path pathLength="1" d="M11 30h18"/>
+        <path pathLength="1" d="M15 34h10"/>
+      </svg>
+      <span class="preloader-word"><span>O</span><span>C</span><span>A</span><span>S</span><span>O</span></span>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#inicio" aria-label="OCASO — inicio" data-i18n-attr="aria-label:a11y.home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M8 25a12 12 0 0 1 24 0"/><path d="M4 25h32M11 30h18M15 34h10"/>
+        </svg>
+        <span class="brand-word">OCASO</span>
+      </a>
+
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.nav">
+        <ul>
+          <li><a href="#filosofia" data-i18n="nav.philosophy">Filosofía</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">La carta</a></li>
+          <li><a href="#experiencia" data-i18n="nav.experience">Experiencia</a></li>
+          <li><a href="#chef" data-i18n="nav.chef">Chef</a></li>
+          <li><a href="#atardecer" data-i18n="nav.sunset">Atardecer</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--outline btn--sm header-cta" href="#reservar" data-i18n="cta.book">Reservar</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="sr-only" data-i18n="a11y.menu">Abrir menú</span>
+          <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MENÚ MÓVIL ============ -->
+  <div class="mobile-menu" id="mobile-menu" inert aria-hidden="true">
+    <nav aria-label="Móvil" data-i18n-attr="aria-label:a11y.navMobile">
+      <ol class="mobile-menu-list">
+        <li><a href="#filosofia"><span class="mm-num">01</span><span data-i18n="nav.philosophy">Filosofía</span></a></li>
+        <li><a href="#menu"><span class="mm-num">02</span><span data-i18n="nav.menu">La carta</span></a></li>
+        <li><a href="#experiencia"><span class="mm-num">03</span><span data-i18n="nav.experience">Experiencia</span></a></li>
+        <li><a href="#chef"><span class="mm-num">04</span><span data-i18n="nav.chef">Chef</span></a></li>
+        <li><a href="#atardecer"><span class="mm-num">05</span><span data-i18n="nav.sunset">Atardecer</span></a></li>
+        <li><a href="#reservar"><span class="mm-num">06</span><span data-i18n="cta.book">Reservar</span></a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>Camino del Médano 18, Cabo San Lucas</p>
+      <a href="tel:+526240000000">+52 624 000 0000</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-media" data-parallax="0.18">
+        <img
+          src="assets/img/1596794094234-1920.webp"
+          srcset="assets/img/1596794094234-750x1300.webp 750w,
+                  assets/img/1596794094234-1280.webp 1280w,
+                  assets/img/1596794094234-1920.webp 1920w,
+                  assets/img/1596794094234-2560.webp 2560w"
+          sizes="100vw" width="1920" height="1280" fetchpriority="high" decoding="async"
+          alt="Formaciones rocosas sobre el mar al atardecer en la costa de Los Cabos"
+          data-i18n-attr="alt:hero.alt">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-content container">
+        <p class="eyebrow hero-fade" data-i18n="hero.eyebrow">Cabo San Lucas · Baja California Sur</p>
+        <h1 class="hero-title" id="hero-title">
+          <span class="line"><span style="--d:.05s" data-i18n-html="hero.l1">El Mar de Cortés,</span></span>
+          <span class="line"><span style="--d:.15s" data-i18n-html="hero.l2"><em>servido</em> al caer</span></span>
+          <span class="line"><span style="--d:.25s" data-i18n-html="hero.l3">el sol.</span></span>
+        </h1>
+        <p class="hero-sub hero-fade" style="--d:.55s" data-i18n="hero.sub">Cocina de mar de autor frente al Pacífico. Pesca del día, fuego de mezquite y la última luz de la tarde.</p>
+        <div class="hero-ctas hero-fade" style="--d:.7s">
+          <a class="btn btn--solid" href="#reservar" data-magnetic><span data-i18n="cta.bookTable">Reservar mesa</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#menu" data-magnetic data-i18n="cta.menu">Ver la carta</a>
+        </div>
+      </div>
+
+      <div class="hero-foot container hero-fade" style="--d:.9s">
+        <span data-i18n="hero.hours">Martes a domingo · 17:00 – 23:30</span>
+        <a class="scroll-cue" href="#filosofia"><span data-i18n="hero.discover">Descubrir</span><span class="scroll-cue-line" aria-hidden="true"></span></a>
+        <span class="hero-coords">22.88° N · 109.91° O</span>
+      </div>
+    </section>
+
+    <!-- ============ FILOSOFÍA ============ -->
+    <section class="section intro" id="filosofia" aria-labelledby="intro-title">
+      <div class="container intro-grid">
+        <div class="intro-label">
+          <p class="kicker" data-reveal><span class="kicker-num">01</span><span data-i18n="intro.kicker">Filosofía</span></p>
+          <h2 class="sr-only" id="intro-title" data-i18n="intro.title">Nuestra filosofía</h2>
+        </div>
+        <p class="manifesto" data-manifesto data-i18n="intro.manifesto">Cocinamos lo que el mar decide entregar cada mañana. Pescadores de Cabo y Todos Santos, brasas de mezquite de la sierra La Laguna y vinos de Baja California: una cocina que sólo puede existir aquí, en el punto exacto donde el desierto se encuentra con dos mares.</p>
+      </div>
+
+      <div class="container intro-media">
+        <figure class="intro-fig intro-fig--a">
+          <div class="mask" data-reveal="mask">
+            <div class="parallax" data-parallax="0.06">
+              <img src="assets/img/1775498053538-900x1125.webp"
+                   srcset="assets/img/1775498053538-600x750.webp 600w,
+                           assets/img/1775498053538-1100x1375.webp 1100w"
+                   sizes="(min-width:1024px) 50vw, 92vw" width="900" height="1125" loading="lazy" decoding="async"
+                   alt="Chef terminando un plato de mariscos con hierbas frescas" data-i18n-attr="alt:intro.alt1">
+            </div>
+          </div>
+        </figure>
+        <figure class="intro-fig intro-fig--b">
+          <div class="mask" data-reveal="mask" style="--d:.15s">
+            <div class="parallax" data-parallax="-0.08">
+              <img src="assets/img/1775498055623-700x700.webp"
+                   width="700" height="700" loading="lazy" decoding="async"
+                   alt="Marisco servido sobre hielo dentro de una concha" data-i18n-attr="alt:intro.alt2">
+            </div>
+          </div>
+          <figcaption class="caption" data-reveal style="--d:.3s" data-i18n="intro.caption">Callo de hacha de Bahía Magdalena</figcaption>
+        </figure>
+      </div>
+
+      <div class="container facts" data-stagger>
+        <div class="fact" data-reveal>
+          <span class="fact-rule" aria-hidden="true"></span>
+          <h3 data-i18n="intro.f1t">Al amanecer</h3>
+          <p data-i18n="intro.f1">La pesca llega del muelle de Cabo San Lucas cada mañana. El menú se escribe después.</p>
+        </div>
+        <div class="fact" data-reveal>
+          <span class="fact-rule" aria-hidden="true"></span>
+          <h3 data-i18n="intro.f2t">Fuego de mezquite</h3>
+          <p data-i18n="intro.f2">Una parrilla abierta alimentada con leña de la sierra. Humo, paciencia y nada más.</p>
+        </div>
+        <div class="fact" data-reveal>
+          <span class="fact-rule" aria-hidden="true"></span>
+          <h3 data-i18n="intro.f3t">Cava de Baja</h3>
+          <p data-i18n="intro.f3">140 etiquetas del Valle de Guadalupe, San Vicente y Ojos Negros, elegidas para el mar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUESINA (ligada al scroll) ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-row" data-marquee="-1">
+        <span>Ostión</span><span class="o">Callo de hacha</span><span>Atún aleta amarilla</span><span class="o">Pulpo</span><span>Langosta</span><span class="o">Pesca del día</span><span>Ostión</span><span class="o">Callo de hacha</span>
+      </div>
+      <div class="marquee-row marquee-row--sm" data-marquee="1">
+        <span>Mezcal</span><span class="o">Damiana</span><span>Chiltepín</span><span class="o">Sal de mar</span><span>Mezquite</span><span class="o">Pitahaya</span><span>Mezcal</span><span class="o">Damiana</span>
+      </div>
+    </div>
+
+    <!-- ============ LA CARTA ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker" data-reveal><span class="kicker-num">02</span><span data-i18n="menu.kicker">La carta</span></p>
+          <h2 class="h2" id="menu-title" data-reveal style="--d:.1s" data-i18n-html="menu.title">Del mar <em>a la brasa</em></h2>
+          <p class="lead" data-reveal style="--d:.2s" data-i18n="menu.lead">Una carta corta que cambia con la marea. Precios en pesos mexicanos, impuestos incluidos.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Secciones de la carta" data-i18n-attr="aria-label:menu.tabsLabel" data-reveal>
+          <button class="tab" role="tab" id="tab-crudo" aria-controls="panel-crudo" aria-selected="true" data-i18n="menu.t1">Crudo</button>
+          <button class="tab" role="tab" id="tab-fuego" aria-controls="panel-fuego" aria-selected="false" tabindex="-1" data-i18n="menu.t2">Fuego</button>
+          <button class="tab" role="tab" id="tab-dulce" aria-controls="panel-dulce" aria-selected="false" tabindex="-1" data-i18n="menu.t3">Postres</button>
+          <button class="tab" role="tab" id="tab-barra" aria-controls="panel-barra" aria-selected="false" tabindex="-1" data-i18n="menu.t4">Barra</button>
+          <span class="tab-ink" aria-hidden="true"></span>
+        </div>
+
+        <div class="panels" data-reveal style="--d:.1s">
+          <!-- Crudo -->
+          <div class="panel" role="tabpanel" id="panel-crudo" aria-labelledby="tab-crudo" tabindex="0">
+            <ul class="dishes">
+              <li class="dish" data-preview="assets/img/1717251751391-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1717251751391-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.1n">Ostión de Bahía Magdalena</h3><p data-i18n="d.1d">Granita de pepino, chile serrano, aceite de cilantro</p></div>
+                <span class="dish-price">$95 <small data-i18n="d.each">c/u</small></span>
+              </li>
+              <li class="dish" data-preview="assets/img/1775498055623-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1775498055623-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.2n">Aguachile negro de callo de hacha</h3><p data-i18n="d.2d">Ceniza de chiltepín, pepino persa, cebolla morada curada</p></div>
+                <span class="dish-price">$520</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1530260626688-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1530260626688-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.3n">Tataki de atún aleta amarilla</h3><p data-i18n="d.3d">Ponzu de pitahaya, ajonjolí negro, brotes del huerto</p></div>
+                <span class="dish-price">$480</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1792685473673-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1792685473673-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.4n">Ceviche de pesca del día</h3><p data-i18n="d.4d">Leche de tigre de maracuyá, kumquat, eneldo</p></div>
+                <span class="dish-price">$440</span>
+              </li>
+            </ul>
+          </div>
+          <!-- Fuego -->
+          <div class="panel" role="tabpanel" id="panel-fuego" aria-labelledby="tab-fuego" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish" data-preview="assets/img/1764397514690-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1764397514690-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.5n">Pulpo al mezquite</h3><p data-i18n="d.5d">Mole de chichilo, papa criolla, hierbas de la costa</p></div>
+                <span class="dish-price">$690</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1605185202667-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1605185202667-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.6n">Pesca del día zarandeada</h3><p data-i18n="d.6d">Recado rojo, salsa tatemada, tortilla de maíz criollo</p></div>
+                <span class="dish-price">$780</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1565686481561-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1565686481561-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.7n">Langosta del Pacífico</h3><p data-i18n="d.7d">Mantequilla de chile morita, frijol puerco, limón asado</p></div>
+                <span class="dish-price">$1,450</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1761314037182-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1761314037182-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.8n">Callo a la brasa</h3><p data-i18n="d.8d">Queso de rancho de Todos Santos, elote tierno, chile güero</p></div>
+                <span class="dish-price">$560</span>
+              </li>
+            </ul>
+          </div>
+          <!-- Postres -->
+          <div class="panel" role="tabpanel" id="panel-dulce" aria-labelledby="tab-dulce" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish" data-preview="assets/img/1768326119181-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1768326119181-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.9n">Chocolate oaxaqueño 70%</h3><p data-i18n="d.9d">Sal de Cortés, aceite de oliva del Valle, cacao tostado</p></div>
+                <span class="dish-price">$320</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1785960160436-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1785960160436-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.10n">Esfera de damiana</h3><p data-i18n="d.10d">Mango de temporada, helado de leche quemada, hoja de oro</p></div>
+                <span class="dish-price">$290</span>
+              </li>
+            </ul>
+          </div>
+          <!-- Barra -->
+          <div class="panel" role="tabpanel" id="panel-barra" aria-labelledby="tab-barra" tabindex="0" hidden>
+            <ul class="dishes">
+              <li class="dish" data-preview="assets/img/1776018396028-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1776018396028-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.11n">Ocaso</h3><p data-i18n="d.11d">Mezcal espadín, betabel tatemado, naranja agria, sal de gusano</p></div>
+                <span class="dish-price">$290</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1778104959337-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1778104959337-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.12n">Damiana Old Fashioned</h3><p data-i18n="d.12d">Licor de damiana de Todos Santos, bourbon, cáscara de naranja</p></div>
+                <span class="dish-price">$270</span>
+              </li>
+              <li class="dish" data-preview="assets/img/1781785162713-560x700.webp">
+                <img class="dish-thumb" src="assets/img/1781785162713-560x700.webp" width="72" height="72" loading="lazy" decoding="async" alt="">
+                <div class="dish-body"><h3 data-i18n="d.13n">Sour de pitahaya</h3><p data-i18n="d.13d">Sotol, pitahaya, limón real, espuma de clara</p></div>
+                <span class="dish-price">$260</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="tasting" data-reveal aria-labelledby="tasting-title">
+          <div>
+            <p class="eyebrow" data-i18n="tasting.eyebrow">Menú degustación</p>
+            <h3 class="tasting-title" id="tasting-title" data-i18n-html="tasting.title">Siete tiempos <em>frente al mar</em></h3>
+          </div>
+          <dl class="tasting-prices">
+            <div><dt data-i18n="tasting.menu">Menú</dt><dd>$2,900</dd></div>
+            <div><dt data-i18n="tasting.pairing">Maridaje</dt><dd>+$1,800</dd></div>
+          </dl>
+          <a class="btn btn--outline" href="#reservar" data-magnetic data-i18n="tasting.cta">Reservar degustación</a>
+        </aside>
+      </div>
+
+      <div class="menu-preview" aria-hidden="true"><div class="menu-preview-inner"><img alt="" width="280" height="350"></div></div>
+    </section>
+
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="section experience" id="experiencia" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="kicker" data-reveal><span class="kicker-num">03</span><span data-i18n="exp.kicker">La experiencia</span></p>
+            <h2 class="h2" id="exp-title" data-reveal style="--d:.1s" data-i18n-html="exp.title">Una mesa frente al <em>último rayo de luz</em></h2>
+          </div>
+          <p class="lead" data-reveal style="--d:.2s" data-i18n="exp.lead">Cuarenta y dos cubiertos repartidos entre la terraza, el salón y la barra de mezcal. Ninguna mesa da la espalda al mar.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="g g1">
+            <div class="mask" data-reveal="mask"><div class="parallax" data-parallax="0.05">
+              <img src="assets/img/1778694276945-1100x825.webp"
+                   srcset="assets/img/1778694276945-640x480.webp 640w,
+                           assets/img/1778694276945-1300x975.webp 1300w"
+                   sizes="(min-width:768px) 58vw, 92vw" width="1100" height="825" loading="lazy" decoding="async"
+                   alt="Mesa elegante con vista a un atardecer sobre el océano" data-i18n-attr="alt:exp.alt1">
+            </div></div>
+            <figcaption class="g-cap" data-reveal><span>i.</span><span data-i18n="exp.c1">La terraza — reservada para el atardecer</span></figcaption>
+          </figure>
+          <figure class="g g2">
+            <div class="mask" data-reveal="mask"><div class="parallax" data-parallax="-0.07">
+              <img src="assets/img/1777537992558-760x1013.webp"
+                   width="760" height="1013" loading="lazy" decoding="async"
+                   alt="Mesa tenuemente iluminada y puesta para la cena" data-i18n-attr="alt:exp.alt2">
+            </div></div>
+            <figcaption class="g-cap" data-reveal><span>ii.</span><span data-i18n="exp.c2">El salón</span></figcaption>
+          </figure>
+          <figure class="g g3">
+            <div class="mask" data-reveal="mask"><div class="parallax" data-parallax="0.08">
+              <img src="assets/img/1778104959337-700x933.webp"
+                   width="700" height="933" loading="lazy" decoding="async"
+                   alt="Cóctel con piel de naranja sobre la barra" data-i18n-attr="alt:exp.alt3">
+            </div></div>
+            <figcaption class="g-cap" data-reveal><span>iii.</span><span data-i18n="exp.c3">Barra de mezcal y destilados de Baja</span></figcaption>
+          </figure>
+          <figure class="g g4">
+            <div class="mask" data-reveal="mask"><div class="parallax" data-parallax="-0.04">
+              <img src="assets/img/1776910733034-1000x750.webp"
+                   width="1000" height="750" loading="lazy" decoding="async"
+                   alt="Mesa con copas de vino y lámparas de mesa" data-i18n-attr="alt:exp.alt4">
+            </div></div>
+            <figcaption class="g-cap" data-reveal><span>iv.</span><span data-i18n="exp.c4">Mesa del chef — ocho invitados, una noche</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CHEF ============ -->
+    <section class="section chef" id="chef" aria-labelledby="chef-title">
+      <div class="container chef-grid">
+        <figure class="chef-fig">
+          <div class="mask" data-reveal="mask"><div class="parallax" data-parallax="0.06">
+            <img src="assets/img/1769955817432-900x1125.webp"
+                 srcset="assets/img/1769955817432-600x750.webp 600w,
+                         assets/img/1769955817432-1000x1250.webp 1000w"
+                 sizes="(min-width:1024px) 42vw, 92vw" width="900" height="1125" loading="lazy" decoding="async"
+                 alt="Chef cocinando en una cocina profesional por la noche" data-i18n-attr="alt:chef.alt">
+          </div></div>
+        </figure>
+        <div class="chef-text">
+          <p class="kicker" data-reveal><span class="kicker-num">04</span><span data-i18n="chef.kicker">En la cocina</span></p>
+          <h2 class="h2" id="chef-title" data-reveal style="--d:.1s">Inés Valdivia</h2>
+          <blockquote class="chef-quote" data-reveal style="--d:.2s">
+            <p data-i18n="chef.quote">“No cocino para impresionar. Cocino para que recuerdes exactamente dónde estabas cuando se puso el sol.”</p>
+          </blockquote>
+          <p class="body" data-reveal style="--d:.3s" data-i18n="chef.bio">Nacida en La Paz, formada en cocinas de Lima, San Sebastián y la Ciudad de México, Inés volvió a Baja para cocinar lo que conoció de niña: el producto del Mar de Cortés, tratado con respeto y fuego.</p>
+          <ul class="chef-stats" data-stagger>
+            <li data-reveal><strong>14</strong><span data-i18n="chef.s1">años en cocinas de autor</span></li>
+            <li data-reveal><strong>3</strong><span data-i18n="chef.s2">países, un solo mar</span></li>
+            <li data-reveal><strong>12</strong><span data-i18n="chef.s3">cooperativas pesqueras aliadas</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VOCES ============ -->
+    <section class="section voices" aria-labelledby="voices-title">
+      <div class="container">
+        <p class="kicker" data-reveal><span class="kicker-num">—</span><span id="voices-title" data-i18n="voices.kicker">Voces de la mesa</span></p>
+        <div class="voices-grid" data-stagger>
+          <figure class="voice" data-reveal>
+            <blockquote data-i18n="voices.q1">“El aguachile negro todavía me persigue. Nunca vimos un atardecer así desde una mesa.”</blockquote>
+            <figcaption>Mariana R. · <span data-i18n="voices.c1">Ciudad de México</span></figcaption>
+          </figure>
+          <figure class="voice" data-reveal>
+            <blockquote data-i18n="voices.q2">“Fuimos por el aniversario y volvimos dos noches después. El servicio entiende el silencio.”</blockquote>
+            <figcaption>James & Claire T. · Austin, Texas</figcaption>
+          </figure>
+          <figure class="voice" data-reveal>
+            <blockquote data-i18n="voices.q3">“La mejor cava de vino de Baja que he encontrado fuera del Valle. Y el pulpo, perfecto.”</blockquote>
+            <figcaption>Andrés M. · Ensenada</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ATARDECER EN VIVO ============ -->
+    <section class="sunset" id="atardecer" aria-labelledby="sunset-title">
+      <div class="sunset-media" data-parallax="0.12" aria-hidden="true">
+        <img src="assets/img/1441154283565-1920.webp"
+             srcset="assets/img/1441154283565-800x1200.webp 800w,
+                     assets/img/1441154283565-1920.webp 1920w"
+             sizes="100vw" width="1920" height="1280" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="sunset-scrim" aria-hidden="true"></div>
+      <div class="container sunset-inner">
+        <p class="kicker kicker--center" data-reveal><span class="kicker-num">05</span><span data-i18n="sunset.kicker">Hoy en Cabo San Lucas</span></p>
+        <h2 class="sr-only" id="sunset-title" data-i18n="sunset.title">Hora del atardecer de hoy</h2>
+
+        <div class="sun-arc" data-reveal aria-hidden="true">
+          <svg viewBox="0 0 400 210">
+            <path class="arc-track" d="M20 190 A180 180 0 0 1 380 190"/>
+            <path class="arc-done" pathLength="1" d="M20 190 A180 180 0 0 1 380 190"/>
+            <line class="arc-horizon" x1="0" y1="190" x2="400" y2="190"/>
+            <circle class="arc-glow" cx="20" cy="190" r="18"/>
+            <circle class="arc-sun" cx="20" cy="190" r="7"/>
+          </svg>
+        </div>
+
+        <p class="sunset-label" data-reveal data-i18n="sunset.label">El sol se pone a las</p>
+        <p class="sunset-time" data-reveal style="--d:.1s"><time id="sunset-time">17:38</time></p>
+        <p class="sunset-meta" data-reveal style="--d:.2s" aria-live="polite">
+          <span id="sunset-countdown" data-i18n="sunset.fallback">Reserve la terraza para la hora dorada.</span>
+        </p>
+        <a class="btn btn--solid" href="#reservar" id="sunset-cta" data-reveal style="--d:.3s" data-magnetic>
+          <span id="sunset-cta-label" data-i18n="sunset.cta">Reservar terraza</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ RESERVAR ============ -->
+    <section class="section reserve" id="reservar" aria-labelledby="reserve-title">
+      <div class="container reserve-grid">
+        <div class="reserve-info">
+          <p class="kicker" data-reveal><span class="kicker-num">06</span><span data-i18n="res.kicker">Reservaciones</span></p>
+          <h2 class="h2" id="reserve-title" data-reveal style="--d:.1s" data-i18n-html="res.title">Su mesa <em>le espera</em></h2>
+          <dl class="info-list" data-stagger>
+            <div data-reveal><dt data-i18n="res.addressT">Dirección</dt><dd>Camino del Médano 18<br>El Médano, Cabo San Lucas<br>B.C.S. 23453, México</dd></div>
+            <div data-reveal><dt data-i18n="res.hoursT">Horario</dt><dd data-i18n-html="res.hours">Martes a domingo<br>17:00 – 23:30</dd></div>
+            <div data-reveal><dt data-i18n="res.contactT">Contacto</dt><dd><a class="link" href="tel:+526240000000">+52 624 000 0000</a><br><a class="link" href="mailto:reservas@ocaso.mx">reservas@ocaso.mx</a></dd></div>
+            <div data-reveal><dt data-i18n="res.dressT">Vestimenta</dt><dd data-i18n="res.dress">Elegante casual. La terraza refresca después del atardecer.</dd></div>
+          </dl>
+        </div>
+
+        <div class="reserve-card" data-reveal style="--d:.15s">
+          <form class="reserve-form" id="reserve-form" novalidate>
+            <p class="form-intro" data-i18n="res.formIntro">Confirmamos cada solicitud por correo en menos de dos horas.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-date"><span data-i18n="res.date">Fecha</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-date" name="date" type="date" required aria-describedby="e-date">
+                <p class="field-error" id="e-date" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-time"><span data-i18n="res.time">Hora</span> <span class="req" aria-hidden="true">*</span></label>
+                <select id="f-time" name="time" required aria-describedby="e-time"></select>
+                <p class="field-error" id="e-time" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-guests"><span data-i18n="res.guests">Invitados</span> <span class="req" aria-hidden="true">*</span></label>
+                <select id="f-guests" name="guests" required aria-describedby="e-guests"></select>
+                <p class="field-error" id="e-guests" aria-live="polite"></p>
+              </div>
+              <fieldset class="field field--full seg">
+                <legend data-i18n="res.area">Preferencia de mesa</legend>
+                <div class="seg-options">
+                  <label><input type="radio" name="area" value="terraza" checked><span data-i18n="res.a1">Terraza</span></label>
+                  <label><input type="radio" name="area" value="salon"><span data-i18n="res.a2">Salón</span></label>
+                  <label><input type="radio" name="area" value="barra"><span data-i18n="res.a3">Barra</span></label>
+                </div>
+              </fieldset>
+              <div class="field field--full">
+                <label for="f-name"><span data-i18n="res.name">Nombre completo</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+                <p class="field-error" id="e-name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-email"><span data-i18n="res.email">Correo electrónico</span> <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+                <p class="field-error" id="e-email" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone"><span data-i18n="res.phone">Teléfono</span> <span class="opt" data-i18n="res.optional">(opcional)</span></label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="e-phone">
+                <p class="field-error" id="e-phone" aria-live="polite"></p>
+              </div>
+              <div class="field field--full">
+                <label for="f-notes"><span data-i18n="res.notes">Ocasión o alergias</span> <span class="opt" data-i18n="res.optional">(opcional)</span></label>
+                <textarea id="f-notes" name="notes" rows="3"></textarea>
+              </div>
+            </div>
+            <button class="btn btn--solid btn--block" type="submit" data-magnetic>
+              <span class="btn-label" data-i18n="res.submit">Solicitar reservación</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <svg class="success-mark" viewBox="0 0 52 52" aria-hidden="true">
+              <circle pathLength="1" cx="26" cy="26" r="24"/>
+              <path pathLength="1" d="M15 27l7 7 15-15"/>
+            </svg>
+            <h3 class="success-title" id="success-title"></h3>
+            <p class="success-text" id="success-text"></p>
+            <p class="success-note" data-i18n="res.demoNote">Demostración: esta solicitud no se envía a ningún servidor.</p>
+            <button class="btn btn--outline" type="button" id="form-reset" data-i18n="res.again">Hacer otra reservación</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-word" aria-hidden="true" data-stagger data-reveal-host><span data-reveal>O</span><span data-reveal>C</span><span data-reveal>A</span><span data-reveal>S</span><span data-reveal>O</span></p>
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-h" data-i18n="footer.visit">Visítenos</h3>
+          <p>Camino del Médano 18<br>Cabo San Lucas, B.C.S.</p>
+        </div>
+        <div>
+          <h3 class="footer-h" data-i18n="res.hoursT">Horario</h3>
+          <p data-i18n-html="res.hours">Martes a domingo<br>17:00 – 23:30</p>
+        </div>
+        <div>
+          <h3 class="footer-h" data-i18n="res.contactT">Contacto</h3>
+          <p><a class="link" href="tel:+526240000000">+52 624 000 0000</a><br><a class="link" href="mailto:reservas@ocaso.mx">reservas@ocaso.mx</a></p>
+        </div>
+        <div>
+          <h3 class="footer-h" data-i18n="footer.follow">Síganos</h3>
+          <ul class="social">
+            <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a></li>
+            <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a></li>
+            <li><a href="mailto:reservas@ocaso.mx" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> OCASO · <span data-i18n="footer.demo">Plantilla demostrativa</span></p>
+        <p data-i18n="footer.credits">Fotografía: Unsplash</p>
+        <a class="link" href="#inicio" data-i18n="footer.top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CTA flotante en móvil -->
+  <a class="mobile-cta" href="#reservar" aria-hidden="true" tabindex="-1">
+    <span data-i18n="cta.bookTable">Reservar mesa</span>
+    <svg class="btn-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+</body>
+</html>

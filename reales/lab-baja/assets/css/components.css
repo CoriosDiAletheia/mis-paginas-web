@@ -1,0 +1,117 @@
+/* ================= Componentes compartidos ================= */
+
+/* ---------- Tarjeta de producto ---------- */
+.pgrid { display: grid; gap: 2rem 1.2rem; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 1000px) { .pgrid { grid-template-columns: repeat(4, 1fr); gap: 2.6rem 1.6rem; } }
+@media (max-width: 420px) { .pgrid { gap: 1.6rem .8rem; } }
+.pcard { position: relative; display: grid; gap: .9rem; align-content: start; }
+.pcard__media { position: relative; display: block; width: 100%; border-radius: var(--radius); text-align: left; }
+.pcard__media .ph { aspect-ratio: 4 / 5; }
+.pcard__media .ph img { transition: opacity .7s var(--e-out), transform 1.2s var(--e-out); }
+.pcard:hover .pcard__media .ph img { transform: scale(1.05); }
+.pcard__tags { position: absolute; left: .7rem; top: .7rem; z-index: 2; display: flex; flex-wrap: wrap; gap: .35rem; }
+.pcard__tags .tag { background: rgba(243,234,219,.92); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.pcard__tags .tag--sun { background: var(--sun); }
+.pcard__notes {
+  position: absolute; left: .6rem; right: .6rem; bottom: .6rem; z-index: 2;
+  background: rgba(243,234,219,.94); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border-radius: 16px; padding: .8rem .9rem;
+  display: grid; gap: .5rem; font-size: .82rem;
+  transform: translateY(calc(100% + 1rem)); opacity: 0;
+  transition: transform .6s var(--e-out), opacity .4s;
+}
+.pcard:hover .pcard__notes, .pcard__media:focus-visible .pcard__notes { transform: none; opacity: 1; }
+@media (hover: none) { .pcard__notes { display: none; } }
+.roastline { display: grid; gap: .3rem; }
+.roastline__bar { height: 5px; border-radius: 9px; background: linear-gradient(90deg, #9DB07E, #D9C27A 30%, #B07A45 58%, #6E4426 80%, #3A2416); position: relative; }
+.roastline__bar i { position: absolute; top: 50%; width: 11px; height: 11px; margin: -5.5px; border-radius: 50%; background: var(--paper); box-shadow: 0 0 0 1.5px var(--ink); left: calc(var(--r) * 100%); }
+.roastline small { font-family: var(--f-mono); font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; }
+.notes-chips { display: flex; flex-wrap: wrap; gap: .3rem; }
+.notes-chips span { background: rgba(30,28,25,.07); border-radius: 99px; padding: .2rem .6rem; font-size: .78rem; }
+.pcard__body { display: flex; justify-content: space-between; align-items: start; gap: .8rem; }
+.pcard h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); line-height: 1.05; }
+.pcard h3 button { text-align: left; }
+.pcard__meta { margin: .25rem 0 0; font-size: .86rem; color: var(--muted); line-height: 1.35; }
+.pcard__price { display: block; margin-top: .45rem; font-family: var(--f-mono); font-size: .9rem; }
+.pcard__add {
+  flex: none; width: 46px; height: 46px; border-radius: 50%;
+  background: var(--ink); color: var(--paper);
+  display: grid; place-items: center;
+  transition: transform .35s var(--e-spring), background-color .3s, color .3s;
+}
+.pcard__add:hover { background: var(--sun); color: var(--ink); transform: rotate(90deg); }
+.pcard__add svg { width: 20px; height: 20px; }
+.pcard__add.is-added { background: var(--sun); color: var(--ink); }
+.pcard.is-out .ph img { filter: grayscale(.6) contrast(.9); }
+.pcard.is-out .pcard__add { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.2px var(--ink); }
+.out-ribbon { position: absolute; inset: auto 0 1rem; z-index: 2; text-align: center; }
+.out-ribbon span { font-family: var(--f-mono); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; background: var(--ink); color: var(--paper); padding: .4rem .8rem; border-radius: 999px; }
+
+/* Vuelo al carrito */
+.fly { position: fixed; z-index: calc(var(--z-header) + 1); width: 56px; height: 56px; border-radius: 50%; background-size: cover; background-position: center; box-shadow: 0 0 0 2px var(--sun), 0 10px 20px -8px rgba(0,0,0,.4); pointer-events: none; }
+
+/* ---------- Ficha de producto ---------- */
+.pd { display: grid; grid-template-columns: 1fr; }
+@media (min-width: 860px) { .pd { grid-template-columns: 1fr 1fr; } }
+.pd__media { position: relative; background: var(--paper-2); }
+.pd__media .ph { border-radius: 0; height: 100%; min-height: 300px; aspect-ratio: auto; }
+@media (max-width: 859px) { .pd__media .ph { aspect-ratio: 4 / 3; min-height: 0; } }
+.pd__body { padding: clamp(1.4rem, 4vw, 2.6rem); display: grid; gap: 1.3rem; align-content: start; }
+.pd__body h2 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
+.pd__attrs { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1.2rem; margin: 0; padding: 1rem 0; border-block: 1px solid var(--line); }
+.pd__attrs dt { font-family: var(--f-mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.pd__attrs dd { margin: .15rem 0 0; font-size: .95rem; }
+.pd__bars { display: grid; gap: .55rem; }
+.pd__bar { display: grid; grid-template-columns: 6.5rem 1fr; gap: .8rem; align-items: center; font-size: .86rem; }
+.pd__bar i { display: flex; gap: 4px; }
+.pd__bar i b { flex: 1; height: 6px; border-radius: 9px; background: rgba(30,28,25,.1); }
+.pd__bar i b.on { background: var(--ink); }
+.pd__group { display: grid; gap: .55rem; border: 0; padding: 0; margin: 0; }
+.pd__group legend { font-size: .86rem; font-weight: 500; margin-bottom: .55rem; padding: 0; }
+.pd__buy { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; }
+.pd__buy .qty { margin: 0; }
+.pd__buy .btn { flex: 1; }
+.pd__sub { display: grid; gap: .55rem; }
+.pd__sub .opt__box { min-height: 50px; padding: .65rem .9rem; }
+.save { font-family: var(--f-mono); font-size: .68rem; background: var(--sun); padding: .15rem .45rem; border-radius: 99px; margin-left: .4rem; }
+.notify { display: flex; gap: .5rem; }
+.notify .input { flex: 1; }
+
+/* ---------- Lista de eventos ---------- */
+.evlist { display: grid; border-top: 1px solid var(--line); }
+.ev {
+  display: grid; gap: .6rem 1.4rem; align-items: center;
+  grid-template-columns: 74px 1fr auto;
+  padding: 1.3rem 0; border-bottom: 1px solid var(--line);
+  position: relative;
+}
+@media (min-width: 900px) { .ev { grid-template-columns: 96px 110px 1fr 220px auto; padding: 1.5rem 0; } }
+.ev__date { display: grid; justify-items: start; line-height: 1; }
+.ev__date b { font-family: var(--f-display); font-weight: 400; font-size: 2.6rem; }
+.ev__date small { font-family: var(--f-mono); font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: .3rem; }
+.ev__thumb { display: none; }
+@media (min-width: 900px) { .ev__thumb { display: block; } .ev__thumb .ph { aspect-ratio: 1; border-radius: 16px; } }
+.ev__main h3 { font-size: clamp(1.2rem, 1.8vw, 1.5rem); line-height: 1.15; }
+.ev__main p { margin: .3rem 0 0; font-size: .9rem; color: var(--muted); }
+.ev__cap { grid-column: 2 / 3; display: grid; gap: .35rem; font-size: .8rem; }
+@media (min-width: 900px) { .ev__cap { grid-column: auto; } }
+.ev__cap span { font-family: var(--f-mono); font-size: .72rem; letter-spacing: .04em; }
+.ev__cap .low { color: #A3204F; }
+.capbar { height: 5px; border-radius: 9px; background: rgba(30,28,25,.1); overflow: hidden; }
+.capbar i { display: block; height: 100%; background: var(--ink); border-radius: inherit; transform-origin: left; transform: scaleX(0); transition: transform 1.2s var(--e-out); }
+.ev.is-in .capbar i { transform: scaleX(var(--f)); }
+.ev__act { grid-column: 3; grid-row: 1 / span 2; display: grid; justify-items: end; gap: .4rem; }
+@media (min-width: 900px) { .ev__act { grid-column: auto; grid-row: auto; } }
+.ev__act .price { font-size: .95rem; }
+.on-dark .evlist, .on-dark .ev { border-color: rgba(239,230,214,.14); }
+.on-dark .capbar { background: rgba(239,230,214,.14); }
+.on-dark .capbar i { background: var(--sun); }
+
+/* ---------- Diálogo de reserva ---------- */
+.bk { display: grid; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .bk { grid-template-columns: .9fr 1.1fr; } }
+.bk .ph { border-radius: 0; height: 100%; min-height: 240px; }
+@media (max-width: 759px) { .bk .ph { aspect-ratio: 16/10; min-height: 0; } }
+.bk__body { padding: clamp(1.4rem, 4vw, 2.4rem); display: grid; gap: 1.2rem; align-content: start; }
+.bk__body h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+.bk__facts { display: flex; flex-wrap: wrap; gap: .5rem; }

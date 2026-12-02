@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BARRO · Cocina Mexicana de Autor · San José del Cabo</title>
+  <meta name="description" content="Menú degustación de nueve tiempos sobre maíz nativo, mole de metate y vajilla de barro hecha a mano. Distrito del Arte, San José del Cabo, Baja California Sur.">
+  <meta name="theme-color" content="#f4eee4">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="BARRO · Cocina Mexicana de Autor">
+  <meta property="og:description" content="Nueve tiempos sobre maíz nativo y barro hecho a mano en San José del Cabo.">
+  <meta property="og:image" content="assets/img/hero-1000x1250.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23f4eee4'/%3E%3Cpath d='M11 33V19a9 9 0 0 1 18 0v14M7 33h26' fill='none' stroke='%23a3472a' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <script>
+    document.documentElement.classList.add('js');
+    /* Red de seguridad: si el JS principal no arranca, se muestra todo el contenido. */
+    setTimeout(function () { if (!window.__barroReady) document.documentElement.classList.remove('js'); }, 3000);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" fetchpriority="high"
+        imagesrcset="assets/img/hero-640x800.webp 640w, assets/img/hero-1000x1250.webp 1000w"
+        imagesizes="(min-width: 900px) 42vw, 88vw">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#inicio" aria-label="BARRO — inicio" data-i18n-attr="aria-label:a11y.home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M11 33V19a9 9 0 0 1 18 0v14M7 33h26"/>
+        </svg>
+        <span class="brand-word">BARRO</span>
+      </a>
+
+      <nav class="nav" aria-label="Principal" data-i18n-attr="aria-label:a11y.nav">
+        <ul>
+          <li><a href="#filosofia" data-i18n="nav.philosophy">Filosofía</a></li>
+          <li><a href="#origen" data-i18n="nav.origin">Origen</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Menú</a></li>
+          <li><a href="#chef" data-i18n="nav.chef">Chef</a></li>
+          <li><a href="#agave" data-i18n="nav.agave">Agave</a></li>
+          <li><a href="#espacio" data-i18n="nav.space">La casa</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--solid btn--sm header-cta" href="#reservar"><span data-i18n="cta.book">Reservar</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="sr-only" data-i18n="a11y.menu">Abrir menú</span>
+          <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ MENÚ MÓVIL ============ -->
+  <div class="mobile-menu" id="mobile-menu" inert aria-hidden="true">
+    <nav aria-label="Móvil" data-i18n-attr="aria-label:a11y.navMobile">
+      <ol class="mobile-menu-list">
+        <li><a href="#filosofia"><span class="mm-num">I</span><span data-i18n="nav.philosophy">Filosofía</span></a></li>
+        <li><a href="#origen"><span class="mm-num">II</span><span data-i18n="nav.origin">Origen</span></a></li>
+        <li><a href="#menu"><span class="mm-num">III</span><span data-i18n="nav.menu">Menú</span></a></li>
+        <li><a href="#chef"><span class="mm-num">IV</span><span data-i18n="nav.chef">Chef</span></a></li>
+        <li><a href="#agave"><span class="mm-num">V</span><span data-i18n="nav.agave">Agave</span></a></li>
+        <li><a href="#espacio"><span class="mm-num">VI</span><span data-i18n="nav.space">La casa</span></a></li>
+        <li><a href="#reservar"><span class="mm-num">VII</span><span data-i18n="cta.book">Reservar</span></a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu-foot">
+      <p>Calle Obregón 1890 · Distrito del Arte<br>San José del Cabo, B.C.S.</p>
+      <a href="tel:+526240000000">+52 624 000 0000</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <p class="eyebrow hero-fade" style="--d:.1s" data-i18n="hero.eyebrow">Cocina mexicana de autor · San José del Cabo</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="line"><span style="--d:.15s" data-i18n-html="hero.l1">El maíz</span></span>
+            <span class="line"><span style="--d:.27s" data-i18n-html="hero.l2"><em>recuerda</em></span></span>
+            <span class="line"><span style="--d:.39s" data-i18n-html="hero.l3">todo.</span></span>
+          </h1>
+          <p class="hero-lead hero-fade" style="--d:.65s" data-i18n="hero.lead">Nueve tiempos construidos sobre maíz nativo, mole de metate y vajilla de barro moldeada a mano en Baja California Sur.</p>
+          <div class="hero-actions hero-fade" style="--d:.8s">
+            <a class="btn btn--solid" href="#reservar"><span data-i18n="cta.bookTable">Reservar mesa</span></a>
+            <a class="link-arrow" href="#menu"><span data-i18n="cta.seeMenu">Ver el menú</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <div class="arch hero-arch">
+            <div class="arch-clip">
+              <img src="assets/img/hero-1000x1250.webp"
+                   srcset="assets/img/hero-640x800.webp 640w, assets/img/hero-1000x1250.webp 1000w"
+                   sizes="(min-width: 900px) 42vw, 88vw" width="1000" height="1250"
+                   fetchpriority="high" decoding="async"
+                   alt="Mazorcas de maíz criollo de colores rojo, morado y amarillo"
+                   data-i18n-attr="alt:hero.alt">
+            </div>
+          </div>
+          <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="badge-circle" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+            <text><textPath href="#badge-circle" data-i18n="hero.badge">Maíz nativo · Fuego de mezquite · Barro ·</textPath></text>
+            <path class="badge-mark" d="M51 72V58a9 9 0 0 1 18 0v14M47 72h26"/>
+          </svg>
+          <figcaption class="hero-caption hero-fade" style="--d:1s" data-i18n="hero.caption">Maíz criollo · Milpa en Santiago, B.C.S.</figcaption>
+        </figure>
+      </div>
+
+      <dl class="hero-facts container hero-fade" style="--d:.95s">
+        <div><dt data-i18n="facts.hoursT">Horario</dt><dd data-i18n="facts.hours">Martes a domingo · 18:00 – 23:00</dd></div>
+        <div><dt data-i18n="facts.seatsT">Mesa</dt><dd data-i18n="facts.seats">14 lugares en barra · 36 en el patio</dd></div>
+        <div><dt data-i18n="facts.menuT">Degustación</dt><dd data-i18n="facts.menu">Nueve tiempos · MXN 3,600</dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Cónico</span><i></i><span>Bolita</span><i></i><span>Olotillo</span><i></i><span>Tuxpeño</span><i></i><span>Chalqueño</span><i></i><span>Zapalote chico</span><i></i><span>Pepitilla</span><i></i><span>Tabloncillo</span><i></i>
+        <span>Cónico</span><i></i><span>Bolita</span><i></i><span>Olotillo</span><i></i><span>Tuxpeño</span><i></i><span>Chalqueño</span><i></i><span>Zapalote chico</span><i></i><span>Pepitilla</span><i></i><span>Tabloncillo</span><i></i>
+      </div>
+    </div>
+
+    <!-- ============ FILOSOFÍA ============ -->
+    <section class="section philosophy" id="filosofia" aria-labelledby="philo-title">
+      <div class="container philo-grid">
+        <p class="section-label" data-reveal><span>I</span> <span data-i18n="nav.philosophy">Filosofía</span></p>
+        <div>
+          <h2 class="statement" id="philo-title" data-reveal data-i18n-html="philo.statement">No cocinamos recetas: cocinamos <em>memoria</em>. Cada tortilla que llega a tu mesa empezó hace tres días como un grano seco en una milpa del sur de la península.</h2>
+          <p class="philo-body" data-reveal data-i18n="philo.body">Trabajamos con doce familias campesinas de Santiago, Miraflores y la Sierra de la Laguna. Ellas deciden qué sembrar; nosotros, cómo honrarlo. El menú cambia cuando cambia la milpa.</p>
+        </div>
+      </div>
+
+      <ul class="stats container" role="list">
+        <li data-reveal><span class="stat-num" data-count="47">47</span><span class="stat-label" data-i18n="stats.a">variedades de maíz nativo</span></li>
+        <li data-reveal style="--rd:.08s"><span class="stat-num" data-count="72">72</span><span class="stat-label" data-i18n="stats.b">horas de nixtamal y reposo</span></li>
+        <li data-reveal style="--rd:.16s"><span class="stat-num" data-count="32">32</span><span class="stat-label" data-i18n="stats.c">ingredientes en el mole negro</span></li>
+        <li data-reveal style="--rd:.24s"><span class="stat-num" data-count="12">12</span><span class="stat-label" data-i18n="stats.d">familias productoras</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ BANDA DE IMAGEN ============ -->
+    <figure class="band" aria-labelledby="band-cap">
+      <div class="band-media" data-parallax="0.12">
+        <img src="assets/img/maiz-1920x1080.webp"
+             srcset="assets/img/maiz-1000x700.webp 1000w, assets/img/maiz-1920x1080.webp 1920w"
+             sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async"
+             alt="Mazorcas secas de maíz de colores apiladas"
+             data-i18n-attr="alt:band.alt">
+      </div>
+      <figcaption class="band-cap container" id="band-cap">
+        <span class="band-quote" data-reveal data-i18n-html="band.quote">«Sin maíz <em>no hay país</em>.»</span>
+      </figcaption>
+    </figure>
+
+    <!-- ============ ORIGEN / PROCESO ============ -->
+    <section class="section origin" id="origen" aria-labelledby="origin-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label" data-reveal><span>II</span> <span data-i18n="nav.origin">Origen</span></p>
+          <h2 class="h2" id="origin-title" data-reveal data-i18n-html="origin.title">Del grano <em>a la mesa</em></h2>
+        </header>
+
+        <div class="origin-grid">
+          <ol class="steps" role="list">
+            <li class="step" data-step="0">
+              <span class="step-num">01</span>
+              <h3 class="h3" data-i18n="origin.s1t">Nixtamal</h3>
+              <p data-i18n="origin.s1">Cocemos el maíz con cal de piedra y lo dejamos reposar toda la noche. Así nace la masa: viva, fragante, imposible de imitar.</p>
+              <div class="arch step-img"><img src="assets/img/nixtamal-560x700.webp" width="560" height="700" loading="lazy" decoding="async" alt="Cuenco de barro con maíz nixtamalizado" data-i18n-attr="alt:origin.a1"></div>
+            </li>
+            <li class="step" data-step="1">
+              <span class="step-num">02</span>
+              <h3 class="h3" data-i18n="origin.s2t">Barro</h3>
+              <p data-i18n="origin.s2">Nuestra vajilla la moldean a mano alfareras de Los Cabos y Oaxaca. Ningún plato es igual a otro; tampoco ninguna noche.</p>
+              <div class="arch step-img"><img src="assets/img/metate-560x700.webp" width="560" height="700" loading="lazy" decoding="async" alt="Manos moldeando barro en un torno de alfarería" data-i18n-attr="alt:origin.a2"></div>
+            </li>
+            <li class="step" data-step="2">
+              <span class="step-num">03</span>
+              <h3 class="h3" data-i18n="origin.s3t">Comal</h3>
+              <p data-i18n="origin.s3">Tortillas al momento sobre comal de barro y leña de mezquite. Las torteamos frente a ti, una por una.</p>
+              <div class="arch step-img"><img src="assets/img/comal-560x700.webp" width="560" height="700" loading="lazy" decoding="async" alt="Cocinera preparando tortillas en un fogón de leña" data-i18n-attr="alt:origin.a3"></div>
+            </li>
+            <li class="step" data-step="3">
+              <span class="step-num">04</span>
+              <h3 class="h3" data-i18n="origin.s4t">Mesa</h3>
+              <p data-i18n="origin.s4">El último gesto es tuyo. Nueve tiempos que cambian con la temporada y con lo que la milpa decide darnos.</p>
+              <div class="arch step-img"><img src="assets/img/mesa-560x700.webp" width="560" height="700" loading="lazy" decoding="async" alt="Chef terminando un plato con hojas frescas" data-i18n-attr="alt:origin.a4"></div>
+            </li>
+          </ol>
+
+          <div class="origin-stage" aria-hidden="true">
+            <div class="arch origin-arch">
+              <img class="is-active" src="assets/img/nixtamal-900x1125.webp" width="900" height="1125" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/metate-900x1125.webp" width="900" height="1125" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/comal-900x1125.webp" width="900" height="1125" loading="lazy" decoding="async" alt="">
+              <img src="assets/img/mesa-900x1125.webp" width="900" height="1125" loading="lazy" decoding="async" alt="">
+            </div>
+            <div class="origin-counter"><span class="oc-current">01</span> / 04</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENÚ ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <header class="section-head menu-head">
+          <p class="section-label" data-reveal><span>III</span> <span data-i18n="menu.label">Menú de otoño 2026</span></p>
+          <h2 class="h2" id="menu-title" data-reveal data-i18n-html="menu.title">Nueve <em>tiempos</em></h2>
+          <p class="menu-intro" data-reveal data-i18n="menu.intro">Una sola secuencia, servida en la barra frente al comal. Duración aproximada: dos horas y media.</p>
+        </header>
+
+        <ol class="courses" role="list">
+          <li class="course" data-reveal data-img="assets/img/t01-480x600.webp">
+            <span class="course-num">I</span>
+            <div class="course-body"><h3 data-i18n="c1.t">Sopa fría de pepino</h3><p data-i18n="c1.d">Pepino de huerta, aguacate criollo, flor de calabaza y aceite de cilantro.</p></div>
+            <span class="course-tag" data-i18n="c1.g">Huerta</span>
+            <img class="course-thumb" src="assets/img/t01-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t02-480x600.webp">
+            <span class="course-num">II</span>
+            <div class="course-body"><h3 data-i18n="c2.t">Tetela de ayocote</h3><p data-i18n="c2.d">Masa de maíz azul, frijol ayocote, aguacate y salsa macha de la casa.</p></div>
+            <span class="course-tag" data-i18n="c2.g">Maíz azul</span>
+            <img class="course-thumb" src="assets/img/t02-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t03-480x600.webp">
+            <span class="course-num">III</span>
+            <div class="course-body"><h3 data-i18n="c3.t">Betabel en aguachile de jamaica</h3><p data-i18n="c3.d">Betabel rostizado en ceniza, jamaica, chile serrano y quelites.</p></div>
+            <span class="course-tag" data-i18n="c3.g">Ceniza</span>
+            <img class="course-thumb" src="assets/img/t03-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t05-480x600.webp">
+            <span class="course-num">IV</span>
+            <div class="course-body"><h3 data-i18n="c4.t">Elote tatemado</h3><p data-i18n="c4.d">Elote de milpa, mayonesa de chile de árbol, queso de Santiago y epazote.</p></div>
+            <span class="course-tag" data-i18n="c4.g">Mezquite</span>
+            <img class="course-thumb" src="assets/img/t05-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t04-480x600.webp">
+            <span class="course-num">V</span>
+            <div class="course-body"><h3 data-i18n="c5.t">Atole y pan de elote</h3><p data-i18n="c5.d">Atole de maíz criollo con canela y pan de elote recién salido del horno de leña.</p></div>
+            <span class="course-tag" data-i18n="c5.g">Comal</span>
+            <img class="course-thumb" src="assets/img/t04-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t06-480x600.webp">
+            <span class="course-num">VI</span>
+            <div class="course-body"><h3 data-i18n="c6.t">Mole negro de 32 ingredientes</h3><p data-i18n="c6.d">Pato de rancho, mole negro molido en metate, ajonjolí tostado y tortilla al momento.</p></div>
+            <span class="course-tag" data-i18n="c6.g">Metate</span>
+            <img class="course-thumb" src="assets/img/t06-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t07-480x600.webp">
+            <span class="course-num">VII</span>
+            <div class="course-body"><h3 data-i18n="c7.t">Mesa de la milpa</h3><p data-i18n="c7.d">Para compartir: frijoles de olla, salsas de molcajete, quesos de rancho y tortillas.</p></div>
+            <span class="course-tag" data-i18n="c7.g">Al centro</span>
+            <img class="course-thumb" src="assets/img/t07-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t08-480x600.webp">
+            <span class="course-num">VIII</span>
+            <div class="course-body"><h3 data-i18n="c8.t">Nieve de queso y mezquite</h3><p data-i18n="c8.d">Queso fresco de cabra, miel de mezquite, hierbabuena y sal de mar de Baja.</p></div>
+            <span class="course-tag" data-i18n="c8.g">Pre-postre</span>
+            <img class="course-thumb" src="assets/img/t08-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+          <li class="course" data-reveal data-img="assets/img/t09-480x600.webp">
+            <span class="course-num">IX</span>
+            <div class="course-body"><h3 data-i18n="c9.t">Chocolate de metate</h3><p data-i18n="c9.d">Cacao de Tabasco molido en piedra, maíz palomero, flor de sal y vainilla de Papantla.</p></div>
+            <span class="course-tag" data-i18n="c9.g">Cacao</span>
+            <img class="course-thumb" src="assets/img/t09-480x600.webp" width="480" height="600" loading="lazy" decoding="async" alt="">
+          </li>
+        </ol>
+
+        <div class="pricing" data-reveal>
+          <div class="price">
+            <span class="price-label" data-i18n="price.menu">Menú degustación</span>
+            <span class="price-value">MXN 3,600</span>
+          </div>
+          <div class="price">
+            <span class="price-label" data-i18n="price.wine">Maridaje de vino mexicano</span>
+            <span class="price-value">MXN 2,200</span>
+          </div>
+          <div class="price">
+            <span class="price-label" data-i18n="price.agave">Maridaje de agave</span>
+            <span class="price-value">MXN 1,900</span>
+          </div>
+          <p class="price-note" data-i18n="price.note">Adaptamos el menú a dietas vegetarianas con 48 horas de aviso. Precios por persona, impuestos incluidos.</p>
+        </div>
+      </div>
+
+      <div class="cursor-preview" aria-hidden="true"><div class="cp-inner"><img alt="" width="480" height="600"></div></div>
+    </section>
+
+    <!-- ============ CHEF ============ -->
+    <section class="section chef" id="chef" aria-labelledby="chef-title">
+      <div class="container chef-grid">
+        <figure class="chef-figure">
+          <div class="arch chef-arch" data-reveal="img">
+            <div class="arch-clip" data-parallax="0.06">
+              <img src="assets/img/chef-1000x1250.webp"
+                   srcset="assets/img/chef-640x800.webp 640w, assets/img/chef-1000x1250.webp 1000w"
+                   sizes="(min-width: 900px) 40vw, 88vw" width="1000" height="1250" loading="lazy" decoding="async"
+                   alt="Retrato del chef en la cocina bajo lámparas de cobre"
+                   data-i18n-attr="alt:chef.alt">
+            </div>
+          </div>
+        </figure>
+        <div class="chef-copy">
+          <p class="section-label" data-reveal><span>IV</span> <span data-i18n="nav.chef">Chef</span></p>
+          <h2 class="h2" id="chef-title" data-reveal>Mateo Arriaga</h2>
+          <blockquote class="chef-quote" data-reveal>
+            <p data-i18n="chef.quote">«La cocina mexicana no necesita reinventarse. Necesita que la escuchemos.»</p>
+          </blockquote>
+          <p class="chef-bio" data-reveal data-i18n="chef.bio">Nacido en Todos Santos y formado entre Oaxaca, Ciudad de México y Copenhague, Mateo volvió a la península para cocinar con lo que crece a cien kilómetros de su mesa. En BARRO dirige una cocina pequeña, de doce personas, donde todo se hace a mano: desde la masa hasta los platos.</p>
+          <dl class="chef-facts" data-reveal>
+            <div><dt data-i18n="chef.f1t">Desde</dt><dd>2019</dd></div>
+            <div><dt data-i18n="chef.f2t">Origen</dt><dd>Todos Santos, B.C.S.</dd></div>
+            <div><dt data-i18n="chef.f3t">Reconocimiento</dt><dd data-i18n="chef.f3">Mejor cocina regional 2025*</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AGAVE ============ -->
+    <section class="agave" id="agave" aria-labelledby="agave-title">
+      <div class="agave-bg" data-parallax="0.1">
+        <img src="assets/img/agave-1920x1080.webp"
+             srcset="assets/img/agave-1000x700.webp 1000w, assets/img/agave-1920x1080.webp 1920w"
+             sizes="100vw" width="1920" height="1080" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="container agave-grid">
+        <div class="agave-copy">
+          <p class="section-label section-label--light" data-reveal><span>V</span> <span data-i18n="nav.agave">Agave</span></p>
+          <h2 class="h2" id="agave-title" data-reveal data-i18n-html="agave.title">La barra <em>del agave</em></h2>
+          <p class="agave-lead" data-reveal data-i18n="agave.lead">Más de sesenta etiquetas de mezcal, raicilla, bacanora y sotol de pequeños productores, servidas en copita de barro, junto a una cava de vino del Valle de Guadalupe.</p>
+          <ul class="spirits" role="list">
+            <li data-reveal><span class="spirit-name" data-i18n="agave.m">Mezcal</span><span class="spirit-meta">Oaxaca · Espadín, Tobalá, Tepeztate</span></li>
+            <li data-reveal style="--rd:.06s"><span class="spirit-name" data-i18n="agave.r">Raicilla</span><span class="spirit-meta">Jalisco · Maximiliana, Inaequidens</span></li>
+            <li data-reveal style="--rd:.12s"><span class="spirit-name" data-i18n="agave.s">Sotol</span><span class="spirit-meta">Chihuahua · Dasylirion</span></li>
+            <li data-reveal style="--rd:.18s"><span class="spirit-name" data-i18n="agave.w">Vino</span><span class="spirit-meta">Valle de Guadalupe · Nebbiolo, Grenache</span></li>
+          </ul>
+        </div>
+        <figure class="agave-figure" data-reveal="img">
+          <div class="agave-card">
+            <img src="assets/img/copita-900x1125.webp"
+                 srcset="assets/img/copita-600x750.webp 600w, assets/img/copita-900x1125.webp 900w"
+                 sizes="(min-width: 900px) 30vw, 80vw" width="900" height="1125" loading="lazy" decoding="async"
+                 alt="Copa de mezcal servida sobre hojas" data-i18n-attr="alt:agave.alt">
+          </div>
+          <figcaption data-i18n="agave.cap">Tobalá silvestre · Santa Catarina Minas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ESPACIO ============ -->
+    <section class="section space" id="espacio" aria-labelledby="space-title">
+      <div class="container">
+        <header class="section-head space-head">
+          <p class="section-label" data-reveal><span>VI</span> <span data-i18n="nav.space">La casa</span></p>
+          <h2 class="h2" id="space-title" data-reveal data-i18n-html="space.title">Una casona de 1890, <em>vuelta a la vida</em></h2>
+          <p class="space-intro" data-reveal data-i18n="space.intro">Muros de adobe, patio con ollas de barro y una barra de mezquite frente al comal. A dos calles de la plaza de San José.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="g-a" data-reveal="img">
+            <div class="g-media arch"><img src="assets/img/espacio-a-900x1200.webp" srcset="assets/img/espacio-a-600x800.webp 600w, assets/img/espacio-a-900x1200.webp 900w" sizes="(min-width: 900px) 34vw, 88vw" width="900" height="1200" loading="lazy" decoding="async" alt="Interior con ventana en arco, flores secas y lámpara" data-i18n-attr="alt:space.a1"></div>
+            <figcaption data-i18n="space.c1">El salón de la ventana</figcaption>
+          </figure>
+          <figure class="g-b" data-reveal="img">
+            <div class="g-media"><img src="assets/img/espacio-b-1200x900.webp" srcset="assets/img/espacio-b-800x600.webp 800w, assets/img/espacio-b-1200x900.webp 1200w" sizes="(min-width: 900px) 52vw, 88vw" width="1200" height="900" loading="lazy" decoding="async" alt="Ollas de barro sobre un muro de piedra" data-i18n-attr="alt:space.a2"></div>
+            <figcaption data-i18n="space.c2">Patio de las ollas</figcaption>
+          </figure>
+          <figure class="g-c" data-reveal="img">
+            <div class="g-media"><img src="assets/img/espacio-c-1200x900.webp" srcset="assets/img/espacio-c-800x600.webp 800w, assets/img/espacio-c-1200x900.webp 1200w" sizes="(min-width: 900px) 40vw, 88vw" width="1200" height="900" loading="lazy" decoding="async" alt="Comedor luminoso con lámparas de palma tejida" data-i18n-attr="alt:space.a3"></div>
+            <figcaption data-i18n="space.c3">Comedor de palma · eventos privados</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESERVAR ============ -->
+    <section class="section reserve" id="reservar" aria-labelledby="reserve-title">
+      <div class="container reserve-grid">
+        <div class="reserve-copy">
+          <p class="section-label" data-reveal><span>VII</span> <span data-i18n="cta.book">Reservar</span></p>
+          <h2 class="reserve-title" id="reserve-title" data-reveal data-i18n-html="reserve.title">Te guardamos <em>un lugar</em> en la mesa.</h2>
+          <p class="reserve-lead" data-reveal data-i18n="reserve.lead">Abrimos reservaciones con treinta días de anticipación. Para grupos de más de seis personas o cenas privadas, escríbenos directamente.</p>
+          <div class="reserve-actions" data-reveal>
+            <a class="btn btn--solid" href="https://wa.me/526240000000" target="_blank" rel="noopener"><span data-i18n="reserve.wa">Reservar por WhatsApp</span></a>
+            <a class="btn btn--ghost" href="tel:+526240000000"><span data-i18n="reserve.call">Llamar al restaurante</span></a>
+          </div>
+        </div>
+
+        <dl class="reserve-info" data-reveal>
+          <div>
+            <dt data-i18n="reserve.addrT">Dirección</dt>
+            <dd>Calle Obregón 1890, Distrito del Arte<br>San José del Cabo, B.C.S. 23400</dd>
+          </div>
+          <div>
+            <dt data-i18n="facts.hoursT">Horario</dt>
+            <dd data-i18n-html="reserve.hours">Martes a domingo, 18:00 – 23:00<br>Lunes cerrado</dd>
+          </div>
+          <div>
+            <dt data-i18n="reserve.contactT">Contacto</dt>
+            <dd><a href="tel:+526240000000">+52 624 000 0000</a><br><a href="mailto:mesa@barrococina.mx">mesa@barrococina.mx</a></dd>
+          </div>
+          <div>
+            <dt data-i18n="reserve.noteT">A considerar</dt>
+            <dd data-i18n="reserve.note">Vestimenta casual elegante. Menores a partir de 12 años.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-tag" data-i18n-html="footer.tag">Cocina mexicana de autor<br>en el corazón de San José del Cabo.</p>
+        <ul class="footer-links" role="list">
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#menu" data-i18n="nav.menu">Menú</a></li>
+          <li><a href="#reservar" data-i18n="cta.book">Reservar</a></li>
+          <li><a href="#inicio" class="to-top"><span data-i18n="footer.top">Volver arriba</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></li>
+        </ul>
+      </div>
+      <p class="footer-word" aria-hidden="true">BARRO</p>
+      <div class="footer-bottom">
+        <p>© 2026 BARRO Cocina Mexicana de Autor</p>
+        <p data-i18n="footer.demo">Plantilla demostrativa · Nombre, datos y premios ficticios · Fotografía: Unsplash</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

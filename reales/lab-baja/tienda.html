@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tienda · LAB Baja Roasters</title>
+<meta name="description" content="Café de especialidad mexicano tostado en San José del Cabo. Elige tamaño y molienda, recoge en tienda o recíbelo en todo México.">
+<meta name="theme-color" content="#F3EADB">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tienda · LAB Baja Roasters">
+<meta property="og:description" content="Café de especialidad tostado en San José del Cabo desde 2015. Tienda en línea, dos casas, NoRoom y comunidad.">
+<meta property="og:image" content="https://coriosdialetheia.github.io/lab-baja-demo/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://coriosdialetheia.github.io/lab-baja-demo/tienda.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23CFAE7E'/%3E%3Ccircle cx='32' cy='36' r='9' fill='%23E9B80E' stroke='%231E1C19' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;350;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body data-page="tienda">
+<main id="main" tabindex="-1">
+  <section class="phero">
+    <div class="phero__sun" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="crumbs"><a href="index.html" class="link-u" data-en="Home">Inicio</a><span>/</span><span data-en="Shop">Tienda</span></p>
+      <h1 class="split" data-en="Roasted this <em>week</em>.">Tostado esta <em>semana</em>.</h1>
+      <p class="lead" data-reveal data-en="We roast on Mondays and Thursdays. Pick up at Lab Centro or Lab Playita, get it by bike in San José, or anywhere in Mexico.">Tostamos lunes y jueves. Recoge en Lab Centro o Lab Playita, recíbelo en bici en San José o en cualquier parte de México.</p>
+      <ul class="perks" data-reveal style="--d:.2s">
+        <li><b data-en="Free shipping">Envío gratis</b><span data-en="on orders over $1,200">desde $1,200</span></li>
+        <li><b data-en="Card, OXXO, SPEI">Tarjeta, OXXO, SPEI</b><span data-en="and 3 or 6 interest-free months">y 3 o 6 MSI</span></li>
+        <li><b data-en="Subscribe & save 10%">Suscríbete y ahorra 10%</b><span data-en="pause anytime">pausa cuando quieras</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Buscador de café -->
+  <section class="section--tight finder-wrap">
+    <div class="wrap">
+      <div class="finder" data-reveal>
+        <div class="finder__q">
+          <span class="eyebrow" data-en="Find your coffee">Encuentra tu café</span>
+          <h2 class="h3" data-en="Two questions, one bag.">Dos preguntas, una bolsa.</h2>
+          <fieldset class="pd__group"><legend data-en="How do you brew it?">¿Cómo lo preparas?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="f-m" value="espresso" checked><span>Espresso</span></label>
+              <label class="chip"><input type="radio" name="f-m" value="pour"><span>Pour-over</span></label>
+              <label class="chip"><input type="radio" name="f-m" value="prensa"><span data-en="French press">Prensa</span></label>
+              <label class="chip"><input type="radio" name="f-m" value="moka"><span>Moka</span></label>
+            </div></fieldset>
+          <fieldset class="pd__group"><legend data-en="What do you like in a cup?">¿Qué te gusta en una taza?</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="f-s" value="choco" checked><span data-en="Chocolate & nuts">Chocolate y nuez</span></label>
+              <label class="chip"><input type="radio" name="f-s" value="fruta"><span data-en="Fruity & bright">Frutal y brillante</span></label>
+              <label class="chip"><input type="radio" name="f-s" value="dulce"><span data-en="Sweet & round">Dulce y redondo</span></label>
+            </div></fieldset>
+        </div>
+        <div class="finder__r js-finder" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight" aria-labelledby="cat-t">
+    <div class="wrap">
+      <div class="shopbar">
+        <h2 id="cat-t" class="h3" data-en="Catalog">Catálogo</h2>
+        <div class="filters" role="group" aria-label="Filtrar" data-en-aria="Filter">
+          <button type="button" aria-pressed="true" data-f="all" data-en="All">Todo</button>
+          <button type="button" aria-pressed="false" data-f="cafe" data-en="Coffee">Café</button>
+          <button type="button" aria-pressed="false" data-f="coldbrew">Cold brew</button>
+          <button type="button" aria-pressed="false" data-f="merch">Merch</button>
+        </div>
+      </div>
+      <div class="pgrid js-grid"></div>
+    </div>
+  </section>
+
+  <!-- Suscripción -->
+  <section class="section on-dark subs" aria-labelledby="subs-t">
+    <div class="wrap grid-2">
+      <div>
+        <span class="eyebrow" data-en="Subscription">Suscripción</span>
+        <h2 id="subs-t" class="split" data-en="Never run out of <em>coffee</em> again.">Que nunca se te acabe el <em>café</em>.</h2>
+        <p class="lead" data-reveal data-en="Choose an origin or let us surprise you. We roast and ship every 2 or 4 weeks with 10% off. Pause, skip or cancel from WhatsApp.">Elige un origen o déjanos sorprenderte. Tostamos y enviamos cada 2 o 4 semanas con 10% de descuento. Pausa, salta o cancela por WhatsApp.</p>
+        <button class="btn btn--sun" type="button" data-open="oaxaca"><span data-en="Start with Oaxaca">Empezar con Oaxaca</span></button>
+      </div>
+      <ol class="subs__steps">
+        <li data-reveal><b>01</b><span data-en="We roast Monday or Thursday">Tostamos lunes o jueves</span></li>
+        <li data-reveal style="--d:.1s"><b>02</b><span data-en="Bagged and labeled with an NFC tag">Embolsado y con etiqueta NFC</span></li>
+        <li data-reveal style="--d:.2s"><b>03</b><span data-en="At your door in 2–4 days">En tu puerta en 2–4 días</span></li>
+        <li data-reveal style="--d:.3s"><b>04</b><span data-en="Tap the bag to reorder or pause">Toca la bolsa para recomprar o pausar</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" aria-labelledby="faq-t">
+    <div class="wrap faq">
+      <div>
+        <h2 id="faq-t" class="split" data-en="Questions">Preguntas</h2>
+        <p class="muted" data-reveal data-en="Anything else, write to us on WhatsApp.">¿Algo más? Escríbenos por WhatsApp.</p>
+        <a class="btn btn--line" href="https://wa.me/526241052835" target="_blank" rel="noopener"><span>WhatsApp</span></a>
+      </div>
+      <div class="faq__list">
+        <details><summary data-en="How do I pay?">¿Cómo pago?</summary><p data-en="Debit or credit card, 3 or 6 interest-free months, OXXO cash or SPEI transfer. Payment is processed by a certified gateway; we never see your card.">Tarjeta de débito o crédito, 3 o 6 meses sin intereses, efectivo en OXXO o transferencia SPEI. El cobro lo procesa una pasarela certificada; nunca vemos tu tarjeta.</p></details>
+        <details><summary data-en="When does my coffee ship?">¿Cuándo sale mi café?</summary><p data-en="We roast Monday and Thursday and ship the next business day. Pick up is ready in about 2 hours during opening hours.">Tostamos lunes y jueves y enviamos al día hábil siguiente. Si recoges, está listo en unas 2 horas en horario de tienda.</p></details>
+        <details><summary data-en="Which grind should I choose?">¿Qué molienda elijo?</summary><p data-en="Whole bean keeps fresh longest. If you don't have a grinder, choose your method and we grind it to match.">El grano entero se conserva más tiempo. Si no tienes molino, elige tu método y lo molemos a la medida.</p></details>
+        <details><summary data-en="Do you sell wholesale?">¿Venden a mayoreo?</summary><p data-en="Yes, to cafés, hotels and offices in Los Cabos. We offer tastings to choose your coffee: gerencia@lab-baja.mx.">Sí, a cafeterías, hoteles y oficinas en Los Cabos. Hacemos catas para elegir tu café: gerencia@lab-baja.mx.</p></details>
+        <details><summary data-en="Can I return a product?">¿Puedo devolver un producto?</summary><p data-en="Coffee can't be returned, but if something's wrong with your bag we replace it. Non-food items have 15 days.">El café no tiene devolución, pero si algo salió mal con tu bolsa te la reponemos. Los artículos que no son alimento tienen 15 días.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="assets/js/lqip.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/shared.js"></script>
+<script src="assets/js/shop.js"></script>
+</body>
+</html>
