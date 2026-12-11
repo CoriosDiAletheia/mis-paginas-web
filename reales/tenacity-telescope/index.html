@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tenacity Telescope · Colimación y noches de observación en Colima</title>
-<meta name="description" content="Colimación de telescopios a domicilio en Colima y Villa de Álvarez, noches de observación privadas y el Tenacity, un Dobson de 10 pulgadas diseñado por Integrity Research Program.">
+<title>Tenacity Telescope · Colimación de telescopios a domicilio en Colima</title>
+<meta name="description" content="Colimación de telescopios a domicilio en Colima y Villa de Álvarez, con clase incluida. Próximamente: noches de observación y el Tenacity, un Dobson de 10 pulgadas.">
 <meta name="theme-color" content="#17120F">
 <meta property="og:title" content="Tenacity Telescope · Tenacidad para ver más lejos">
-<meta property="og:description" content="Colimación a domicilio, noches de observación privadas y el Dobson Tenacity de 10 pulgadas, hecho a mano bajo pedido.">
+<meta property="og:description" content="Colimación de telescopios a domicilio en Colima y Villa de Álvarez, con clase incluida.">
 <meta property="og:image" content="assets/img/telescopio-colina.webp">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,500;0,700;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tenacity Telescope","slogan":"Telescopios bien puestos en Colima.","description":"Colimación de telescopios a domicilio, noches de observación privadas y Dobson de 10 pulgadas hechos a mano bajo pedido.","areaServed":["Colima","Villa de Álvarez","Comala"],"parentOrganization":{"@type":"Organization","name":"Integrity Research Program"}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Tenacity Telescope","slogan":"Telescopios bien puestos en Colima.","description":"Colimación de telescopios a domicilio en Colima y Villa de Álvarez, con clase incluida.","areaServed":["Colima","Villa de Álvarez","Comala"],"parentOrganization":{"@type":"Organization","name":"Integrity Research Program"}}
 </script>
 </head>
 <body>
@@ -40,9 +40,8 @@
   </a>
   <nav class="nav" id="nav" aria-label="Principal">
     <a href="#colimacion">Colimación</a>
-    <a href="#noches">Salidas al cielo</a>
-    <a href="#cielo">Cielo 2027</a>
-    <a href="#tenacity">Tenacity 10″</a>
+    <a href="#noches">Salidas al cielo <small class="soon">pronto</small></a>
+    <a href="#tenacity">Tenacity 10″ <small class="soon">pronto</small></a>
     <a href="#preguntas">Antes de agendar</a>
   </nav>
   <div class="top__actions">
@@ -77,10 +76,10 @@
         <span class="line"><span>Tenacidad para</span></span>
         <span class="line"><span>ver más lejos.</span></span>
       </h1>
-      <p class="hero__lede">En Colima alineamos tu telescopio a domicilio, organizamos noches de observación y construimos el Tenacity, un Dobson de 10&Prime; diseñado por Integrity Research Program.</p>
+      <p class="hero__lede">En Colima alineamos tu telescopio a domicilio y te enseñamos a usarlo. Próximamente: noches de observación y el Tenacity, un Dobson de 10&Prime; diseñado por Integrity Research Program.</p>
       <div class="hero__cta">
         <a class="btn btn--red" data-wa="colimacion" href="#reservar">Revisar mi telescopio</a>
-        <a class="btn btn--ghost" href="#noches">Ver salidas al cielo</a>
+        <a class="btn btn--ghost" href="#preguntas">Antes de agendar</a>
       </div>
     </div>
 
@@ -159,9 +158,14 @@
 <section class="sec noches" id="noches" aria-labelledby="nochesTitle">
   <div class="wrap noches__grid">
     <div class="noches__head">
-      <h2 id="nochesTitle" class="h2 h2--xl reveal">Una noche bajo las estrellas.</h2>
-      <p class="lede reveal">Para tu cumpleaños, tu convivio o tu equipo; también para escuelas y para cabañas o glampings de Comala. Llevamos el telescopio y te guiamos de 2 a 3 horas por la Luna, los planetas y las nebulosas.</p>
+      <p class="pronto"><span>Próximamente</span></p>
+      <h2 id="nochesTitle" class="h2 h2--xl reveal">Salidas al cielo.</h2>
+      <p class="lede reveal">Estamos preparando noches de observación para grupos, escuelas y cabañas de Comala. Todavía no las ofrecemos: cuando estén listas las anunciaremos aquí y en nuestras redes. Por ahora hacemos colimación a domicilio.</p>
+      <a class="btn btn--red reveal" data-wa="colimacion" href="#reservar">Revisar mi telescopio</a>
     </div>
+
+    <!-- PRÓXIMAMENTE: contenido de las noches oculto hasta tener telescopio. Para mostrarlo, quita el atributo hidden de este div y restaura el título y el texto de arriba (hay respaldo en telescopios_respaldo_2026-12-11). -->
+    <div hidden>
 
     <!-- La Luna se revela con el scroll. FOTO DE REEMPLAZO: pon aquí tu foto de la Luna por el ocular (assets/img/luna.webp) -->
     <figure class="moonshot" id="moonshot" aria-hidden="true">
@@ -223,11 +227,13 @@
       </div>
     </div>
     <a class="btn btn--red noches__cta reveal" data-wa="noche" href="#reservar">Apartar una noche</a>
+    </div>
   </div>
 </section>
 
 <!-- CIELO 2027: recorrido horizontal -->
-<section class="cielo" id="cielo" aria-labelledby="cieloTitle">
+<!-- PRÓXIMAMENTE: oculto junto con las noches -->
+<section class="cielo" id="cielo" aria-labelledby="cieloTitle" hidden>
   <div class="cielo__stick">
     <div class="cielo__head wrap">
       <h2 id="cieloTitle" class="h2">El cielo de Colima en 2027</h2>
@@ -251,10 +257,14 @@
   <div class="wrap">
     <div class="lab__intro">
       <p class="lab__by"><svg class="irp" aria-hidden="true"><use href="#irp"/></svg>Diseñado por Integrity Research Program</p>
-      <h2 id="tenTitle" class="h2 h2--xl reveal">Tenacity: un Dobson de 10&Prime; verificado, hecho a mano bajo pedido.</h2>
-      <p class="lede reveal">Es un telescopio reflector: en vez de lentes usa un espejo curvo de 254&nbsp;mm, montado en una base de madera que gira suave en dos ejes. Lo distinto es que cada espejo se mide con interferómetro y se entrega con su reporte.</p>
+      <p class="pronto"><span>Próximamente</span></p>
+      <h2 id="tenTitle" class="h2 h2--xl reveal">Tenacity, un Dobson de 10&Prime;.</h2>
+      <p class="lede reveal">Lo estamos desarrollando junto con Integrity Research Program. Todavía no está a la venta ni tiene fecha: cuando esté listo lo anunciaremos aquí y en nuestras redes.</p>
     </div>
   </div>
+
+  <!-- PRÓXIMAMENTE: contenido del Tenacity oculto. Para mostrarlo, quita el atributo hidden de este div y restaura el título y el texto de arriba. -->
+  <div hidden>
 
   <div class="explode" id="explode">
     <div class="explode__stick">
@@ -344,6 +354,7 @@
       <button class="btn btn--ink" type="submit">Anotarme por WhatsApp</button>
     </form>
   </div>
+  </div>
 </section>
 
 <!-- RESEÑAS: activar cuando haya reseñas reales (quitar el atributo hidden y escribirlas aquí) -->
@@ -370,7 +381,7 @@
       <fieldset class="svc">
         <legend>¿Qué necesitas?</legend>
         <label><input type="radio" name="svc" value="colimacion" checked><span><b>Colimación</b><i data-precio="colimacion">MXN 1,100</i></span></label>
-        <label><input type="radio" name="svc" value="noche"><span><b>Noche de observación</b><i>Desde <i data-precio="noche">MXN 3,800</i></i></span></label>
+        <label hidden><input type="radio" name="svc" value="noche"><span><b>Noche de observación</b><i>Desde <i data-precio="noche">MXN 3,800</i></i></span></label>
       </fieldset>
 
       <div class="fields">
@@ -407,9 +418,11 @@
     <div class="faq__list">
       <details><summary>¿Qué es colimar y cómo sé si mi telescopio lo necesita?</summary><p>Colimar es alinear los espejos para que toda la luz llegue a un solo punto y la imagen salga nítida. Para saber si lo necesita, apunta a una estrella brillante y desenfoca un poco: si en vez de una dona con el hoyo al centro ves una mancha chueca, o los planetas nunca quedan nítidos, casi seguro hace falta. Mándanos una foto o un video por WhatsApp y te decimos antes de ir.</p></details>
       <details><summary>¿Qué telescopios atienden?</summary><p>Por ahora atendemos reflectores tipo Newton y Dobson, que son los que más se desalinean. Los refractores casi nunca necesitan colimarse. Los Schmidt‑Cassegrain, como los Celestron NexStar SE, y las fallas electrónicas de monturas GoTo todavía no los tomamos: preferimos no tocar lo que aún no dominamos. Si tienes uno, escríbenos y te orientamos con gusto.</p></details>
-      <details><summary>¿Qué pasa si se nubla?</summary><p>Si a las 5 pm del día el pronóstico marca más de 50% de nubes, reprogramamos sin costo y tu anticipo pasa a la nueva fecha. Si se nubla ya empezada la noche, seguimos con una plática con la tableta y te damos una segunda visita de 1 hora sin costo.</p></details>
-      <details><summary>¿Dónde se hacen las noches?</summary><p>Donde tú estés: tu casa, un rancho, tu empresa, una escuela o una cabaña o glamping en Comala. Solo hace falta cielo abierto hacia el sur y el oeste, pocas luces directas y piso firme. Mándanos una foto del lugar de día y te decimos si funciona.</p></details>
-      <details><summary>¿Cuánto tarda el Dobson y cómo se paga?</summary><p>Se entrega en 3 a 4 semanas. Pagas 50% de anticipo para empezar a construirlo y el resto al recibirlo con su reporte. Si nos atrasamos más de 2 semanas, puedes cancelar y te devolvemos todo. Hoy la lista de espera no lleva pago.</p></details>
+      <details><summary>¿Y las noches de observación y el Tenacity?</summary><p>Vienen pronto, pero todavía no los ofrecemos. Hoy solo hacemos colimación a domicilio. Si quieres que te avisemos cuando estén listos, escríbenos por WhatsApp.</p></details>
+      <!-- PRÓXIMAMENTE: preguntas de noches y del Dobson ocultas -->
+      <details hidden><summary>¿Qué pasa si se nubla?</summary><p>Si a las 5 pm del día el pronóstico marca más de 50% de nubes, reprogramamos sin costo y tu anticipo pasa a la nueva fecha. Si se nubla ya empezada la noche, seguimos con una plática con la tableta y te damos una segunda visita de 1 hora sin costo.</p></details>
+      <details hidden><summary>¿Dónde se hacen las noches?</summary><p>Donde tú estés: tu casa, un rancho, tu empresa, una escuela o una cabaña o glamping en Comala. Solo hace falta cielo abierto hacia el sur y el oeste, pocas luces directas y piso firme. Mándanos una foto del lugar de día y te decimos si funciona.</p></details>
+      <details hidden><summary>¿Cuánto tarda el Dobson y cómo se paga?</summary><p>Se entrega en 3 a 4 semanas. Pagas 50% de anticipo para empezar a construirlo y el resto al recibirlo con su reporte. Si nos atrasamos más de 2 semanas, puedes cancelar y te devolvemos todo. Hoy la lista de espera no lleva pago.</p></details>
     </div>
   </div>
 </section>
@@ -424,12 +437,12 @@
     </div>
     <div class="foot__irp">
       <svg class="irp" aria-hidden="true"><use href="#irp"/></svg>
-      <p>El Tenacity está diseñado por Integrity Research Program.<br><span>Ad astra.</span></p>
+      <p>El Tenacity, en desarrollo con Integrity Research Program.<br><span>Ad astra.</span></p>
     </div>
     <ul class="foot__links">
       <li><a href="#colimacion">Colimación</a></li>
-      <li><a href="#noches">Salidas al cielo</a></li>
-      <li><a href="#tenacity">Tenacity 10″</a></li>
+      <li><a href="#noches">Salidas al cielo (pronto)</a></li>
+      <li><a href="#tenacity">Tenacity 10″ (pronto)</a></li>
       <li><a href="#reservar">Aparta tu fecha</a></li>
     </ul>
     <p class="foot__fine">© <span id="year">2026</span> Tenacity Telescope. Colima, Villa de Álvarez y Comala. <span data-iva>Precios en pesos mexicanos, sujetos a confirmación de IVA.</span> Fotos temporales de Unsplash.</p>

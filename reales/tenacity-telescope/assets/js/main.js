@@ -124,8 +124,8 @@ const CONFIG = {
   /* ---------- sección activa: menú y botón flotante de WhatsApp ---------- */
   const navLinks = $$('.nav a');
   const waBtn = $('#wa'), waTxt = $('#waTxt');
-  const waLabels = { hero: 'Escríbenos', colimacion: 'Revisar mi telescopio', noches: 'Apartar una noche', cielo: 'Apartar una noche', tenacity: 'Lista de espera', reservar: 'Escríbenos', preguntas: 'Pregúntanos' };
-  const waMsgs = { hero: 'general', colimacion: 'colimacion', noches: 'noche', cielo: 'noche', tenacity: 'tenacity', reservar: 'general', preguntas: 'preguntas' };
+  const waLabels = { hero: 'Escríbenos', colimacion: 'Revisar mi telescopio', noches: 'Escríbenos', cielo: 'Escríbenos', tenacity: 'Escríbenos', reservar: 'Escríbenos', preguntas: 'Pregúntanos' };
+  const waMsgs = { hero: 'general', colimacion: 'colimacion', noches: 'general', cielo: 'general', tenacity: 'general', reservar: 'general', preguntas: 'preguntas' };
   function setSection(id) {
     navLinks.forEach((a) => a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
     waBtn.href = wa(CONFIG.mensajes[waMsgs[id]] || CONFIG.mensajes.general);
