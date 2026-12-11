@@ -60,14 +60,14 @@
     bg.width = W; bg.height = H;
     const g = bg.getContext('2d');
     const grd = g.createLinearGradient(0, 0, 0, H);
-    grd.addColorStop(0, '#070B1C'); grd.addColorStop(0.55, '#0C1229'); grd.addColorStop(0.86, '#1c2552'); grd.addColorStop(1, '#3a3563');
+    grd.addColorStop(0, '#0E0B09'); grd.addColorStop(0.55, '#17120F'); grd.addColorStop(0.86, '#2a201c'); grd.addColorStop(1, '#4a3227');
     g.fillStyle = grd; g.fillRect(0, 0, W, H);
     // brillo de la Vía Láctea
     for (let i = 0; i < 60; i++) {
       const u = i / 59, x = u * W, y = (0.92 - u * 0.78) * H;
       const rad = (0.1 + 0.06 * Math.sin(u * 9)) * Math.max(W, H);
       const rg = g.createRadialGradient(x, y, 0, x, y, rad);
-      rg.addColorStop(0, 'rgba(160,170,220,0.022)'); rg.addColorStop(1, 'rgba(160,170,220,0)');
+      rg.addColorStop(0, 'rgba(214,196,176,0.022)'); rg.addColorStop(1, 'rgba(214,196,176,0)');
       g.fillStyle = rg; g.fillRect(x - rad, y - rad, rad * 2, rad * 2);
     }
     // resplandor cálido de la ciudad en el horizonte
@@ -130,7 +130,7 @@
       ctx.globalCompositeOperation = 'source-over';
       ctx.save();
       ctx.beginPath(); ctx.arc(mx, my, R, 0, 6.283); ctx.clip();
-      ctx.globalAlpha = 1; ctx.fillStyle = '#04071a'; ctx.fillRect(mx - R, my - R, R * 2, R * 2);
+      ctx.globalAlpha = 1; ctx.fillStyle = '#080605'; ctx.fillRect(mx - R, my - R, R * 2, R * 2);
       ctx.globalCompositeOperation = 'lighter';
       for (const s of stars) {
         const px = (s.x * W - mx) * m + mx, py = (s.y * H - my) * m + my;
@@ -141,7 +141,7 @@
       // viñeta del ocular
       ctx.globalCompositeOperation = 'source-over';
       const vg = ctx.createRadialGradient(mx, my, R * 0.7, mx, my, R);
-      vg.addColorStop(0, 'rgba(4,7,26,0)'); vg.addColorStop(1, 'rgba(4,7,26,0.85)');
+      vg.addColorStop(0, 'rgba(8,6,5,0)'); vg.addColorStop(1, 'rgba(8,6,5,0.85)');
       ctx.fillStyle = vg; ctx.beginPath(); ctx.arc(mx, my, R, 0, 6.283); ctx.fill();
     }
     ctx.globalCompositeOperation = 'source-over';

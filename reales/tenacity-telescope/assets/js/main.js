@@ -113,10 +113,10 @@ const CONFIG = {
     lastY = y;
   }
   const menuBtn = $('#menuBtn'), nav = $('#nav');
-  function closeMenu() { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+  function closeMenu() { nav.classList.remove('open'); top.classList.remove('menu-open'); menuBtn.setAttribute('aria-expanded', 'false'); }
   menuBtn.addEventListener('click', () => {
     const open = !nav.classList.contains('open');
-    nav.classList.toggle('open', open);
+    nav.classList.toggle('open', open); top.classList.toggle('menu-open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
   });
   addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
@@ -124,12 +124,12 @@ const CONFIG = {
   /* ---------- sección activa: menú y botón flotante de WhatsApp ---------- */
   const navLinks = $$('.nav a');
   const waBtn = $('#wa'), waTxt = $('#waTxt');
-  const waLabels = { hero: 'Escríbeme', colimacion: 'Agendar colimación', noches: 'Apartar una noche', cielo: 'Apartar una noche', tenacity: 'Lista de espera', reservar: 'Escríbeme', preguntas: 'Pregúntame' };
+  const waLabels = { hero: 'Escríbenos', colimacion: 'Revisar mi telescopio', noches: 'Apartar una noche', cielo: 'Apartar una noche', tenacity: 'Lista de espera', reservar: 'Escríbenos', preguntas: 'Pregúntanos' };
   const waMsgs = { hero: 'general', colimacion: 'colimacion', noches: 'noche', cielo: 'noche', tenacity: 'tenacity', reservar: 'general', preguntas: 'preguntas' };
   function setSection(id) {
     navLinks.forEach((a) => a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
     waBtn.href = wa(CONFIG.mensajes[waMsgs[id]] || CONFIG.mensajes.general);
-    waTxt.textContent = waLabels[id] || 'Escríbeme';
+    waTxt.textContent = waLabels[id] || 'Escríbenos';
     waBtn.setAttribute('aria-label', (waLabels[id] || 'Escribir') + ' por WhatsApp');
   }
   const secObs = new IntersectionObserver((ens) => ens.forEach((en) => { if (en.isIntersecting) setSection(en.target.id); }), { rootMargin: '-45% 0px -50% 0px' });
@@ -166,7 +166,7 @@ const CONFIG = {
       solved = true; dot.x = 0; dot.y = 0;
       laser.setAttribute('cx', 0); laser.setAttribute('cy', 0); chOff.setAttribute('transform', '');
       ches.classList.add('ok');
-      chCap.innerHTML = '<b>Colimado.</b> Así dejo tu telescopio, y te enseño a revisarlo tú.';
+      chCap.innerHTML = '<b>Colimado.</b> Así dejamos tu telescopio, y te enseñamos a revisarlo tú.';
     } else if (!ok && solved) {
       solved = false; ches.classList.remove('ok'); chCap.innerHTML = capIdle;
     }
@@ -322,7 +322,7 @@ const CONFIG = {
     const lejos = v.zona !== 'urbana';
     if (v.svc === 'colimacion') {
       total = lejos ? `${mxn(pr.colimacion)} + traslado` : mxn(pr.colimacion);
-      note = lejos ? 'Fuera de Colima y Villa de Álvarez se suma el traslado; te lo confirmo por WhatsApp.' : 'Con clase incluida. Se paga al terminar la visita.';
+      note = lejos ? 'Fuera de Colima y Villa de Álvarez se suma el traslado; te lo confirmamos por WhatsApp.' : 'Con clase incluida. Se paga al terminar la visita.';
     } else {
       const n = clamp(parseInt(v.personas, 10) || 1, 1, 80);
       if (n <= 10) {
@@ -330,7 +330,7 @@ const CONFIG = {
         note = `Apartas con el 50% (${mxn(pr.noche / 2)}).` + (v.foto ? ` Incluye la foto de la Luna para ${n} ${n === 1 ? 'persona' : 'personas'}.` : '') + (lejos ? ' El traslado fuera de la zona urbana se cotiza aparte.' : '');
       } else {
         total = mxn(pr.grupo); label = 'Grupo de más de 10';
-        note = 'Te mando la cotización exacta por WhatsApp.' + (v.foto ? ' La foto de la Luna va aparte por invitado.' : '');
+        note = 'Te mandamos la cotización exacta por WhatsApp.' + (v.foto ? ' La foto de la Luna va aparte por invitado.' : '');
       }
     }
     if (CONFIG.avisoIVA) note += ' Precios sujetos a confirmación de IVA.';
