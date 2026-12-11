@@ -322,7 +322,7 @@ const CONFIG = {
     const lejos = v.zona !== 'urbana';
     if (v.svc === 'colimacion') {
       total = lejos ? `${mxn(pr.colimacion)} + traslado` : mxn(pr.colimacion);
-      note = lejos ? 'Fuera de Colima y Villa de Álvarez se suma el traslado; te lo confirmamos por WhatsApp.' : 'Con clase incluida. Se paga al terminar la visita.';
+      note = (lejos ? 'Fuera de Colima y Villa de Álvarez se suma el traslado; te lo confirmamos por WhatsApp. ' : 'Con clase incluida. ') + `Apartas con el 50% de anticipo (${mxn(pr.colimacion / 2)}) y el resto al terminar la visita.`;
     } else {
       const n = clamp(parseInt(v.personas, 10) || 1, 1, 80);
       if (n <= 10) {
