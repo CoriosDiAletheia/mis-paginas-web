@@ -12,8 +12,10 @@ const CONFIG = {
     noche: 3800,             // hasta 10 personas, 2 a 3 horas
     grupo: [5000, 6000],     // empresas, escuelas o más de 10 (cotización)
     foto: [100, 150],        // foto de la Luna por invitado
-    tenacity: 32000,         // lanzamiento, primeros 3
-    tenacity2: 34000         // después de los primeros 3
+    tenacity: 32000,         // Tenacity 10″ manual: lanzamiento, primeros 3
+    tenacity2: 34000,        // manual, después de los primeros 3
+    tenacityMotor: 42000,    // Tenacity 10″ motorizado: lanzamiento, primeros 3
+    tenacityMotor2: 45000    // motorizado, después de los primeros 3
   },
 
   // Aviso "Precios sujetos a confirmación de IVA". Ponlo en false cuando lo confirmes con tu contador.
@@ -48,7 +50,7 @@ const CONFIG = {
   $('#year').textContent = new Date().getFullYear();
 
   /* ---------- precios, IVA, WhatsApp y aviso ---------- */
-  $$('[data-precio]').forEach((el) => { const v = CONFIG.precios[el.dataset.precio]; if (v != null) el.innerHTML = !(el.tagName === 'DD' || el.classList.contains('big')) ? mxn(v) : mxn(v).replace('MXN ', '<span class="cur">MXN</span> '); });
+  $$('[data-precio]').forEach((el) => { const v = CONFIG.precios[el.dataset.precio]; if (v != null) el.innerHTML = !(el.tagName === 'DD' || el.matches('.big, .ver__big')) ? mxn(v) : mxn(v).replace('MXN ', '<span class="cur">MXN</span> '); });
   root.classList.toggle('no-iva', !CONFIG.avisoIVA);
   $$('[data-wa-num]').forEach((el) => { el.textContent = CONFIG.whatsappVisible; });
   $$('[data-wa]').forEach((a) => {
