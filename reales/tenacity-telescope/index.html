@@ -262,26 +262,19 @@
       <p class="lede reveal">Lo estamos desarrollando junto con Integrity Research Program. Todavía no está a la venta ni tiene fecha: cuando esté listo lo anunciaremos aquí y en nuestras redes.</p>
     </div>
 
-    <!-- VERSIONES: los precios salen de CONFIG.precios en assets/js/main.js -->
-    <div class="vers">
-      <article class="ver reveal" aria-labelledby="verManual">
-        <p class="pronto"><span>Próximamente</span></p>
-        <h3 class="h3" id="verManual">Tenacity 10&Prime; manual</h3>
-        <p class="ver__txt">Lo apuntas y lo mueves a mano.</p>
-        <p class="ver__k">Precio de lanzamiento, primeros 3</p>
-        <p class="ver__big" data-precio="tenacity">MXN 32,000</p>
-        <p class="ver__luego">Después, <b data-precio="tenacity2">MXN 34,000</b></p>
-      </article>
-      <article class="ver reveal" aria-labelledby="verMotor">
-        <p class="pronto"><span>Próximamente</span></p>
-        <h3 class="h3" id="verMotor">Tenacity 10&Prime; motorizado</h3>
-        <p class="ver__txt">Con seguimiento y apuntado automático.</p>
-        <p class="ver__k">Precio de lanzamiento, primeros 3</p>
-        <p class="ver__big" data-precio="tenacityMotor">MXN 42,000</p>
-        <p class="ver__luego">Después, <b data-precio="tenacityMotor2">MXN 45,000</b></p>
-      </article>
+    <!-- PRECIO: sale de CONFIG.precios en assets/js/main.js -->
+    <div class="ten reveal">
+      <div>
+        <h3 class="h3">Tenacity 10&Prime; motorizado</h3>
+        <p>Con seguimiento y apuntado automático.</p>
+      </div>
+      <div>
+        <p class="ten__k">Precio de lanzamiento, primeros 3</p>
+        <p class="ten__big" data-precio="tenacityMotor">MXN 42,000</p>
+        <p>Después, <b data-precio="tenacityMotor2">MXN 45,000</b></p>
+      </div>
     </div>
-    <p class="vers__pago">Cuando abramos pedidos, apartarás el tuyo con 50% de anticipo y pagarás el resto al recibirlo. Hoy no recibimos pagos.</p>
+    <p class="ten__pago">Cuando abramos pedidos, apartarás el tuyo con 50% de anticipo y pagarás el resto al recibirlo. Hoy no recibimos pagos.</p>
     <p class="iva" data-iva>Precios sujetos a confirmación de IVA.</p>
   </div>
 
@@ -314,13 +307,13 @@
         </svg>
 
         <ol class="specs" id="specs">
-          <li data-part="base"><b>Base de triplay</b><span>Gira suave sobre teflón y se queda donde la dejas.</span></li>
+          <li data-part="base"><b>Base de triplay</b><span>Sostiene el tubo y lo mantiene firme.</span></li>
           <li data-part="tubo"><b>Tubo</b><span>Negro mate por dentro para que no rebote la luz.</span></li>
           <li data-part="primario"><b>Espejo de 254 mm</b><span>f/5, focal de unos 1,250 mm. Medido, con su reporte.</span></li>
           <li data-part="celda"><b>Celda del espejo</b><span>Lo sostiene sin deformarlo, con tornillos para colimar.</span></li>
           <li data-part="ventilador"><b>Ventilador</b><span>Iguala el espejo a la temperatura de la noche.</span></li>
           <li data-part="secundario"><b>Espejo secundario</b><span>Manda la imagen hacia el ocular.</span></li>
-          <li data-part="enfocador"><b>Enfocador de 2&Prime;</b><span>Con buscador de punto rojo para apuntar.</span></li>
+          <li data-part="enfocador"><b>Enfocador de 2&Prime;</b><span>Con buscador de punto rojo.</span></li>
         </ol>
       </div>
     </div>
@@ -348,16 +341,17 @@
 
   <div class="wrap order">
     <div class="order__price">
-      <!-- Los precios de las dos versiones ya están arriba, en .vers -->
+      <!-- El precio ya está arriba, en .ten -->
       <h3 class="h3">Pago y entrega</h3>
       <p>Anticipo de 50% y entrega en 3 a 4 semanas. Si la entrega se atrasa más de 2 semanas, puedes cancelar y te devolvemos todo. Enviamos a todo México.</p>
       <p class="iva" data-iva>Precios sujetos a confirmación de IVA.</p>
     </div>
     <div class="order__incl">
-      <h3 class="h3">Incluye la versión manual</h3>
+      <h3 class="h3">Incluye</h3>
       <ul>
         <li>Espejo de 254 mm medido, con su reporte</li>
-        <li>Base de triplay con movimiento suave</li>
+        <li>Seguimiento y apuntado automático</li>
+        <li>Base de triplay</li>
         <li>Enfocador de 2&Prime; y buscador de punto rojo</li>
         <li>Ventilador para el espejo</li>
         <li>Oculares de 25 y 10 mm</li>
@@ -439,7 +433,7 @@
     <h2 id="faqTitle" class="h2 reveal">Antes de agendar</h2>
     <div class="faq__list">
       <details><summary>¿Qué es colimar y cómo sé si mi telescopio lo necesita?</summary><p>Colimar es alinear los espejos para que toda la luz llegue a un solo punto y la imagen salga nítida. Para saber si lo necesita, apunta a una estrella brillante y desenfoca un poco: si en vez de una dona con el hoyo al centro ves una mancha chueca, o los planetas nunca quedan nítidos, casi seguro hace falta. Mándanos una foto o un video por WhatsApp y te decimos antes de ir.</p></details>
-      <details><summary>¿Qué telescopios atienden?</summary><p>Por ahora atendemos reflectores tipo Newton y Dobson, que son los que más se desalinean. Los refractores casi nunca necesitan colimarse. Los Schmidt‑Cassegrain, como los Celestron NexStar SE, y las fallas electrónicas de monturas GoTo todavía no los tomamos: preferimos no tocar lo que aún no dominamos. Si tienes uno, escríbenos y te orientamos con gusto.</p></details>
+      <details><summary>¿Qué telescopios atienden?</summary><p>Colimamos cualquier reflector tipo Newton o Dobson, con motor o sin él, porque la colimación es óptica. Los refractores casi nunca la necesitan. Por ahora no atendemos los Schmidt‑Cassegrain, como los Celestron NexStar SE, ni reparamos la electrónica de monturas GoTo de otras marcas. Si ese es tu caso, escríbenos y te orientamos con gusto.</p></details>
       <details><summary>¿Y las noches de observación y el Tenacity?</summary><p>Vienen pronto, pero todavía no los ofrecemos. Hoy solo hacemos colimación a domicilio. Si quieres que te avisemos cuando estén listos, escríbenos por WhatsApp.</p></details>
       <!-- PRÓXIMAMENTE: preguntas de noches y del Dobson ocultas -->
       <details hidden><summary>¿Qué pasa si se nubla?</summary><p>Si a las 5 pm del día el pronóstico marca más de 50% de nubes, reprogramamos sin costo y tu anticipo pasa a la nueva fecha. Si se nubla ya empezada la noche, seguimos con una plática con la tableta y te damos una segunda visita de 1 hora sin costo.</p></details>

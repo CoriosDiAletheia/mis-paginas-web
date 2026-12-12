@@ -12,10 +12,8 @@ const CONFIG = {
     noche: 3800,             // hasta 10 personas, 2 a 3 horas
     grupo: [5000, 6000],     // empresas, escuelas o más de 10 (cotización)
     foto: [100, 150],        // foto de la Luna por invitado
-    tenacity: 32000,         // Tenacity 10″ manual: lanzamiento, primeros 3
-    tenacity2: 34000,        // manual, después de los primeros 3
     tenacityMotor: 42000,    // Tenacity 10″ motorizado: lanzamiento, primeros 3
-    tenacityMotor2: 45000    // motorizado, después de los primeros 3
+    tenacityMotor2: 45000    // después de los primeros 3
   },
 
   // Aviso "Precios sujetos a confirmación de IVA". Ponlo en false cuando lo confirmes con tu contador.
@@ -30,7 +28,7 @@ const CONFIG = {
     colimacion: 'Hola, quiero agendar una colimación a domicilio para mi telescopio.',
     promo: 'Hola, me interesa una de las 3 colimaciones gratis a cambio de reseña y fotos.',
     noche: 'Hola, quiero apartar una noche de observación.',
-    tenacity: 'Hola, me interesa el Dobson Tenacity de 10″ y quiero anotarme en la lista de espera.',
+    tenacity: 'Hola, me interesa el Dobson Tenacity motorizado de 10″ y quiero anotarme en la lista de espera.',
     preguntas: 'Hola, tengo una pregunta sobre Tenacity Telescope.'
   }
 };
@@ -50,7 +48,7 @@ const CONFIG = {
   $('#year').textContent = new Date().getFullYear();
 
   /* ---------- precios, IVA, WhatsApp y aviso ---------- */
-  $$('[data-precio]').forEach((el) => { const v = CONFIG.precios[el.dataset.precio]; if (v != null) el.innerHTML = !(el.tagName === 'DD' || el.matches('.big, .ver__big')) ? mxn(v) : mxn(v).replace('MXN ', '<span class="cur">MXN</span> '); });
+  $$('[data-precio]').forEach((el) => { const v = CONFIG.precios[el.dataset.precio]; if (v != null) el.innerHTML = !(el.tagName === 'DD' || el.matches('.big, .ten__big')) ? mxn(v) : mxn(v).replace('MXN ', '<span class="cur">MXN</span> '); });
   root.classList.toggle('no-iva', !CONFIG.avisoIVA);
   $$('[data-wa-num]').forEach((el) => { el.textContent = CONFIG.whatsappVisible; });
   $$('[data-wa]').forEach((a) => {
@@ -378,7 +376,7 @@ const CONFIG = {
     if (tel.length < 10) { wait.elements.tel.closest('.f').classList.add('bad'); waitErr.hidden = false; waitErr.textContent = 'Tu WhatsApp debe tener 10 dígitos.'; wait.elements.tel.focus(); return; }
     wait.elements.tel.closest('.f').classList.remove('bad');
     const v = vals(wait);
-    const msg = `Hola, soy ${v.nombre.trim()}, de ${v.ciudad.trim()}. Quiero anotarme en la lista de espera del Dobson Tenacity de 10″ (sin pago). Mi WhatsApp es ${tel}.`;
+    const msg = `Hola, soy ${v.nombre.trim()}, de ${v.ciudad.trim()}. Quiero anotarme en la lista de espera del Dobson Tenacity motorizado de 10″ (sin pago). Mi WhatsApp es ${tel}.`;
     open(wa(msg), '_blank', 'noopener');
   });
 
