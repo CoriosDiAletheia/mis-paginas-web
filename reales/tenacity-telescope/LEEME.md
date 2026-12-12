@@ -32,7 +32,7 @@ Son de Unsplash, libres de uso, marcadas como temporales en el pie de página.
 
 - `luna.webp` / `luna-sm.webp`: Luna grande que se revela con el scroll.
 - `telescopio-noche.webp`: noche de observación.
-- `telescopio-colina.webp`: imagen para compartir en redes (og:image).
+- `telescopio-colina.webp`: miniatura en el portal. La imagen para compartir en redes es `og.jpg` (captura de la portada).
 - `grupo-estrellas.webp`: hoy no se usa.
 
 Cuando tengas fotos propias (Dobson en Comala, gente en el ocular, antes/después de una colimación) reemplaza con el mismo nombre y tamaño parecido, y quita «Fotos temporales de Unsplash» del pie.
@@ -43,3 +43,23 @@ Cuando tengas fotos propias (Dobson en Comala, gente en el ocular, antes/despué
 - Los formularios no mandan nada a un servidor: abren WhatsApp con el mensaje ya escrito.
 - «Luz roja» (botón del encabezado) tiñe la página para usarla de noche sin perder la adaptación del ojo.
 - Respeta «reducir movimiento» del sistema.
+
+## Cosmos (remake espacial, 2026-12-12)
+
+- `assets/js/cosmos.js`: fondo WebGL fijo con la Vía Láctea, estrellas y un astro por sección (posiciones en la función `bodies`). Sin WebGL queda un cielo en CSS.
+- `assets/js/fx.js`: títulos que giran, tarjetas que se inclinan y cometa de los pasos.
+- `assets/css/cosmos.css`: estética del remake; se carga después de `style.css`. Si lo quitas junto con `cosmos.js` y `fx.js`, vuelve el diseño anterior.
+- Al cambiar CSS o JS, sube el número de `?v=` en `index.html`.
+
+### Créditos de `assets/img/cosmos/`
+
+| Archivo | Origen | Uso |
+|---|---|---|
+| `sol` | NASA/SDO, AIA 304 Å, 10 may 2024 00:18 UT. Cortesía de NASA/SDO y los equipos científicos AIA, EVE y HMI | Dominio público, con crédito. Proyectada a esfera: la cara visible se repite en espejo por detrás |
+| `luna-mapa` | NASA/Goddard, CGI Moon Kit (LRO) | Dominio público |
+| `jupiter` | NASA/JPL/Space Science Institute, PIA07782 (Cassini) | Dominio público |
+| `marte` | NASA/JPL/USGS, mosaico Viking MDIM 2.1 | Dominio público |
+| `tierra` | NASA/Goddard, Blue Marble 2002 | Dominio público |
+| `via-lactea` | NASA/Goddard, Deep Star Maps 2020 | Dominio público |
+
+Cada una tiene versión `-sm` para celular.

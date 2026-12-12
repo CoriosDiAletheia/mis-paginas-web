@@ -48,59 +48,44 @@
     stars.push({ x, y, b: Math.pow(rnd(), 5) * 0.5, c: '#e8ecff', ph: rnd() * 6.28, w: 1, z: 0.15 });
   }
   // Júpiter, por las noches de febrero
-  stars.push({ x: 0.72, y: 0.22, b: 1.35, c: '#fff4dc', ph: 0, w: 0, planet: true, z: 1 });
+  stars.push(innerWidth < 760 ? { x: 0.14, y: 0.3, b: 1.35, c: '#fff4dc', ph: 0, w: 0, planet: true, z: 1 } : { x: 0.47, y: 0.17, b: 1.35, c: '#fff4dc', ph: 0, w: 0, planet: true, z: 1 });
 
-  let W = 0, H = 0, dpr = 1, bg = null;
+  let W = 0, H = 0, dpr = 1;
   const ptr = { x: -999, y: -999, on: false };
   let cTarget = 0.1, c = 0.1, visible = true, t0 = performance.now(), prog = 0;
   const par = { x: 0, y: 0, tx: 0, ty: 0 };
-
-  function paintBg() {
-    bg = document.createElement('canvas');
-    bg.width = W; bg.height = H;
-    const g = bg.getContext('2d');
-    const grd = g.createLinearGradient(0, 0, 0, H);
-    grd.addColorStop(0, '#0E0B09'); grd.addColorStop(0.55, '#17120F'); grd.addColorStop(0.86, '#2a201c'); grd.addColorStop(1, '#4a3227');
-    g.fillStyle = grd; g.fillRect(0, 0, W, H);
-    // brillo de la Vía Láctea
-    for (let i = 0; i < 60; i++) {
-      const u = i / 59, x = u * W, y = (0.92 - u * 0.78) * H;
-      const rad = (0.1 + 0.06 * Math.sin(u * 9)) * Math.max(W, H);
-      const rg = g.createRadialGradient(x, y, 0, x, y, rad);
-      rg.addColorStop(0, 'rgba(214,196,176,0.022)'); rg.addColorStop(1, 'rgba(214,196,176,0)');
-      g.fillStyle = rg; g.fillRect(x - rad, y - rad, rad * 2, rad * 2);
-    }
-    // resplandor cálido de la ciudad en el horizonte
-    const hg = g.createRadialGradient(W * 0.45, H * 1.05, 0, W * 0.45, H * 1.05, H * 0.6);
-    hg.addColorStop(0, 'rgba(242,170,110,0.22)'); hg.addColorStop(1, 'rgba(242,170,110,0)');
-    g.fillStyle = hg; g.fillRect(0, 0, W, H);
-  }
 
   function size() {
     dpr = Math.min(devicePixelRatio || 1, 2);
     W = Math.round(cv.clientWidth * dpr); H = Math.round(cv.clientHeight * dpr);
     cv.width = W; cv.height = H;
-    paintBg();
   }
 
-  function drawStar(s, px, py, k, sharpScale, time) {
+  // las estrellas quedan detrás del Sol que dibuja cosmos.js
+  function behindSun(px, py, shift) { // shift: cuánto se ha ido ya el hero
+    const S = window.TTSun; if (!S) return 1;
+    return Math.min(1, Math.max(0, (Math.hypot(px / dpr - S.x, py / dpr + shift - S.y) / S.r - 1) / 0.1));
+  }
+
+  function drawStar(s, px, py, k, sharpScale, time, vis = 1) {
+    if (vis < 0.02) return;
     let b = s.b;
     if (!reduce && s.w && b > 0.25) b *= 0.86 + 0.14 * Math.sin(time * s.w + s.ph);
     const rs = (0.45 + b * 1.9) * dpr * sharpScale;
     const d = 1 - k; // desenfoque
     ctx.fillStyle = s.c; ctx.strokeStyle = s.c;
     if (d < 0.02) {
-      ctx.globalAlpha = Math.min(1, 0.35 + b);
+      ctx.globalAlpha = Math.min(1, 0.35 + b) * vis;
       ctx.beginPath(); ctx.arc(px, py, rs, 0, 6.283); ctx.fill();
       if (b > 0.55) { // pequeño halo en las brillantes
-        ctx.globalAlpha = 0.12 * b;
+        ctx.globalAlpha = 0.12 * b * vis;
         ctx.beginPath(); ctx.arc(px, py, rs * 4, 0, 6.283); ctx.fill();
       }
       return;
     }
     // estrella descolimada: anillo descentrado con una cola de coma hacia afuera
     const R = rs + d * (3 + b * 15) * dpr;
-    const energy = Math.min(1, 0.35 + b) * Math.min(1, (rs * rs) / (R * R) * 3.2);
+    const energy = vis * Math.min(1, 0.35 + b) * Math.min(1, (rs * rs) / (R * R) * 3.2);
     if (energy < 0.012) return;
     const dx = px - W * 0.5, dy = py - H * 0.55, L = Math.hypot(dx, dy) || 1;
     const ox = (dx / L) * R * 0.5 * d, oy = (dy / L) * R * 0.5 * d;
@@ -117,12 +102,16 @@
     c += (cTarget - c) * 0.09;
     if (Math.abs(cTarget - c) < 0.0005) c = cTarget;
 
-    ctx.globalAlpha = 1; ctx.drawImage(bg, 0, 0);
+    ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, H); // el fondo lo pone cosmos.js
     ctx.globalCompositeOperation = 'lighter';
     // paralaje muy ligero: las estrellas cercanas se mueven un poco más
     par.x += (par.tx - par.x) * 0.06; par.y += (par.ty - par.y) * 0.06;
     const sy = reduce ? 0 : prog * 46 * dpr;
-    for (const s of stars) drawStar(s, s.x * W + par.x * s.z * 10 * dpr, s.y * H - sy * s.z + par.y * s.z * 8 * dpr, s.planet ? Math.min(1, c + 0.05) : c, s.planet ? 2.4 : 1, time);
+    const shift = Math.min(0, hero.getBoundingClientRect().bottom - innerHeight);
+    for (const s of stars) {
+      const px = s.x * W + par.x * s.z * 10 * dpr, py = s.y * H - sy * s.z + par.y * s.z * 8 * dpr;
+      drawStar(s, px, py, s.planet ? Math.min(1, c + 0.05) : c, s.planet ? 2.4 : 1, time, behindSun(px, py, shift));
+    }
 
     // ocular: la vista nítida y aumentada bajo el cursor
     if (ptr.on) {
@@ -130,12 +119,12 @@
       ctx.globalCompositeOperation = 'source-over';
       ctx.save();
       ctx.beginPath(); ctx.arc(mx, my, R, 0, 6.283); ctx.clip();
-      ctx.globalAlpha = 1; ctx.fillStyle = '#080605'; ctx.fillRect(mx - R, my - R, R * 2, R * 2);
+      ctx.globalAlpha = 1; ctx.fillStyle = 'rgba(6,5,8,.6)'; ctx.fillRect(mx - R, my - R, R * 2, R * 2);
       ctx.globalCompositeOperation = 'lighter';
       for (const s of stars) {
         const px = (s.x * W - mx) * m + mx, py = (s.y * H - my) * m + my;
         if (Math.abs(px - mx) > R + 8 || Math.abs(py - my) > R + 8) continue;
-        drawStar(s, px, py, 1, s.planet ? 4 : 1.35, time);
+        drawStar(s, px, py, 1, s.planet ? 4 : 1.35, time, behindSun(s.x * W, s.y * H, shift));
       }
       ctx.restore();
       // viñeta del ocular

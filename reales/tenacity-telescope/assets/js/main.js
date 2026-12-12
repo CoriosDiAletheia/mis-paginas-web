@@ -95,21 +95,19 @@ const CONFIG = {
     if (!el) return;
     e.preventDefault();
     closeMenu();
-    const y = id === '#' ? 0 : el.getBoundingClientRect().top + scrollY;
+    const y = id === '#' ? 0 : el.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(el).scrollMarginTop) || 0);
     if (inertia) goTo(y); else scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
     if (id !== '#') history.replaceState(null, '', id);
   }));
 
   /* ---------- encabezado y menú ---------- */
-  const top = $('#top'), lab = $('#tenacity');
+  const top = $('#top');
   let lastY = scrollY;
   function header() {
     const y = scrollY;
     top.classList.toggle('solid', y > 40);
     if (y > lastY + 2 && y > innerHeight * 1.2 && !nav.classList.contains('open')) top.classList.add('hide');
     if (y < lastY - 2) top.classList.remove('hide');
-    const r = lab.getBoundingClientRect();
-    top.classList.toggle('on-light', r.top < 40 && r.bottom > 40);
     lastY = y;
   }
   const menuBtn = $('#menuBtn'), nav = $('#nav');
@@ -386,7 +384,7 @@ const CONFIG = {
     if (ticking) return; ticking = true;
     requestAnimationFrame(() => {
       ticking = false; header(); moonScroll(); cieloScroll(); assemble();
-      waBtn.classList.toggle('show', scrollY > innerHeight * 0.6);
+      waBtn.classList.toggle('show', scrollY > $('#hero').offsetHeight - innerHeight * 0.9);
     });
   }
   function onResize() { cieloSize(); onScroll(); }

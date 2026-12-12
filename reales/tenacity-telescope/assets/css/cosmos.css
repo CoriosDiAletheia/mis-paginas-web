@@ -1,0 +1,175 @@
+/* Tenacity Telescope · remake espacial. Se carga después de style.css y solo cambia la estética.
+   Negro de espacio, hueso para leer y naranja solo donde hay Sol o acción. */
+:root{
+  --noche:#060508; --cenit:#100C12; --abismo:#040306;
+  --vidrio:rgba(9,7,12,.62); --filo:rgba(236,228,214,.14);
+}
+html{background:var(--noche)}
+body{background:transparent;perspective:none}
+.cosmos{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none}
+.no-gl .cosmos{display:none}
+.no-gl body{background:
+  radial-gradient(1.5px 1.5px at 20% 30%,#fff,transparent),radial-gradient(1px 1px at 70% 12%,#ffe0b8,transparent),
+  radial-gradient(1px 1px at 42% 78%,#cfdcff,transparent),radial-gradient(1.5px 1.5px at 88% 62%,#fff,transparent),
+  radial-gradient(1px 1px at 8% 88%,#fff,transparent),radial-gradient(1px 1px at 55% 46%,#fff,transparent),var(--noche);
+  background-size:340px 340px,260px 260px,300px 300px,420px 420px,380px 380px,220px 220px,auto}
+
+.hero,.colim,.noches,.lab,.book,.faq,.foot,.cielo{background:transparent}
+.noches::before{display:none}
+.noches{overflow:visible}
+.red body{background:transparent}
+
+/* ---------- encabezado ---------- */
+.top.solid{background:linear-gradient(rgba(6,5,8,.86),rgba(6,5,8,.5));border-bottom:1px solid rgba(236,228,214,.07)}
+
+/* ---------- hero ---------- */
+.hero{height:260vh}
+.hero__stick::after{content:"";position:absolute;inset:auto 0 0;height:9vh;background:linear-gradient(transparent,var(--noche));pointer-events:none}
+.hero__volcan{overflow:visible;z-index:0;filter:drop-shadow(0 -1px 0 rgba(242,138,82,.38)) drop-shadow(0 -10px 26px rgba(217,97,46,.22))}
+.hero__copy,.hud{z-index:1}
+.hero__stick::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(6,5,8,.78),rgba(6,5,8,.45) 42%,transparent 66%);pointer-events:none}
+.hero__title{text-shadow:0 2px 40px rgba(6,5,8,.75)}
+.hero__lede{max-width:33em;text-shadow:0 1px 14px rgba(6,5,8,.95)}
+/* el hero se disuelve en el cosmos */
+.hero::after{content:"";position:absolute;left:0;right:0;top:100%;height:38vh;background:linear-gradient(var(--noche),transparent);pointer-events:none}
+
+/* ---------- botones con luz de Sol ---------- */
+.btn--red{position:relative;isolation:isolate;overflow:hidden;background:#C4501F;box-shadow:0 0 0 1px rgba(255,178,120,.25) inset,0 8px 34px -8px rgba(217,97,46,.75)}
+.btn--red::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:140%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:conic-gradient(from 0deg,#B5461A,#D9612E 25%,#C4501F 50%,#E0703A 72%,#B5461A);animation:gira 9s linear infinite}
+.btn--red:hover{background:#B5461A;box-shadow:0 0 0 1px rgba(255,178,120,.5) inset,0 10px 46px -6px rgba(242,138,82,.9)}
+@keyframes gira{to{rotate:360deg}}
+.btn--ghost{background:rgba(6,5,8,.35)}
+
+/* ---------- títulos que giran ---------- */
+.h2--xl{font-size:clamp(2.7rem,7.2vw,6.2rem)}
+.giro{perspective:900px}
+.giro .sr{font-size:1rem}
+.giro__w{display:inline-block;white-space:nowrap;transform-style:preserve-3d}
+.giro__c{display:inline-block;opacity:0;transform:translateY(.35em) rotateY(-110deg) rotateX(28deg);transform-origin:50% 60%;transition:transform 1.15s var(--ease),opacity .5s ease;transition-delay:calc(var(--i)*24ms)}
+.giro.in .giro__c{opacity:1;transform:none}
+.reveal{transform:translateY(34px)}
+
+/* ---------- aviso: la superficie del Sol ---------- */
+.promo{background:#7A2C0E;overflow:hidden;isolation:isolate}
+.promo::before{content:"";position:absolute;z-index:-1;inset:-40% -60%;background:linear-gradient(rgba(140,48,14,.74),rgba(140,48,14,.74)),url(../img/cosmos/sol-sm.webp) -230px 50%/1024px 512px;background-blend-mode:multiply;animation:plasma 60s linear infinite;filter:saturate(1.3)}
+@keyframes plasma{to{transform:translateX(-512px)}}
+
+/* ---------- colimación ---------- */
+.colim{padding-top:clamp(120px,18vw,240px)}
+.steps{position:relative}
+.steps li{border-top-color:rgba(236,228,214,.1);transition:color .5s}
+.colim .steps li::before{opacity:.45;transition:opacity .5s,text-shadow .5s}
+.colim .steps li.on{color:var(--estrella)}
+.colim .steps li.on::before{opacity:1;text-shadow:0 0 18px rgba(242,138,82,.8)}
+.colim .steps .steps__linea{position:absolute;left:-22px;top:0;bottom:0;width:2px;padding:0;border:0;background:rgba(236,228,214,.1);counter-increment:none}
+.colim .steps .steps__linea::before{content:"";position:absolute;inset:0;top:0;opacity:1;background:linear-gradient(transparent,var(--roja-2));transform-origin:top;transform:scaleY(var(--p,0))}
+.steps__cometa{position:absolute;left:-4px;top:calc(var(--p,0)*100%);width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#FFE3C2;box-shadow:0 0 8px 2px #F28A52,0 0 30px 8px rgba(217,97,46,.6)}
+.colim{overflow-x:clip}
+.ch-secondary{fill:#0b0910}
+.cheshire{isolation:isolate}
+.orbits{position:absolute;z-index:-1;left:50%;top:0;width:min(100%,420px);aspect-ratio:1;translate:-50% 0;perspective:900px;pointer-events:none}
+.orbits i{position:absolute;inset:-13%;border-radius:50%;border:1px solid rgba(242,138,82,.55);transform:rotateX(66deg) rotateY(-16deg) rotateZ(0);animation:orbita 14s linear infinite}
+.orbits i::after{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#FFE3C2;box-shadow:0 0 16px 4px rgba(242,138,82,.9)}
+.orbits i:nth-child(2){inset:-20%;border-color:rgba(236,228,214,.3);--x:58deg;--y:24deg;animation-duration:23s;animation-direction:reverse}
+.orbits i:nth-child(3){inset:-27%;border-color:rgba(236,228,214,.2);--x:74deg;--y:4deg;animation-duration:37s}
+.orbits i:nth-child(n+2)::after{width:6px;height:6px;margin-left:-3px;top:-3px;background:var(--estrella);box-shadow:0 0 10px 2px rgba(236,228,214,.6)}
+@keyframes orbita{from{transform:rotateX(var(--x,66deg)) rotateY(var(--y,-16deg)) rotateZ(0)}to{transform:rotateX(var(--x,66deg)) rotateY(var(--y,-16deg)) rotateZ(360deg)}}
+.cheshire svg{box-shadow:0 0 70px rgba(217,97,46,.14)}
+.cheshire.ok svg{box-shadow:0 0 110px rgba(242,138,82,.5)}
+.colim__side{gap:32px}
+.price{padding:8px 24px;border:1px solid var(--filo);border-radius:26px;background:var(--vidrio);position:relative}
+.price>div:last-child{border-bottom:0}
+
+/* tarjetas que se inclinan */
+.tilt{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .35s ease-out,opacity .9s var(--ease)}
+.tilt.reveal:not(.in){transform:perspective(1100px) translateY(50px) rotateX(-16deg)}
+.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(242,138,82,.17),transparent 65%)}
+.tilt:hover::after{opacity:1}
+
+/* ---------- próximamente ---------- */
+.pronto span{display:inline-flex;align-items:center;gap:10px;background:rgba(217,97,46,.16);border:1px solid rgba(242,138,82,.55);color:#FFD2B0}
+.pronto span::before{content:"";width:9px;height:9px;border-radius:50%;background:#FFB37A;animation:late 2.4s ease-in-out infinite}
+@keyframes late{0%,100%{box-shadow:0 0 0 0 rgba(242,138,82,.7)}50%{box-shadow:0 0 14px 5px rgba(242,138,82,.55)}}
+
+/* ---------- salidas al cielo: la Luna ---------- */
+.noches{min-height:125vh;display:grid;align-items:center}
+.noches__grid{grid-template-columns:minmax(0,1.1fr) .9fr}
+
+/* ---------- Tenacity: nos acercamos al Sol ---------- */
+.lab{scroll-margin-top:-80vh;color:var(--estrella);padding-top:100vh;padding-bottom:clamp(120px,16vw,220px)}
+.lab .lede{color:rgba(236,228,214,.9);text-shadow:0 1px 16px rgba(6,5,8,.9)}
+.lab__intro{max-width:980px}
+.lab__by{color:var(--estrella)}
+.lab__by a{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.lab__by span{border-bottom:1px solid rgba(236,228,214,.4);transition:border-color .25s}
+.lab__by a:hover span{border-color:var(--roja-2)}
+.ten{position:relative;padding:34px clamp(22px,3.4vw,44px) 36px;border:1px solid rgba(255,190,140,.24);border-radius:30px;background:rgba(9,6,9,.7)}
+.ten p,.ten__pago{color:rgba(236,228,214,.86)}
+.ten .ten__k,.lab .iva{color:#CDBFB0}
+.ten .ten__big{color:var(--estrella);text-shadow:0 0 44px rgba(242,138,82,.55)}
+.ten__pago,.lab .iva{text-shadow:0 1px 14px rgba(6,5,8,.95)}
+/* contenido del Tenacity que hoy está oculto, listo para cuando se muestre */
+.lab .order,.lab .report{border-color:rgba(236,228,214,.3)}
+.report__text p,.order__price p,.order__price p:last-child,.wait>p{color:rgba(236,228,214,.82)}
+.note,.slider__ends,.fringe__k,.fringe__rms,.wait .f>span{color:var(--bruma)!important}
+.order__incl li{border-color:rgba(236,228,214,.14)}
+.specs li{border-color:rgba(236,228,214,.16);color:var(--bruma)}
+.specs li b,.specs li.on{color:var(--estrella)}
+.dob .p{fill:#1b1518;stroke:var(--estrella)}.dob .p--soft{fill:#2a2226}.dob .p--glass{fill:#4a4350}.dob .hl{stroke:var(--estrella)}
+.dob g[data-part].on .p{fill:#4b1f0f}
+.wait{background:var(--vidrio);border-color:var(--filo)}
+.wait .f input{background:rgba(6,5,8,.6);color:var(--estrella);border-color:rgba(236,228,214,.2)}
+.wait .form__err{color:var(--roja-2)}
+.btn--ink{background:var(--estrella);color:var(--tinta)}
+
+/* ---------- reservar ---------- */
+.form{position:relative;padding:clamp(22px,3vw,40px);border:1px solid var(--filo);border-radius:30px;background:rgba(9,7,12,.78)}
+.book__head h2,.book__head p{text-shadow:0 2px 24px rgba(6,5,8,.8)}
+
+/* ---------- preguntas y pie: volvemos a la Tierra ---------- */
+.faq__list summary{transition:color .25s}
+.faq__list summary:hover{color:#FFD2B0}
+.foot{margin-top:34vh;padding:14vh 0 44px;background:linear-gradient(transparent,rgba(4,3,6,.82) 46%)}
+.foot,.foot__brand span,.foot__irp span{color:#C9BEB0}
+.foot__irp a{text-underline-offset:4px;text-decoration-color:rgba(236,228,214,.45)}
+.foot__irp a:hover{text-decoration-color:var(--roja-2)}
+
+/* ---------- intro: se abre como un eclipse ---------- */
+.intro__star{animation-duration:1.25s;box-shadow:0 0 60px 10px rgba(217,97,46,.5)}
+.intro.out{opacity:1;visibility:hidden;clip-path:circle(0 at 50% 50%);transition:clip-path .9s cubic-bezier(.7,0,.2,1),visibility 0s linear .95s}
+.intro{clip-path:circle(120% at 50% 50%)}
+
+/* precios en una sola línea y pie libre del botón de WhatsApp */
+.redlight,.top .btn--sm{white-space:nowrap}
+.price .price__main dd,.total b{white-space:nowrap}
+.foot__fine{padding-right:min(230px,24vw)}
+
+@media (min-width:1021px) and (max-width:1240px){.nav{gap:18px}.nav a{white-space:nowrap}.redlight__txt{display:none}.redlight{width:40px;padding:0;justify-content:center}}
+@media (max-width:1020px){
+  .nav{background:rgba(6,5,8,.97)}
+  .noches__grid{grid-template-columns:1fr}
+  .cheshire{margin-top:60px}
+}
+@media (max-width:759px){
+  .hero{height:220vh}
+  .hero__copy{bottom:118px}
+  .noches{min-height:0;padding-bottom:104vw}
+  .colim .steps .steps__linea{left:-12px}
+  .orbits{width:78%;margin-top:11%}
+  .cheshire svg{max-width:78%;margin-top:11%}
+  .cheshire{overflow-x:clip;overflow-y:visible;padding-bottom:4px}
+  .cheshire figcaption{margin-top:13%}
+  .price{padding:6px 18px}
+  .lab{padding-top:80vh;scroll-margin-top:-64vh}
+  .book{padding-top:170px}
+  .foot{margin-top:24vh;padding:12vh 0 104px}
+  .foot__fine{padding-right:0}
+  .hero__stick::before{background:linear-gradient(transparent 34%,rgba(6,5,8,.6) 56%,rgba(6,5,8,.7))}
+  .price .price__main{grid-template-columns:1fr;gap:10px}
+  .total{grid-template-columns:minmax(0,1fr);gap:10px}
+  .total b{grid-row:auto}
+  /* las estrellas bajan de brillo detrás del texto */
+  .hero__sky{-webkit-mask-image:linear-gradient(#000 40%,rgba(0,0,0,.3) 50%);mask-image:linear-gradient(#000 40%,rgba(0,0,0,.3) 50%)}
+}
+@media (max-width:359px){.h2--xl{font-size:2.2rem}.ten .ten__big{font-size:1.9rem}}
+@media (prefers-reduced-motion:reduce){.hero{height:230vh}.lab{padding-top:40vh;scroll-margin-top:-24vh}}
