@@ -15,7 +15,7 @@
   const money = (n) => '$' + fmt.format(Math.round(n));
   const digits = (s) => String(s).replace(/\D/g, '');
 
-  const WA = '523120000000';
+  const WA = '526241916867';
   const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
   const RATE = 0.139;
   const payment = (principal, months) => {

@@ -194,7 +194,7 @@ window.IGNEA_I18N = {
     'foot.top': 'Ígnea, back to top',
     'foot.tag': 'Strength &amp; Yoga · Colima, Mexico',
     'foot.nav': 'Footer',
-    'foot.demo': 'Demo site: names, prices and contact details are fictional.',
+    'foot.demo': 'Demo site: names and prices are fictional; the WhatsApp belongs to the site designer.',
     'foot.up': 'Back to top',
     'wa.float': 'Message us on WhatsApp',
     'guide.close': 'Close',

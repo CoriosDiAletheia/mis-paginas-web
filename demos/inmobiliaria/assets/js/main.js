@@ -24,7 +24,7 @@
   const T = () => I18N.dyn[lang];
   const L = (o) => (o && typeof o === 'object' ? (o[lang] ?? o.es) : o);
 
-  const WA = '523120000000';
+  const WA = '526241916867';
   const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
   const RATE = 0.109;
   const payment = (principal, months) => {

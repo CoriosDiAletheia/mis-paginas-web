@@ -19,7 +19,7 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const desk = window.matchMedia('(min-width: 960px)');
-  const WA = '526245550186';
+  const WA = '526241916867';
   const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
   const I18N = window.PELAGICA_I18N || { en: {} };
   let lang = html.lang === 'en' ? 'en' : 'es';

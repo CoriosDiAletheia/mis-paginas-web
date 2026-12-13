@@ -268,7 +268,7 @@ body.menu-open { overflow: hidden; }
 .hero__copy { position: absolute; left: var(--gutter); top: calc(var(--nav-h) + 6vh); max-width: 44rem; color: var(--ink); z-index: 3; will-change: transform, opacity; }
 .hero__copy .eyebrow { color: var(--ink-2); }
 .hero__title { font-family: var(--serif); font-weight: 300; font-size: clamp(4.2rem, 12.5vw, 11.5rem); line-height: .86; letter-spacing: -.035em; margin: 18px 0 26px; }
-.hero__title .ln { display: block; overflow: hidden; padding-bottom: .06em; }
+.hero__title .ln { display: block; overflow: hidden; padding-top: .16em; margin-top: -.16em; padding-bottom: .06em; }
 .hero__title .ln > * { display: inline-block; transform: translateY(105%); transition: transform 1.3s var(--ease-out); }
 .hero__title .ln:nth-child(2) > * { transition-delay: .12s; padding-left: .32em; }
 .hero__title.is-in .ln > * { transform: none; }

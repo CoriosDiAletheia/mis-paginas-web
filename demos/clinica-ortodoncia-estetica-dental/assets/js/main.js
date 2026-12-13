@@ -19,7 +19,7 @@
   const fmt = new Intl.NumberFormat('es-MX');
   const money = (n) => '$' + fmt.format(Math.round(n));
   const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const WA = '523125550186';
+  const WA = '526241916867';
   const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
   const WD = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
   const WD_LONG = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];

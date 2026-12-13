@@ -1439,6 +1439,7 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 }
 .urgent-note .icon { margin-top: 0.1rem; }
 
+.form-success[hidden] { display: none; }
 .form-success {
   display: grid;
   justify-items: start;
@@ -1478,7 +1479,7 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 .wordmark {
   margin-top: var(--space-8);
   font-family: var(--font-display);
-  font-size: clamp(3rem, 13.5vw, 13.5rem);
+  font-size: clamp(1.8rem, 11vw, 11.5rem);
   font-weight: 300;
   line-height: 0.85;
   letter-spacing: -0.05em;
@@ -1637,7 +1638,7 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
   .step::before { left: -3.75rem; width: 2.7rem; height: 2.7rem; font-size: 0.9rem; }
   .form-grid { grid-template-columns: minmax(0, 1fr); }
   .faq-a p { padding-right: 0; }
-  .t-track { grid-auto-columns: minmax(0, 86%); }
+  .t-track { grid-auto-columns: 82vw; }
   .signature-badge { right: -0.5rem; width: 100px; height: 100px; }
   .footer-top { grid-template-columns: minmax(0, 1fr); }
   .map-label { display: none; }

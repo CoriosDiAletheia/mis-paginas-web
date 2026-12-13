@@ -18,7 +18,7 @@
   const fmt = new Intl.NumberFormat('es-MX');
   const money = (n) => '$' + fmt.format(Math.round(n));
   const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const WA = '523125550187';
+  const WA = '526241916867';
   const waLink = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
   const colimaNow = () => {
     try { return new Date(new Date().toLocaleString('en-US', { timeZone: 'America/Mexico_City' })); } catch (e) { return new Date(); }
@@ -368,13 +368,11 @@
 
   // Contadores
   $$('[data-count]').forEach(el => {
-    const holder = el.closest('[data-reveal], [data-stagger]') || el;
     const to = parseFloat(el.dataset.count);
     const show = (v) => { el.textContent = el.dataset.raw != null ? String(Math.round(v)) : fmt.format(Math.round(v)); };
     if (reduceMotion.matches) return;
-    show(0);
-    if (holder === el) revObs.observe(el);
-    onReveal.set(holder, () => {
+    revObs.observe(el);
+    onReveal.set(el, () => {
       const t0 = performance.now(), d = 2000;
       const tick = (now) => {
         const k = Math.min(1, (now - t0) / d);

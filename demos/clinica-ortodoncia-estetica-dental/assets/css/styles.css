@@ -574,7 +574,7 @@ input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.15); }
 }
 @media (max-height: 700px) and (min-width: 960px) { .align__lead { display: none; } }
 @media (max-width: 959px) {
-  .align__stage .smile { width: 128%; margin-left: -14%; }
+  .align__stage .smile { width: 100%; margin-left: 0; }
   .align.is-pinned .align__grid { gap: 10px; }
   .align.is-pinned .align__control { display: none; }
 }

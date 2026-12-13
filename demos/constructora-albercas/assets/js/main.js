@@ -1,4 +1,4 @@
-/* INSTALAC — interacción y movimiento (sin dependencias) */
+/* ALJIBE — interacción y movimiento (sin dependencias) */
 (() => {
   'use strict';
 
@@ -20,14 +20,13 @@
      ===================================================== */
   const EN = {
     'skip': 'Skip to content',
-    'concept': 'Design concept · Proposal for Instalac · Not the official site',
     'cta.quote': 'Request a quote',
     'next.1t': 'We receive your request', 'next.1': 'We review the project type and what you tell us.',
     'next.2t': 'We schedule a visit', 'next.2': 'We see your space and listen to your vision.',
     'next.3t': 'We send your proposal', 'next.3': 'Design, materials and timeline, tailored to your budget.',
-    'form.send': 'Send request',
+    'form.send': 'Send request', 'form.wa': 'Message on WhatsApp',
     'footer.services': 'Services', 'footer.about': 'About this site',
-    'footer.concept': 'Design concept created as a proposal for Instalac. Not the official site.',
+    'footer.concept': 'Demo site. Fictional name and details; the WhatsApp belongs to the site designer.',
     'footer.photos': 'Illustrative photos from Unsplash.',
     'intro.tag': 'Design · Construction · Maintenance',
     'nav.services': 'Services', 'nav.process': 'Process', 'nav.projects': 'Projects',
@@ -39,14 +38,14 @@
     'hero.projects': 'See projects',
     'hero.alt': 'Infinity pool with pale stone edge overlooking a turquoise bay',
     'hero.tag1': 'Infinity pool', 'hero.tag2': 'Stone edge · ocean view',
-    'studio.eyebrow': 'The studio', 'studio.title': 'About Instalac',
+    'studio.eyebrow': 'The studio', 'studio.title': 'About Aljibe',
     'studio.alt': 'Sunlight dancing on the turquoise water of a pool',
-    'studio.manifesto': 'At INSTALAC we design, build and care for pools that feel like one more room of the house: with materials that last, deadlines that are met and a team that stays with you from the first idea to the first swim.',
+    'studio.manifesto': 'At ALJIBE we design, build and care for pools that feel like one more room of the house: with materials that last, deadlines that are met and a team that stays with you from the first idea to the first swim.',
     'studio.f1t': 'Residential & commercial', 'studio.f1': 'For your home, your villa or your business.',
     'studio.f2t': 'Los Cabos, B.C.S.', 'studio.f2': 'Based in Cabo San Lucas.',
     'studio.f3t': 'Preventive & corrective', 'studio.f3': 'Worry-free maintenance.',
     'imm.l': 'Still', 'imm.r': 'water',
-    'imm.eyebrow': 'The Instalac experience',
+    'imm.eyebrow': 'The Aljibe experience',
     'imm.title': 'A well-made pool is felt <em>before you touch the water.</em>',
     'imm.alt': 'Aerial view of a person sitting at the edge of a clear pool, beside a pale stone terrace',
     'services.title': 'Three disciplines, <em>one standard.</em>',
@@ -88,7 +87,7 @@
     'g5.t': 'Lap pool', 'g5.s': 'Tropical garden', 'g5.alt': 'Lap pool surrounded by a tropical garden',
     'g6.t': 'Golden hour', 'g6.s': 'Integrated terrace', 'g6.alt': 'Terrace with pool at sunset under a pink sky',
     'g7.t': 'Hillside by the sea', 'g7.s': 'Stepped terraces', 'g7.alt': 'White hillside villa with pool and ocean view',
-    'standard.eyebrow': 'The Instalac standard',
+    'standard.eyebrow': 'The Aljibe standard',
     'standard.title': 'Built to last, <em>designed to be enjoyed.</em>',
     'standard.alt': 'Detail of pool mosaic next to a stone edge',
     'standard.cap': 'Mosaic, stone and water — details that endure.',
@@ -119,7 +118,7 @@
       reqName: 'Escribe tu nombre.',
       reqPhone: 'Escribe un teléfono de al menos 10 dígitos.',
       badEmail: 'Revisa el correo: debe verse como nombre@dominio.com.',
-      okDemo: 'Listo, {name}. Esta es una demostración: en el sitio final tu solicitud de {service} llegaría directo al equipo de Instalac. No se envió nada.',
+      okDemo: 'Listo, {name}. Esta es una demostración: en el sitio final tu solicitud de {service} llegaría directo al equipo de Aljibe. No se envió nada.',
       services: { construccion: 'construcción', mantenimiento: 'mantenimiento', remodelacion: 'remodelación', medida: 'proyecto a medida' },
       menuOpen: 'Abrir menú', menuClose: 'Cerrar menú',
       langLabel: 'View site in English', title: document.title, galleryOf: 'Ver imagen: ',
@@ -130,10 +129,10 @@
       reqName: 'Enter your name.',
       reqPhone: 'Enter a phone number with at least 10 digits.',
       badEmail: 'Check the email: it should look like name@domain.com.',
-      okDemo: 'Done, {name}. This is a demo: on the final site your {service} request would go straight to the Instalac team. Nothing was sent.',
+      okDemo: 'Done, {name}. This is a demo: on the final site your {service} request would go straight to the Aljibe team. Nothing was sent.',
       services: { construccion: 'construction', mantenimiento: 'maintenance', remodelacion: 'remodeling', medida: 'custom project' },
       menuOpen: 'Open menu', menuClose: 'Close menu',
-      langLabel: 'Ver sitio en español', title: 'Instalac Concept', galleryOf: 'View image: ',
+      langLabel: 'Ver sitio en español', title: 'Aljibe · Pools in Los Cabos', galleryOf: 'View image: ',
       cursor: { view: 'View', water: 'Touch the water' }
     }
   };

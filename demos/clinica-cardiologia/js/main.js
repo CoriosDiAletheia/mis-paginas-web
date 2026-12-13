@@ -9,7 +9,7 @@
 
   /* ---------- Configuración: edite aquí ---------- */
   const CONFIG = {
-    whatsapp: '523120000000',   // 52 + 10 dígitos, sin espacios
+    whatsapp: '526241916867',   // 52 + 10 dígitos, sin espacios
     formEndpoint: '',           // p. ej. 'https://formspree.io/f/xxxxxx'. Vacío = enviar por WhatsApp
     slotTime: '10:30 h',        // hora mostrada en "Próxima disponibilidad"
   };
